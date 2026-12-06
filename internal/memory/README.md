@@ -2,7 +2,9 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-11-24 Small API W0 machine placement](2026-11-24-small-api-w0-machine-allocation.md).
+Latest handoff: [2026-12-07 Engine journal sync for 2026-11-25 to 2026-12-02](2026-12-07-engine-journal-sync.md).
+
+Prior delivery: [2026-11-24 Small API W0 machine placement](2026-11-24-small-api-w0-machine-allocation.md).
 
 Prior delivery: [2026-11-24 Small API two-host TLS preflight](2026-11-24-small-api-two-host-preflight.md).
 
