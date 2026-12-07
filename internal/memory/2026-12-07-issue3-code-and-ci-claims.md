@@ -44,11 +44,18 @@
   in about 20 manifests); dated task journal sections; and the "no billing
   changes" lines in tasks 5 and 6. Independent read-only reviews ran for the
   Engine and Samples PRs; their fixes are applied.
+- Later the same day the user chose to edit the generator and keep the pin.
+  Samples PR #9, squash-merged as `037da26188dd6c990a6cd70f1a74ef786a18f8f7`,
+  makes `tools/benchmark_tooling.py` write that #3 closed without qualifying
+  the #20 observations. `capture_roslyn_task_lineage.py` `PINS` still holds
+  the old hash, so `capture_roslyn_task_lineage.py`,
+  `capture_roslyn_scheduler.py`, `capture_roslyn_boundaries.py` and the
+  `capture_roslyn_gc_callsite.py` session classes fail closed at HEAD by
+  design. Reproduce them from the Samples revision recorded in their
+  retained evidence. No workflow runs them.
 
-Not done: `tools/benchmark_tooling.py:296` still writes "#3 Blocked" into new
-manifests. Its bytes are SHA-256 pinned in `tools/capture_roslyn_task_lineage.py`
-`PINS`, and `capture_roslyn_scheduler.py` checks the same pin, so changing it
-needs a user decision: edit and update the pin, edit and let those frozen
-diagnostics fail closed at HEAD, or leave it. Also open: the preface of
+Not done: the `tasks/3.md` / issue #3 body still says the Samples generator
+string "remains open pending a decision"; correcting it needs a reviewed sync.
+Also open: the preface of
 `internal/planning/w0-qualification-and-sync.md` still says "#3 remains
 Blocked", and Engine `docs/w0-profiles.md:17` says #3 "owns" qualification.
