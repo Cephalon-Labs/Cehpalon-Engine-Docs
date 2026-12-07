@@ -2,7 +2,7 @@
 
 วันที่: 2026-10-27 (Asia/Bangkok). Related Engine issues #3 และ #23
 
-This is the completed W0 qualification snapshot. [W1 continuation](w1-core-composition-codegen.md) supersedes its current-state tracking/source assertions; retained test and validation records still describe their exact original revisions. #3 remains Blocked.
+This is the completed W0 qualification snapshot. [W1 continuation](w1-core-composition-codegen.md) supersedes its current-state tracking/source assertions; retained test and validation records still describe their exact original revisions. #3 was Blocked at this snapshot. It closed on 2026-11-23 and covers only its SDK/provider compatibility criteria; it qualifies no component, transport, provider adapter, sample or benchmark, and all maturity remains M0.
 
 ## ผลที่ตรวจจริง
 
