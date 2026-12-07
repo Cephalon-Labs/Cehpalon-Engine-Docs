@@ -31,6 +31,12 @@
   limits, and `tasks/18.md` journals the SHA. #18 stays In Progress and M0, and
   its first acceptance item stays unticked, because the trace/log contract is
   still a draft.
+- Sync: plan `550f6221e5b3459caecfba948ef48258905ba355facde3d5eb6faa7c36c66d0a`
+  had one body operation on #18. It was checked as the live body plus the new
+  entry, with no line removed. After the dry run it was applied under the
+  standing authorization. The live body equals the mirror: 52,386 characters,
+  40 CRLF lines unchanged. `pull --check` verified 23 mirrors. Artifacts are in
+  `.local/sync-18-70` in the Docs worktree.
 - Not proven: trusted-peer continuation, egress policy, span export, overhead,
   and shutdown/recovery visibility.
 - Next #18 candidates: a trusted-peer ingress policy (needs a peer-identity
