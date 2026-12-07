@@ -18,4 +18,4 @@ The output assembly uses `PortableConsumer.<Name>` and source uses the fixed nam
 
 The [executable Samples proof](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/tree/main/tooling) verifies the real CLI, actual emitted registry, compiler-free runtime graph, enabled/disabled configuration and cleanup. Read its locked Engine revision and final evidence before treating any local observation as current.
 
-This experimental subset leaves full #20 profiles/transport schemas/tooling benchmark, distribution/global-tool installation, NativeAOT/trimming and listed-supported Windows qualification outstanding. Overall runtime maturity remains M0 and #3 remains Blocked. No timing or production claim is made.
+This experimental subset leaves full #20 profiles/transport schemas/tooling benchmark, distribution/global-tool installation, NativeAOT/trimming and listed-supported Windows qualification outstanding. Overall runtime maturity remains M0. #3 (.NET 11 GA SDK/provider compatibility) closed on 2026-11-23; it does not qualify this CLI subset. No timing or production claim is made.
