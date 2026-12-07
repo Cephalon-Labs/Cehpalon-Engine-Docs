@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-08 #18 completion log projection](2026-12-08-completion-log-projection.md).
+Latest handoff: [2026-12-08 #18 metric census, HTTP/GraphQL rate budgets and #7/#8 card status](2026-12-08-telemetry-census-rate-and-card-status.md).
+Prior delivery: [2026-12-08 #18 completion log projection](2026-12-08-completion-log-projection.md).
 Prior delivery: [2026-12-08 Open PR merges, docs alignment and branch cleanup](2026-12-08-open-pr-merges-and-branch-cleanup.md).
 Prior delivery: [2026-12-07 Issue #3 code strings and hosted-CI claims](2026-12-07-issue3-code-and-ci-claims.md).
 Prior delivery: [2026-12-07 Issue #3 closed-status wording](2026-12-07-issue3-closed-status.md).
