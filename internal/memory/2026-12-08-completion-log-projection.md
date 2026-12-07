@@ -37,8 +37,16 @@
 - `tasks/18.md` journals the squash SHA. The issue body is now 64,777
   characters, which leaves about 750 under the 65,536 limit. The next #18
   entry needs a compaction or a pointer move first, as was done for 2026-12-06.
-- Next: apply the reviewed sync plan for the #18 body with the user's approval,
-  then do a readback. The remaining candidate #18 slices are:
+- Sync: plan `9fc17dcdf31bca446d8af842d6586cf6e6dbb0d349dd4c4ca39a93378f6ab242`
+  had one body-only operation on #18. Before the dry run, it was checked as the
+  live body plus the new entry. The user approved it, and it was applied on
+  2026-12-08. On readback the live body is byte-identical to the mirror: 64,777
+  characters with its 40 CRLF lines unchanged. `pull --check` verified 23
+  mirrors, and the snapshot is updated. The plan, dry run, apply output, check
+  and checkpoint are kept in the Docs worktree `.local/sync-18-66`. Run the
+  tool with `PYTHONIOENCODING=utf-8` on Windows, or its console output crashes
+  under cp1252.
+- Next: the remaining candidate #18 slices are:
   - a host ingress trust policy for `traceparent`
   - the metric label-budget assertion
   - the #18 resilience and overhead items
