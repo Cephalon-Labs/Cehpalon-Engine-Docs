@@ -53,5 +53,11 @@
   - Docs `features/continuation-metrics`
 - W1 manifests and logs, without build artifacts, are in
   `D:\Cephalon\Cehpalon-Engine\.local\w1\merges-retained-2026-12-08`.
-- The issue bodies for #3, #18 and #20 need a reviewed `sync_tracking.py` plan
-  to mirror these task changes. Applying it needs the user's approval.
+- Sync plan `a3372e0b84a1415775d13af04bb4e2ca5aa034ea13949adbab814869508a6aba`
+  has three body-only operations (#3, #18, #20). Each was checked line by line
+  against the live body, and the dry run passed. It was applied with the
+  user's approval on 2026-12-08. On readback all three live bodies are
+  byte-identical to the task mirrors. `pull_tracking.py` refreshed the snapshot
+  (23 issues and 6 milestones; only #3, #18 and #20 changed), and `--check`
+  shows no drift. The plan, dry run, apply output and checkpoint are kept in
+  `D:\Cephalon\Cehpalon-Engine-Docs\.local\merge-sync-2026-12-08`.
