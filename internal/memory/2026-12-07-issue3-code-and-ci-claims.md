@@ -54,8 +54,12 @@
   design. Reproduce them from the Samples revision recorded in their
   retained evidence. No workflow runs them.
 
-Not done: the `tasks/3.md` / issue #3 body still says the Samples generator
-string "remains open pending a decision"; correcting it needs a reviewed sync.
-Also open: the preface of
+Docs PR #12 then corrected the issue #3 body sentence that called the
+generator string open. Reviewed plan
+`f36c19f2f3e94b7c5cc0c21769fff51a3e95549d1d3e3495fc3b39413242c25e` applied one
+body operation at about 2026-12-07T12:13Z (UTC); readback matched (CR count
+16) and `pull_tracking.py --check` found no drift.
+
+Still open: the preface of
 `internal/planning/w0-qualification-and-sync.md` still says "#3 remains
 Blocked", and Engine `docs/w0-profiles.md:17` says #3 "owns" qualification.
