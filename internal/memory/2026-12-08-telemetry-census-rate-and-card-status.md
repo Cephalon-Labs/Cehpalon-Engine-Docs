@@ -41,6 +41,15 @@
   - #9 and #11 stay Blocked, because reference qualification is outstanding.
   - #18 stays In Progress. Its rate-budget acceptance item stays unticked,
     because supported paths are not qualified.
+- Sync: plan `313862c1b90d7c5ee74e52da39e2ac5039c7509e6d93c826b3a4ad2546d2ec1c`
+  had five operations: the #7, #8 and #18 bodies and the Project Status of #7
+  and #8. Before the dry run, each body was checked: its before-image equals the
+  live body, and its after-image equals the mirror. The lines removed from #18
+  are byte-identical to the archive file. Under the standing authorization it
+  was applied on 2026-12-08. On readback the live bodies equal the plan:
+  #7 has 64,692 characters, #8 61,310 and #18 51,556, with CRLF counts 36, 36
+  and 40 unchanged. `pull --check` verified 23 mirrors, and the snapshot is
+  updated. Artifacts are in the Docs worktree `.local/sync-18-69`.
 - Not proven: throughput, fairness, exporter behavior, overhead, a
   `traceparent` ingress trust policy, and shutdown/recovery visibility.
 - Next #18 candidates: the host ingress trust policy for `traceparent`, and the
