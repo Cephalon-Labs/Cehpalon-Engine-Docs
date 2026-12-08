@@ -34,6 +34,11 @@
     47975078379. The squash tree equals the tested head.
   - W1 and CI do not run the generated self-tests. That proof is local and
     manual, the same as the existing self-tests.
+- Sync: plan `05bbf2124cf7b927ec301b60dcdb1ccd3b4db5802fea7a6bbabeb3d69dda7c20`
+  had one #18 body operation: the live body plus 7 added lines, none removed.
+  After the dry run it was applied under the standing authorization. The live
+  body equals the mirror: 53,162 characters, 40 CRLF lines unchanged.
+  `pull --check` verified 23 mirrors. Artifacts are in `.local/sync-18-71`.
 - Not proven: throughput, fairness, distributed or multi-instance limits,
   `Retry-After`, and real IdP paths. #18 stays In Progress and M0. #20's mirror
   was not touched, because of its body limit.
