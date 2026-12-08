@@ -61,7 +61,7 @@ Keep `LocalRootIngressPropagator` for every request. Add one opt-in, host-owned 
 
 ### Candidate mechanisms
 
-Choose one at acceptance.
+**Mechanism B was chosen by the user on 2026-12-08**, after the mechanism A spike. The ADR stays Proposed until the evidence below passes through the Engine adapters.
 
 **A. Pre-start hook through `OnActivityImport`.** A host-registered diagnostic subscriber checks the connection's handshake certificate against the allowlist. For an allowlisted peer, it sets the parent on hosting's not-yet-started request activity from the validated value, with locally decided flags.
 
@@ -86,11 +86,19 @@ Choose one at acceptance.
 - Lifecycle requirements:
   - The activity comes from a host-named `ActivitySource`.
   - The step's own listener returns at least `PropagationData` for allowlisted requests. `StartActivity` therefore returns an activity even when local policy does not record it, and continuity does not depend on sampling.
-  - An activity given an explicit parent has no in-process `Parent`. The step must therefore save the previous `Activity.Current`, stop its own activity exactly once in `finally`, and restore the saved current activity.
+  - The remote parent's flags are the local decision already made for hosting's request activity, read from `IHttpActivityFeature.Activity` rather than from `Activity.Current`: `Recorded` if it is recorded, and `None` otherwise or when there is no hosting activity. Parent-based samplers therefore follow local policy, never the caller's flags.
+  - An activity given an explicit parent has no in-process `Parent`. The step saves the previous `Activity.Current`, stops its own activity in `finally`, and then restores the saved current activity. The restore guards any code later in the step and a non-async step. An async step's `AsyncLocal` writes never flow back to its caller.
   - The step must keep no reference to its activity afterwards.
 - Consequences:
   - Hosting's local root remains as an outer activity with a different trace ID. The two are nested in time only.
   - Logs written before the step carry local IDs.
+- **Spike result (2026-12-08, M0, Windows only).** The [mechanism B spike](../evidence/trusted-peer-ingress/2026-12-08-mechanism-b/README.md) met both conditions that A failed:
+  - Every continued request had `HasRemoteParent = true`.
+  - The step's sampler saw the caller's trace ID as a remote parent, with locally decided flags.
+  - Continuity held even when hosting created no activity.
+  - Each of the 26 step activities gave exactly one stop notification, including on an endpoint fault and a client abort.
+  - Fallbacks, spoofed headers, HTTP/2 isolation, allowlist removal on HTTP/1.1 and HTTP/2, handshake refusal, no echo and the control all held.
+  - On .NET 11.0.0, inside the step and right after `Stop()`, `Activity.Current` was the activity that was current before the step, although the step's activity had no `Parent`. That is undocumented, so the restore stays as a defensive rule.
 
 **Rejected alternatives**
 
@@ -100,7 +108,7 @@ Choose one at acceptance.
 
 ### Open questions for acceptance
 
-1. **Mechanism A or B.** After the spike, A is acceptable only if the remote-parent rule is relaxed for it, and if a sampler that decides on a root ID is accepted. Otherwise choose B. Only A leaves a single request activity, because it re-parents hosting's activity before start. Suppressing hosting's activity instead would need trust from placement, which this ADR rejects. If B is chosen, accept the two-span shape or link the local root to the continued context. The draft allows at most one link.
+1. **Mechanism: decided, B.** The A spike showed that A cannot mark the parent remote and samples a parentless root first, so the user chose B. Suppressing hosting's activity would need trust from placement, which this ADR rejects. Still open: accept the two-span shape as it is, or add one link between the local root and the continued context. The draft allows at most one link.
 2. **Other instrumentation.** OpenTelemetry's ASP.NET Core instrumentation and other `OnActivityImport` subscribers can re-parent independently. The host must disable or align them. Decide whether the Engine checks for this or only documents it.
 3. **The fixture.** The protected Small API fixture is HTTP/1.1 only and has server-side TLS only. The evidence below needs client certificates and HTTP/2.
 4. **Service-credential peers.** Decide whether they belong in a later slice.
@@ -120,7 +128,7 @@ Declare the checks before implementation. Run them over loopback HTTPS with real
 6. **End-user identity.** A validated end-user JWT without an allowlisted certificate is not trusted.
 7. **HTTP/2.** Several requests on one allowlisted connection each continue only their own value. An allowlisted connection and a non-allowlisted connection running at the same time do not leak context into each other.
 8. **GraphQL.** Sibling aliases observe one continued context, and continuation adds no dispatch.
-9. **Lifecycle (mechanism B).** Fault, cancellation and client abort each stop the activity exactly once and restore the previous current activity. Nothing keeps a reference to it.
+9. **Lifecycle (mechanism B).** Fault, cancellation and client abort each give exactly one stop notification. Inside the step, after `Stop()` and the restore, `Activity.Current` is the previous current activity. Nothing keeps a reference to the step's activity.
 10. **Allowlist removal.** After a peer is removed from the allowlist mid-connection, its next request on the same keep-alive or HTTP/2 connection stays a local root.
 11. **No echo.** No trace header is written to any response.
 12. **Control.** A host with the default propagator and no continuation adopts the caller's parent. This proves the checks can detect adoption.
