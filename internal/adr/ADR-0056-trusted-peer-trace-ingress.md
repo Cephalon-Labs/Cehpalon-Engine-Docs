@@ -47,7 +47,7 @@ Keep `LocalRootIngressPropagator` for every request. Add one opt-in, host-owned 
 
 **What continues**
 
-- Continuation needs exactly one `traceparent` value accepted by `TraceParent.ParseOrNull`. Only its trace ID and parent span ID are used. Under mechanism B the parent is marked remote (`ActivityContext` with `IsRemote`); mechanism A must show it can do the same (see its spike).
+- Continuation needs exactly one `traceparent` value accepted by `TraceParent.ParseOrNull`. Only its trace ID and parent span ID are used. Under mechanism B the parent is marked remote (`ActivityContext` with `IsRemote`). The spike showed that mechanism A cannot do the same (see open question 1).
 - Trace flags come from local sampling policy, never from the caller: the caller's sampled bit must not affect the local decision or go out again on egress.
 - Trace-ID continuity does not depend on sampling. An allowlisted request that local policy chooses not to record still carries the continued trace ID; it is only unrecorded.
 - `tracestate`, `baggage` and custom correlation headers are never applied.
@@ -74,6 +74,12 @@ Choose one at acceptance.
     - the hook can mark the parent as remote, since `SetParentId` does not set `HasRemoteParent`;
     - sampling runs after the parent is set, or the activity was already sampled as a parentless root before the hook ran.
   - If the spike shows either cannot hold, relax the remote-parent rule for A explicitly or choose B.
+- **Spike result (2026-12-08, M0, Windows only).** The [spike evidence](../evidence/trusted-peer-ingress/2026-12-08/README.md) shows that neither condition holds:
+  - `HasRemoteParent` stays `false` after `SetParentId`, and in .NET 11.0.0 `Activity` has no public API that sets it.
+  - Samplers run first and see a parentless root. A sampler that reads the trace ID decides on an ID that `SetParentId` then replaces.
+  - What did hold: continuation itself, local flags (once masked to `Recorded`), fallbacks, spoofed headers, HTTP/2 isolation, allowlist removal on HTTP/1.1, handshake refusal and no echo.
+  - Continuity without sampling relies on the hook's own `DiagnosticListener` subscription. Under a `None` sampler, hosting then creates an `Activity` with no source. It is never offered to a source sampler, and only listeners on the empty-name source see it.
+  - Another `OnActivityImport` subscriber can pre-empt the hook silently, because the first `SetParentId` wins. On .NET 11.0.0 the subscriber registered later ran first, but that order is not a documented contract.
 
 **B. Post-authentication step.** Middleware placed after exception handling and `UseAuthentication`, and before endpoint execution, starts one request-scoped activity whose remote parent is the validated value.
 
@@ -94,7 +100,7 @@ Choose one at acceptance.
 
 ### Open questions for acceptance
 
-1. **Mechanism A or B.** Only A leaves a single request activity, because it re-parents hosting's activity before start. Suppressing hosting's activity instead would need trust from placement, which this ADR rejects. If B is chosen, accept the two-span shape or link the local root to the continued context. The draft allows at most one link.
+1. **Mechanism A or B.** After the spike, A is acceptable only if the remote-parent rule is relaxed for it, and if a sampler that decides on a root ID is accepted. Otherwise choose B. Only A leaves a single request activity, because it re-parents hosting's activity before start. Suppressing hosting's activity instead would need trust from placement, which this ADR rejects. If B is chosen, accept the two-span shape or link the local root to the continued context. The draft allows at most one link.
 2. **Other instrumentation.** OpenTelemetry's ASP.NET Core instrumentation and other `OnActivityImport` subscribers can re-parent independently. The host must disable or align them. Decide whether the Engine checks for this or only documents it.
 3. **The fixture.** The protected Small API fixture is HTTP/1.1 only and has server-side TLS only. The evidence below needs client certificates and HTTP/2.
 4. **Service-credential peers.** Decide whether they belong in a later slice.

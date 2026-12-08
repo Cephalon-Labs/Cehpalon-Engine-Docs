@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-08 #18 trusted-peer trace ingress ADR (Proposed)](2026-12-08-trusted-peer-adr.md).
+Latest handoff: [2026-12-08 #18 ADR-0056 mechanism A spike](2026-12-08-trusted-peer-spike-a.md).
+Prior delivery: [2026-12-08 #18 trusted-peer trace ingress ADR (Proposed)](2026-12-08-trusted-peer-adr.md).
 Prior delivery: [2026-12-08 #18 Small API per-subject rate limit](2026-12-08-small-api-rate-limit.md).
 Prior delivery: [2026-12-08 #18 local-root ingress propagator](2026-12-08-local-root-ingress.md).
 Prior delivery: [2026-12-08 #18 metric census, HTTP/GraphQL rate budgets and #7/#8 card status](2026-12-08-telemetry-census-rate-and-card-status.md).
