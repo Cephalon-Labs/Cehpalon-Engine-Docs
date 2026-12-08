@@ -1,6 +1,6 @@
 # ADR-0056: Trusted-peer trace-context ingress
 
-**Status:** Proposed. It is not accepted, and no Engine code implements it. **Date:** 2026-12-08.
+**Status:** Proposed. It is not accepted. Engine #72 (`79fa639`, M0) implements mechanism B as the experimental opt-in step `TrustedPeerTraceContinuation`. **Date:** 2026-12-08.
 **Tracking:** #18, acceptance item 1 (propagation and sensitive-data policy). The identity boundaries of #7 and #8 apply. Maturity stays M0.
 
 ## Context
@@ -108,10 +108,10 @@ Keep `LocalRootIngressPropagator` for every request. Add one opt-in, host-owned 
 
 ### Open questions for acceptance
 
-1. **Mechanism: decided, B.** The A spike showed that A cannot mark the parent remote and samples a parentless root first, so the user chose B. Suppressing hosting's activity would need trust from placement, which this ADR rejects. Still open: accept the two-span shape as it is, or add one link between the local root and the continued context. The draft allows at most one link.
-2. **Other instrumentation.** OpenTelemetry's ASP.NET Core instrumentation and other `OnActivityImport` subscribers can re-parent independently. The host must disable or align them. Decide whether the Engine checks for this or only documents it.
+1. **Mechanism: decided, B.** The A spike showed that A cannot mark the parent remote and samples a parentless root first, so the user chose B. Suppressing hosting's activity would need trust from placement, which this ADR rejects. **Link: decided, none.** The user chose the two-span shape with no link between hosting's local root and the continued activity (2026-12-08).
+2. **Other instrumentation.** OpenTelemetry's ASP.NET Core instrumentation and other `OnActivityImport` subscribers can re-parent independently. The host must disable or align them. **Decided for M0: documented only.** The Http README says so; the Engine does not detect other subscribers.
 3. **The fixture.** The protected Small API fixture is HTTP/1.1 only and has server-side TLS only. The evidence below needs client certificates and HTTP/2.
-4. **Service-credential peers.** Decide whether they belong in a later slice.
+4. **Service-credential peers.** Deferred to a later slice. Engine #72 accepts only handshake client certificates.
 
 ## Evidence required before acceptance
 
@@ -134,5 +134,15 @@ Declare the checks before implementation. Run them over loopback HTTPS with real
 12. **Control.** A host with the default propagator and no continuation adopts the caller's parent. This proves the checks can detect adoption.
 
 **Out of scope:** span export, egress allowlists, broker and event carriers, proxies and deployment profiles (#19), and real IdP or service-credential qualification (#8). Neither this ADR nor its future evidence supports any benchmark, overhead or production claim.
+
+### Engine #72 coverage (M0, Windows only)
+
+- Items 1 to 5, 7, 10 and 11 have HTTP checks over loopback HTTPS (HTTP/1.1 and HTTP/2) with real fixture-CA client certificates.
+- Item 8 is a GraphQL check over plain HTTP, with a fixture middleware placing a certificate on the connection. TLS itself is covered only by the HTTP checks.
+- Item 9: exactly one stop notification on success, fault and client abort is checked. The restore inside the step is not observed.
+- Item 6 is only partial: a fixture principal without a certificate stays local, but no JWT or IdP is involved.
+- Item 12 rests on the Engine #70 control host. Three local mutations (ignoring the allowlist, caller flags with a local parent, removing the predicate guard) were each caught, and none was committed.
+- A throwing allowlist predicate leaves the request local with its status unchanged.
+- Listeners the host adds to the step's source may record more than hosting decided.
 
 [Draft contract](../planning/observability-contracts.md) · [Protected adapters](ADR-0008-protected-http-graphql-adapters.md) · [Local-root ingress handoff](../memory/2026-12-08-local-root-ingress.md)
