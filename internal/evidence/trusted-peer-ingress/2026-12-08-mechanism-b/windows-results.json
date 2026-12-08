@@ -1,0 +1,4142 @@
+{
+  "spike": "ADR-0056 mechanism B (post-authentication step) M0",
+  "runtime": ".NET 11.0.0",
+  "aspnetcore": "11.0.0.0",
+  "os": "Microsoft Windows 10.0.26300",
+  "claims": {
+    "h2_peak_requests_in_flight_on_server": 32,
+    "client_abort": "client-cancelled",
+    "handshake_refusal": {
+      "outcome": "refused:IOException",
+      "requests_processed_during_attempt": 0
+    },
+    "step_records": {
+      "hosting-all/allowlisted-duplicate": {
+        "outer": {
+          "trace": "63ee29bbc8b43f683ff5583a6fa12443",
+          "span": "9a2cb609e9f94d82",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/allowlisted-flags-00": {
+        "outer": {
+          "trace": "1472451b8ddd59eab09d8c1c4201afb3",
+          "span": "9f970257e8ef41f2",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "384cc48f87b29910cda1de7d1f42f5d1",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "384cc48f87b29910cda1de7d1f42f5d1"
+        },
+        "step_span": "d9756fac19f6de4a",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/allowlisted-flags-01": {
+        "outer": {
+          "trace": "2014f3f9ba6da4aa945377eba6458e23",
+          "span": "4f7c73d186c10d19",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "7a75ddc0a87a4b13ae536ec08985af46",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "7a75ddc0a87a4b13ae536ec08985af46"
+        },
+        "step_span": "7588d96bb242062b",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/allowlisted-malformed": {
+        "outer": {
+          "trace": "042e9b4499c34aa07863ea78ed2e894d",
+          "span": "8017d2ed8be38f64",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/allowlisted-missing": {
+        "outer": {
+          "trace": "ccd4aeaf70762c04bb2bc0f3ec5b1395",
+          "span": "6b9105c7504d10de",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/allowlisted-version-ff": {
+        "outer": {
+          "trace": "869d3f9aa4cafb9e5c802a43d0a9ece8",
+          "span": "3f229a80eff879eb",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-allowlisted-0": {
+        "outer": {
+          "trace": "df1a52ca381c5d4117f5eb1953ab445a",
+          "span": "f5028d9146f9e629",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "b910453309a6b3870bb754af58d01357",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "b910453309a6b3870bb754af58d01357"
+        },
+        "step_span": "e37e091f343ae283",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-1": {
+        "outer": {
+          "trace": "5fbc0fc8da6ea06d22a4e3547453adf3",
+          "span": "01bbaff1e7de3a55",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "cef095fd63cefaa7c1d7cdb5c75ffa62",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "cef095fd63cefaa7c1d7cdb5c75ffa62"
+        },
+        "step_span": "412992256a1c0e3d",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-10": {
+        "outer": {
+          "trace": "4f8b90717ed681a69a93762a7af3a9aa",
+          "span": "18d28b6ad69f6906",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "ff59c712644662001a3b6a7001e2d28a",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "ff59c712644662001a3b6a7001e2d28a"
+        },
+        "step_span": "5fd565628d2ecbcf",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-11": {
+        "outer": {
+          "trace": "c70078b450f2311e8d83830caf591225",
+          "span": "fa73c8cd1ef6490d",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "3bd038a2bc82c38cfb574220a36d883f",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "3bd038a2bc82c38cfb574220a36d883f"
+        },
+        "step_span": "e91257ff03ef1edf",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-12": {
+        "outer": {
+          "trace": "55ee7b13ace1cee90ee89eafd6d1ce0a",
+          "span": "2d3ca14c74f11bba",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "f7c35e389d646356d1d0a7772907ae3a",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "f7c35e389d646356d1d0a7772907ae3a"
+        },
+        "step_span": "22450ce892897465",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-13": {
+        "outer": {
+          "trace": "8e4e2ad0d0b605721ce8682fffd43a64",
+          "span": "717901ef46505852",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "720ba8c7e25c9afb650702c6700cf84e",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "720ba8c7e25c9afb650702c6700cf84e"
+        },
+        "step_span": "0c5f9296e402a949",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-14": {
+        "outer": {
+          "trace": "f3c799f9865dd1165393415c0891f071",
+          "span": "09580fc824b5645e",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "fdd77218a6e1d8c685b0970ff09e82be",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "fdd77218a6e1d8c685b0970ff09e82be"
+        },
+        "step_span": "917c81376bcd4484",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-15": {
+        "outer": {
+          "trace": "3668c650ca5453f3368c6faa66ef0f19",
+          "span": "7c5e65d2873cc9c5",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "0ed313ec7f608728f4452564cb836540",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "0ed313ec7f608728f4452564cb836540"
+        },
+        "step_span": "e96a1e9f81c0e228",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-2": {
+        "outer": {
+          "trace": "d2922b05e5fc196e256852c12472ef56",
+          "span": "9e5838ff78d7b703",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "bc477f176ed8ff6377c2c6830fed00e2",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "bc477f176ed8ff6377c2c6830fed00e2"
+        },
+        "step_span": "381690ff381f99fa",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-3": {
+        "outer": {
+          "trace": "4c0f87c3bc88dda87ffd33c2f722aa1f",
+          "span": "dae0578320571b0b",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "aafe56b50b0a208033e21f830a48a9f2",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "aafe56b50b0a208033e21f830a48a9f2"
+        },
+        "step_span": "1210a799d9442ebc",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-4": {
+        "outer": {
+          "trace": "6932bd37098972f665f7fc6bc65674bc",
+          "span": "9ea2d227eecc3426",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "dc02e0f615dea82fd337509c31c88261",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "dc02e0f615dea82fd337509c31c88261"
+        },
+        "step_span": "c6a0f2785a55506c",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-5": {
+        "outer": {
+          "trace": "5407411e78a45470937c3bd499aec4af",
+          "span": "6a3949a3dc963a99",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "0c7c5501f5f2b05847818bbb029106b0",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "0c7c5501f5f2b05847818bbb029106b0"
+        },
+        "step_span": "94297556d0e12a8d",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-6": {
+        "outer": {
+          "trace": "e8b31cce7edbbbd64b0b86567e96a8a1",
+          "span": "f669680b76b14c49",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "a22ad3ddd548539f954d5f1ab5285f92",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "a22ad3ddd548539f954d5f1ab5285f92"
+        },
+        "step_span": "7fd7ba207651a97c",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-7": {
+        "outer": {
+          "trace": "bde27e598ca27e4c25af0ce9ecb970cc",
+          "span": "f071a66203ff906d",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "d6af198d26f111751e997fc7a8a788b0",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "d6af198d26f111751e997fc7a8a788b0"
+        },
+        "step_span": "b0e01f88c350d189",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-8": {
+        "outer": {
+          "trace": "77124a7394aeb33517e6837cff329943",
+          "span": "cbf4eb9b3f23bdb5",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "8d2f8b46e75c3ffef0f6c76e2b6c528a",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "8d2f8b46e75c3ffef0f6c76e2b6c528a"
+        },
+        "step_span": "72d9f50e6840ff16",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-allowlisted-9": {
+        "outer": {
+          "trace": "33fa9b850119f94e96eab9ffa184389f",
+          "span": "1a3c245a94370e31",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "0192c1a3996f88633556748f1f54778e",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "0192c1a3996f88633556748f1f54778e"
+        },
+        "step_span": "b6c3bfa8e85a3a90",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/h2-not-allowlisted-0": {
+        "outer": {
+          "trace": "ceb0bcb19c5d550dbf6f3a78e9c1f06e",
+          "span": "97d4ec0377f68f09",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-1": {
+        "outer": {
+          "trace": "8999eab1a2fd4a27105c52aa758cde7a",
+          "span": "ed0ba25558eff766",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-10": {
+        "outer": {
+          "trace": "57a479ead0fdc871571dcc8306f553b3",
+          "span": "8930f78f74f8b47f",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-11": {
+        "outer": {
+          "trace": "2fd3d34761b823eb145da9c885e20a00",
+          "span": "e8a20ed5effd8a71",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-12": {
+        "outer": {
+          "trace": "c4723d9b7f21b16cf098301ba4d12ae0",
+          "span": "ae42097edbc4960e",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-13": {
+        "outer": {
+          "trace": "52ce8c6ea086d6551078ba83a74ed294",
+          "span": "f9318d4a907b9cc1",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-14": {
+        "outer": {
+          "trace": "34b202ff15989729452a73ecc192270c",
+          "span": "dc28981b1ae98b7f",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-15": {
+        "outer": {
+          "trace": "0fedfd94714885e7df9042b3e25398e8",
+          "span": "5d3b0d9d8872b027",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-2": {
+        "outer": {
+          "trace": "1d7d9682ec0d699911c071701be8041b",
+          "span": "f1d198a0eafe4f8c",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-3": {
+        "outer": {
+          "trace": "dc21c7779e598cdd62d45399dc91ba2c",
+          "span": "c7cbfc561d0a5795",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-4": {
+        "outer": {
+          "trace": "bd46ea90274bc13287dd50f276476cc3",
+          "span": "1d559c43f6e936dd",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-5": {
+        "outer": {
+          "trace": "f1e60ad1f09f5a37bd31fae2f8d46882",
+          "span": "669195e0988a510b",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-6": {
+        "outer": {
+          "trace": "5ed1560d2d6a58269a276a55dd311df4",
+          "span": "74c65280fc0e24c1",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-7": {
+        "outer": {
+          "trace": "12ff11314d222c2ac1162ab25c7df917",
+          "span": "f34d15cb534d4937",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-8": {
+        "outer": {
+          "trace": "57aa3836093fe7b7af9858d531b82c44",
+          "span": "50472d3111ffbf66",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/h2-not-allowlisted-9": {
+        "outer": {
+          "trace": "58374f41942c0f326b88a9ade7007da1",
+          "span": "7a4080dd0d49bccb",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/lifecycle-client-abort": {
+        "outer": {
+          "trace": "1308de231804cf650fbd13bfc34e73cc",
+          "span": "362eb3a8a62bcf42",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "94a9ee2ae256c4f885ee6107d1ce5e38",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "94a9ee2ae256c4f885ee6107d1ce5e38"
+        },
+        "step_span": "5d9d541954574829",
+        "decision": "step:started",
+        "exception": "TaskCanceledException",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/lifecycle-fault": {
+        "outer": {
+          "trace": "7049c27ae3c9cede9c30cdad215f1fd3",
+          "span": "e5814cadcc4bb13d",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "bbfd2014c4064f061e5bdb16ff9a3a66",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "bbfd2014c4064f061e5bdb16ff9a3a66"
+        },
+        "step_span": "054e64a6f75567f4",
+        "decision": "step:started",
+        "exception": "InvalidOperationException",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/no-client-certificate": {
+        "outer": {
+          "trace": "7c624266112059aacbd61fa6fc8c529e",
+          "span": "bc6905554d89c5d2",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/not-allowlisted": {
+        "outer": {
+          "trace": "b99f1b1bb24000b58289d1f68f9f3ec0",
+          "span": "5036714230b5b170",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/not-allowlisted-spoofed-headers": {
+        "outer": {
+          "trace": "536f7feb0ab2cc18ca9155f9de401606",
+          "span": "7dbd3d9c15e8caa8",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/removal-after-h1": {
+        "outer": {
+          "trace": "f983be40bd08a7ab8ddcb4526d7afa25",
+          "span": "e0cec63d0bfcb4a2",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/removal-after-h2": {
+        "outer": {
+          "trace": "f53285f33858ba353bb2cc9e69d6220a",
+          "span": "fabc464493c375e1",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-all/removal-before-h1": {
+        "outer": {
+          "trace": "371cf39a03b0abec1ee8188407d89324",
+          "span": "17b770449796dd4d",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "278d95c410614835de15aebeff7894b5",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "278d95c410614835de15aebeff7894b5"
+        },
+        "step_span": "d6cf5a0eeb4825d4",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-all/removal-before-h2": {
+        "outer": {
+          "trace": "c12591c9531c77ce0d96bb3fe2adb9d2",
+          "span": "cdea820a53a23758",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "82b42e962d8c546b410e1c5aa99f98e1",
+          "parent_is_remote": true,
+          "parent_flags": "Recorded",
+          "trace_id_seen": "82b42e962d8c546b410e1c5aa99f98e1"
+        },
+        "step_span": "431ce188838fde95",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-none/allowlisted-duplicate": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-none/allowlisted-flags-00": {
+        "outer": null,
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "b30f5f3b911b0df5bf54a00a017502c4",
+          "parent_is_remote": true,
+          "parent_flags": "None",
+          "trace_id_seen": "b30f5f3b911b0df5bf54a00a017502c4"
+        },
+        "step_span": "6fa8f9d7345a2631",
+        "decision": "step:started",
+        "current_after_stop": null,
+        "stop_count": 1
+      },
+      "hosting-none/allowlisted-flags-01": {
+        "outer": null,
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "8daab1d13bbfe0630a1f0e8a922316cd",
+          "parent_is_remote": true,
+          "parent_flags": "None",
+          "trace_id_seen": "8daab1d13bbfe0630a1f0e8a922316cd"
+        },
+        "step_span": "37d8d5269d07a340",
+        "decision": "step:started",
+        "current_after_stop": null,
+        "stop_count": 1
+      },
+      "hosting-none/allowlisted-malformed": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-none/allowlisted-missing": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-none/allowlisted-version-ff": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-none/no-client-certificate": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-none/not-allowlisted": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-none/not-allowlisted-spoofed-headers": {
+        "outer": null,
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": null,
+        "stop_count": 0
+      },
+      "hosting-propagation/allowlisted-duplicate": {
+        "outer": {
+          "trace": "f5c6330fc7011b196f0fee4a19d3d422",
+          "span": "3a58379fe283fae7",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-propagation/allowlisted-flags-00": {
+        "outer": {
+          "trace": "88fb53506b7f638da01c330ff5a497b6",
+          "span": "c46c5462b11dac19",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "19d008bfde539eb153f438513e5843c4",
+          "parent_is_remote": true,
+          "parent_flags": "None",
+          "trace_id_seen": "19d008bfde539eb153f438513e5843c4"
+        },
+        "step_span": "bd9110b775d8c46b",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-propagation/allowlisted-flags-01": {
+        "outer": {
+          "trace": "ca3ef5195afc61f3d119e8c55b2909a1",
+          "span": "a3466679badea814",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "step_sample": {
+          "parent_trace": "ee7e64cbe10ace2e511775b05588d1e9",
+          "parent_is_remote": true,
+          "parent_flags": "None",
+          "trace_id_seen": "ee7e64cbe10ace2e511775b05588d1e9"
+        },
+        "step_span": "52d2486d0fb3e81a",
+        "decision": "step:started",
+        "current_after_stop": "previous",
+        "stop_count": 1
+      },
+      "hosting-propagation/allowlisted-malformed": {
+        "outer": {
+          "trace": "0c3b78bf88b6648bdae07e17ac45a179",
+          "span": "dbad18c31e63c03c",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-propagation/allowlisted-missing": {
+        "outer": {
+          "trace": "702a61f70205c8a29c6f45fc9faeae90",
+          "span": "ebde4912a7137cc3",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-propagation/allowlisted-version-ff": {
+        "outer": {
+          "trace": "0fa38875924eb9ac2d4eb39b0cfa33c7",
+          "span": "f79ec0d0d977d62b",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:value",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-propagation/no-client-certificate": {
+        "outer": {
+          "trace": "ffe4203ca9d4a11b825c534c6ca05871",
+          "span": "3837cac04cf73492",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-propagation/not-allowlisted": {
+        "outer": {
+          "trace": "0385abc17c2727c80ea7f34556b8075b",
+          "span": "8d4e8f5ef068a7ae",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      },
+      "hosting-propagation/not-allowlisted-spoofed-headers": {
+        "outer": {
+          "trace": "509239c1300d0cefdaecdc8d864eeb54",
+          "span": "adcdfef7dfe1f50c",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "previous_is_outer": true,
+        "decision": "local-root:peer",
+        "current_after_stop": "previous",
+        "stop_count": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "mode": "hosting-all",
+      "case": "allowlisted-flags-01",
+      "status": 200,
+      "caller_traceparent": "00-7a75ddc0a87a4b13ae536ec08985af46-9487cc3155bb4434-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BJ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "7a75ddc0a87a4b13ae536ec08985af46",
+          "span": "7588d96bb242062b",
+          "parent_span": "9487cc3155bb4434",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-7a75ddc0a87a4b13ae536ec08985af46-7588d96bb242062b-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "2014f3f9ba6da4aa945377eba6458e23",
+            "span": "4f7c73d186c10d19",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "7a75ddc0a87a4b13ae536ec08985af46",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "7a75ddc0a87a4b13ae536ec08985af46"
+          },
+          "step_span": "7588d96bb242062b",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "allowlisted-flags-00",
+      "status": 200,
+      "caller_traceparent": "00-384cc48f87b29910cda1de7d1f42f5d1-ceb9932508a14672-00",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BJ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "384cc48f87b29910cda1de7d1f42f5d1",
+          "span": "d9756fac19f6de4a",
+          "parent_span": "ceb9932508a14672",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-384cc48f87b29910cda1de7d1f42f5d1-d9756fac19f6de4a-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "1472451b8ddd59eab09d8c1c4201afb3",
+            "span": "9f970257e8ef41f2",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "384cc48f87b29910cda1de7d1f42f5d1",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "384cc48f87b29910cda1de7d1f42f5d1"
+          },
+          "step_span": "d9756fac19f6de4a",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "allowlisted-missing",
+      "status": 200,
+      "caller_traceparent": null,
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BJ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "ccd4aeaf70762c04bb2bc0f3ec5b1395",
+          "span": "6b9105c7504d10de",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-ccd4aeaf70762c04bb2bc0f3ec5b1395-6b9105c7504d10de-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "ccd4aeaf70762c04bb2bc0f3ec5b1395",
+            "span": "6b9105c7504d10de",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "allowlisted-duplicate",
+      "status": 200,
+      "caller_traceparent": "00-881319b230ed426685a544091306b4ae-b8d3a9426418d9ed-01 | 00-a496f2148f4c849e07201d3edf49b419-783ce3debe7b55e7-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BJ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "63ee29bbc8b43f683ff5583a6fa12443",
+          "span": "9a2cb609e9f94d82",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-63ee29bbc8b43f683ff5583a6fa12443-9a2cb609e9f94d82-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "63ee29bbc8b43f683ff5583a6fa12443",
+            "span": "9a2cb609e9f94d82",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "allowlisted-malformed",
+      "status": 200,
+      "caller_traceparent": "00-zz00000000000000000000000000000000000000000000000000",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BJ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "042e9b4499c34aa07863ea78ed2e894d",
+          "span": "8017d2ed8be38f64",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-042e9b4499c34aa07863ea78ed2e894d-8017d2ed8be38f64-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "042e9b4499c34aa07863ea78ed2e894d",
+            "span": "8017d2ed8be38f64",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "allowlisted-version-ff",
+      "status": 200,
+      "caller_traceparent": "ff-5d49a38bfec103f54e6a7ec14c026abe-8591b667369f58c0-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BJ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "869d3f9aa4cafb9e5c802a43d0a9ece8",
+          "span": "3f229a80eff879eb",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-869d3f9aa4cafb9e5c802a43d0a9ece8-3f229a80eff879eb-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "869d3f9aa4cafb9e5c802a43d0a9ece8",
+            "span": "3f229a80eff879eb",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "not-allowlisted",
+      "status": 200,
+      "caller_traceparent": "00-f72eaa01ae5073ebcc498ac7750220f6-ea722136e77f3cd0-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BK",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "b99f1b1bb24000b58289d1f68f9f3ec0",
+          "span": "5036714230b5b170",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-b99f1b1bb24000b58289d1f68f9f3ec0-5036714230b5b170-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "b99f1b1bb24000b58289d1f68f9f3ec0",
+            "span": "5036714230b5b170",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "not-allowlisted-spoofed-headers",
+      "status": 200,
+      "caller_traceparent": "00-1c4fa507caa6e960c79c091a4d3ad6fd-2af7debc6a683141-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BK",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "536f7feb0ab2cc18ca9155f9de401606",
+          "span": "7dbd3d9c15e8caa8",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-536f7feb0ab2cc18ca9155f9de401606-7dbd3d9c15e8caa8-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "536f7feb0ab2cc18ca9155f9de401606",
+            "span": "7dbd3d9c15e8caa8",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "no-client-certificate",
+      "status": 200,
+      "caller_traceparent": "00-1e10d02c211f0af9310d1293d77a4101-3d22cd920cc47b9d-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BL",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "7c624266112059aacbd61fa6fc8c529e",
+          "span": "bc6905554d89c5d2",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-7c624266112059aacbd61fa6fc8c529e-bc6905554d89c5d2-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "7c624266112059aacbd61fa6fc8c529e",
+            "span": "bc6905554d89c5d2",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "allowlisted-flags-01",
+      "status": 200,
+      "caller_traceparent": "00-ee7e64cbe10ace2e511775b05588d1e9-d05db0836fd664bc-01",
+      "observed": "continued",
+      "egress_flags": "00",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BM",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "ee7e64cbe10ace2e511775b05588d1e9",
+          "span": "52d2486d0fb3e81a",
+          "parent_span": "d05db0836fd664bc",
+          "has_remote_parent": true,
+          "recorded": false,
+          "all_data": false,
+          "flags": "None",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-ee7e64cbe10ace2e511775b05588d1e9-52d2486d0fb3e81a-00",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "ca3ef5195afc61f3d119e8c55b2909a1",
+            "span": "a3466679badea814",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "ee7e64cbe10ace2e511775b05588d1e9",
+            "parent_is_remote": true,
+            "parent_flags": "None",
+            "trace_id_seen": "ee7e64cbe10ace2e511775b05588d1e9"
+          },
+          "step_span": "52d2486d0fb3e81a",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "allowlisted-flags-00",
+      "status": 200,
+      "caller_traceparent": "00-19d008bfde539eb153f438513e5843c4-e6a8980b9af1c02c-00",
+      "observed": "continued",
+      "egress_flags": "00",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BM",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "19d008bfde539eb153f438513e5843c4",
+          "span": "bd9110b775d8c46b",
+          "parent_span": "e6a8980b9af1c02c",
+          "has_remote_parent": true,
+          "recorded": false,
+          "all_data": false,
+          "flags": "None",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-19d008bfde539eb153f438513e5843c4-bd9110b775d8c46b-00",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "88fb53506b7f638da01c330ff5a497b6",
+            "span": "c46c5462b11dac19",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "19d008bfde539eb153f438513e5843c4",
+            "parent_is_remote": true,
+            "parent_flags": "None",
+            "trace_id_seen": "19d008bfde539eb153f438513e5843c4"
+          },
+          "step_span": "bd9110b775d8c46b",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "allowlisted-missing",
+      "status": 200,
+      "caller_traceparent": null,
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BM",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "702a61f70205c8a29c6f45fc9faeae90",
+          "span": "ebde4912a7137cc3",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-702a61f70205c8a29c6f45fc9faeae90-ebde4912a7137cc3-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "702a61f70205c8a29c6f45fc9faeae90",
+            "span": "ebde4912a7137cc3",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "allowlisted-duplicate",
+      "status": 200,
+      "caller_traceparent": "00-9e574ea547fc13210330c819f9626c04-de5f88dc65ee453d-01 | 00-7b184e4bfefb0b865fba5b2d125d367b-2ae4ceba7c977783-01",
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BM",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "f5c6330fc7011b196f0fee4a19d3d422",
+          "span": "3a58379fe283fae7",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-f5c6330fc7011b196f0fee4a19d3d422-3a58379fe283fae7-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "f5c6330fc7011b196f0fee4a19d3d422",
+            "span": "3a58379fe283fae7",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "allowlisted-malformed",
+      "status": 200,
+      "caller_traceparent": "00-zz00000000000000000000000000000000000000000000000000",
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BM",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "0c3b78bf88b6648bdae07e17ac45a179",
+          "span": "dbad18c31e63c03c",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0c3b78bf88b6648bdae07e17ac45a179-dbad18c31e63c03c-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "0c3b78bf88b6648bdae07e17ac45a179",
+            "span": "dbad18c31e63c03c",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "allowlisted-version-ff",
+      "status": 200,
+      "caller_traceparent": "ff-6a710b2b4f0a025c68d0574e484c87ba-dea517a299e46e06-01",
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BM",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "0fa38875924eb9ac2d4eb39b0cfa33c7",
+          "span": "f79ec0d0d977d62b",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0fa38875924eb9ac2d4eb39b0cfa33c7-f79ec0d0d977d62b-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "0fa38875924eb9ac2d4eb39b0cfa33c7",
+            "span": "f79ec0d0d977d62b",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "not-allowlisted",
+      "status": 200,
+      "caller_traceparent": "00-cd293cb551552040948c707a9281f906-f2f856acd08d4524-01",
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BN",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "0385abc17c2727c80ea7f34556b8075b",
+          "span": "8d4e8f5ef068a7ae",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0385abc17c2727c80ea7f34556b8075b-8d4e8f5ef068a7ae-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "0385abc17c2727c80ea7f34556b8075b",
+            "span": "8d4e8f5ef068a7ae",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "not-allowlisted-spoofed-headers",
+      "status": 200,
+      "caller_traceparent": "00-8e3b68ca0b573266e38ed8f61e6977bb-3032037e5a128786-01",
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BN",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "509239c1300d0cefdaecdc8d864eeb54",
+          "span": "adcdfef7dfe1f50c",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-509239c1300d0cefdaecdc8d864eeb54-adcdfef7dfe1f50c-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "509239c1300d0cefdaecdc8d864eeb54",
+            "span": "adcdfef7dfe1f50c",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-propagation",
+      "case": "no-client-certificate",
+      "status": 200,
+      "caller_traceparent": "00-494aacd126aa42e98e279078ecf9ab30-e5b07442f24bcfee-01",
+      "observed": "local",
+      "egress_flags": "02",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BO",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "ffe4203ca9d4a11b825c534c6ca05871",
+          "span": "3837cac04cf73492",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": false,
+          "all_data": false,
+          "flags": "RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-ffe4203ca9d4a11b825c534c6ca05871-3837cac04cf73492-02",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "ffe4203ca9d4a11b825c534c6ca05871",
+            "span": "3837cac04cf73492",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": false,
+            "all_data": false,
+            "flags": "RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "allowlisted-flags-01",
+      "status": 200,
+      "caller_traceparent": "00-8daab1d13bbfe0630a1f0e8a922316cd-f02b5038eff408a0-01",
+      "observed": "continued",
+      "egress_flags": "00",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BP",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "8daab1d13bbfe0630a1f0e8a922316cd",
+          "span": "37d8d5269d07a340",
+          "parent_span": "f02b5038eff408a0",
+          "has_remote_parent": true,
+          "recorded": false,
+          "all_data": false,
+          "flags": "None",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-8daab1d13bbfe0630a1f0e8a922316cd-37d8d5269d07a340-00",
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "8daab1d13bbfe0630a1f0e8a922316cd",
+            "parent_is_remote": true,
+            "parent_flags": "None",
+            "trace_id_seen": "8daab1d13bbfe0630a1f0e8a922316cd"
+          },
+          "step_span": "37d8d5269d07a340",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "allowlisted-flags-00",
+      "status": 200,
+      "caller_traceparent": "00-b30f5f3b911b0df5bf54a00a017502c4-91a6008221e1f0ea-00",
+      "observed": "continued",
+      "egress_flags": "00",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BP",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "b30f5f3b911b0df5bf54a00a017502c4",
+          "span": "6fa8f9d7345a2631",
+          "parent_span": "91a6008221e1f0ea",
+          "has_remote_parent": true,
+          "recorded": false,
+          "all_data": false,
+          "flags": "None",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-b30f5f3b911b0df5bf54a00a017502c4-6fa8f9d7345a2631-00",
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "b30f5f3b911b0df5bf54a00a017502c4",
+            "parent_is_remote": true,
+            "parent_flags": "None",
+            "trace_id_seen": "b30f5f3b911b0df5bf54a00a017502c4"
+          },
+          "step_span": "6fa8f9d7345a2631",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "allowlisted-missing",
+      "status": 200,
+      "caller_traceparent": null,
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BP",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "allowlisted-duplicate",
+      "status": 200,
+      "caller_traceparent": "00-5719d2adaa3876bf89c595c518fab868-e4e9aaf16b12d67c-01 | 00-4b8ef6c764a45eaacecf57cc259e2d4a-5fcaad8a4c6bec23-01",
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BP",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "allowlisted-malformed",
+      "status": 200,
+      "caller_traceparent": "00-zz00000000000000000000000000000000000000000000000000",
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BP",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "allowlisted-version-ff",
+      "status": 200,
+      "caller_traceparent": "ff-378972b42b76125fec2c103372e85b17-6c369912fd0a6417-01",
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BP",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:value"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "not-allowlisted",
+      "status": 200,
+      "caller_traceparent": "00-66ffcd3a46647534c21bc56000cab236-d1bf4ed3fcb47bca-01",
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BQ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "not-allowlisted-spoofed-headers",
+      "status": 200,
+      "caller_traceparent": "00-52fd85a0bca7487f4fc1addfeff57704-96fae77ffc48cae2-01",
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BQ",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-none",
+      "case": "no-client-certificate",
+      "status": 200,
+      "caller_traceparent": "00-b3d51901439fc7d358ed281ea19f7c3d-2e8bfc76f0721784-01",
+      "observed": "no-activity",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BR",
+        "protocol": "HTTP/1.1",
+        "handler_activity": null,
+        "egress_traceparent": null,
+        "egress_tracestate": null,
+        "step": {
+          "outer": null,
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-0",
+      "status": 200,
+      "caller_traceparent": "00-b910453309a6b3870bb754af58d01357-1d1998b11aa44d67-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "b910453309a6b3870bb754af58d01357",
+          "span": "e37e091f343ae283",
+          "parent_span": "1d1998b11aa44d67",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-b910453309a6b3870bb754af58d01357-e37e091f343ae283-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "df1a52ca381c5d4117f5eb1953ab445a",
+            "span": "f5028d9146f9e629",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "b910453309a6b3870bb754af58d01357",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "b910453309a6b3870bb754af58d01357"
+          },
+          "step_span": "e37e091f343ae283",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-0",
+      "status": 200,
+      "caller_traceparent": "00-7be76f81e7d2ca8fab9b31fd49bd1516-cb1ea802e26eed24-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "ceb0bcb19c5d550dbf6f3a78e9c1f06e",
+          "span": "97d4ec0377f68f09",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-ceb0bcb19c5d550dbf6f3a78e9c1f06e-97d4ec0377f68f09-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "ceb0bcb19c5d550dbf6f3a78e9c1f06e",
+            "span": "97d4ec0377f68f09",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-1",
+      "status": 200,
+      "caller_traceparent": "00-cef095fd63cefaa7c1d7cdb5c75ffa62-b2f7f4b0870170ba-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "cef095fd63cefaa7c1d7cdb5c75ffa62",
+          "span": "412992256a1c0e3d",
+          "parent_span": "b2f7f4b0870170ba",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-cef095fd63cefaa7c1d7cdb5c75ffa62-412992256a1c0e3d-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "5fbc0fc8da6ea06d22a4e3547453adf3",
+            "span": "01bbaff1e7de3a55",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "cef095fd63cefaa7c1d7cdb5c75ffa62",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "cef095fd63cefaa7c1d7cdb5c75ffa62"
+          },
+          "step_span": "412992256a1c0e3d",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-1",
+      "status": 200,
+      "caller_traceparent": "00-0ae8510ba6b5e0521c9c0bcdf68f0683-636767b0152a224d-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "8999eab1a2fd4a27105c52aa758cde7a",
+          "span": "ed0ba25558eff766",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-8999eab1a2fd4a27105c52aa758cde7a-ed0ba25558eff766-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "8999eab1a2fd4a27105c52aa758cde7a",
+            "span": "ed0ba25558eff766",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-2",
+      "status": 200,
+      "caller_traceparent": "00-bc477f176ed8ff6377c2c6830fed00e2-c595c88ce2c708c5-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "bc477f176ed8ff6377c2c6830fed00e2",
+          "span": "381690ff381f99fa",
+          "parent_span": "c595c88ce2c708c5",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-bc477f176ed8ff6377c2c6830fed00e2-381690ff381f99fa-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "d2922b05e5fc196e256852c12472ef56",
+            "span": "9e5838ff78d7b703",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "bc477f176ed8ff6377c2c6830fed00e2",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "bc477f176ed8ff6377c2c6830fed00e2"
+          },
+          "step_span": "381690ff381f99fa",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-2",
+      "status": 200,
+      "caller_traceparent": "00-39901e6bd052aae0217262b2b01885ef-2eab84f1bca7ee48-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "1d7d9682ec0d699911c071701be8041b",
+          "span": "f1d198a0eafe4f8c",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-1d7d9682ec0d699911c071701be8041b-f1d198a0eafe4f8c-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "1d7d9682ec0d699911c071701be8041b",
+            "span": "f1d198a0eafe4f8c",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-3",
+      "status": 200,
+      "caller_traceparent": "00-aafe56b50b0a208033e21f830a48a9f2-fcc10a4b1685b458-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "aafe56b50b0a208033e21f830a48a9f2",
+          "span": "1210a799d9442ebc",
+          "parent_span": "fcc10a4b1685b458",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-aafe56b50b0a208033e21f830a48a9f2-1210a799d9442ebc-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "4c0f87c3bc88dda87ffd33c2f722aa1f",
+            "span": "dae0578320571b0b",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "aafe56b50b0a208033e21f830a48a9f2",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "aafe56b50b0a208033e21f830a48a9f2"
+          },
+          "step_span": "1210a799d9442ebc",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-3",
+      "status": 200,
+      "caller_traceparent": "00-a6bfcaa040ccb01b99c3e045806d05fd-6d0a6e6b40d24c83-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "dc21c7779e598cdd62d45399dc91ba2c",
+          "span": "c7cbfc561d0a5795",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-dc21c7779e598cdd62d45399dc91ba2c-c7cbfc561d0a5795-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "dc21c7779e598cdd62d45399dc91ba2c",
+            "span": "c7cbfc561d0a5795",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-4",
+      "status": 200,
+      "caller_traceparent": "00-dc02e0f615dea82fd337509c31c88261-1d2b2de91e9f1c3b-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "dc02e0f615dea82fd337509c31c88261",
+          "span": "c6a0f2785a55506c",
+          "parent_span": "1d2b2de91e9f1c3b",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-dc02e0f615dea82fd337509c31c88261-c6a0f2785a55506c-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "6932bd37098972f665f7fc6bc65674bc",
+            "span": "9ea2d227eecc3426",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "dc02e0f615dea82fd337509c31c88261",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "dc02e0f615dea82fd337509c31c88261"
+          },
+          "step_span": "c6a0f2785a55506c",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-4",
+      "status": 200,
+      "caller_traceparent": "00-f5c5dfbec3825d53b15d18ef8b681766-e19fd3f083b37291-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "bd46ea90274bc13287dd50f276476cc3",
+          "span": "1d559c43f6e936dd",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-bd46ea90274bc13287dd50f276476cc3-1d559c43f6e936dd-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "bd46ea90274bc13287dd50f276476cc3",
+            "span": "1d559c43f6e936dd",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-5",
+      "status": 200,
+      "caller_traceparent": "00-0c7c5501f5f2b05847818bbb029106b0-7fbf1e34a2add42d-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "0c7c5501f5f2b05847818bbb029106b0",
+          "span": "94297556d0e12a8d",
+          "parent_span": "7fbf1e34a2add42d",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0c7c5501f5f2b05847818bbb029106b0-94297556d0e12a8d-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "5407411e78a45470937c3bd499aec4af",
+            "span": "6a3949a3dc963a99",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "0c7c5501f5f2b05847818bbb029106b0",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "0c7c5501f5f2b05847818bbb029106b0"
+          },
+          "step_span": "94297556d0e12a8d",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-5",
+      "status": 200,
+      "caller_traceparent": "00-e687dc565506021b0c1c820c8e04cf5e-4f82ea8f1ce509f2-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "f1e60ad1f09f5a37bd31fae2f8d46882",
+          "span": "669195e0988a510b",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-f1e60ad1f09f5a37bd31fae2f8d46882-669195e0988a510b-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "f1e60ad1f09f5a37bd31fae2f8d46882",
+            "span": "669195e0988a510b",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-6",
+      "status": 200,
+      "caller_traceparent": "00-a22ad3ddd548539f954d5f1ab5285f92-9f87787f973ca043-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "a22ad3ddd548539f954d5f1ab5285f92",
+          "span": "7fd7ba207651a97c",
+          "parent_span": "9f87787f973ca043",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-a22ad3ddd548539f954d5f1ab5285f92-7fd7ba207651a97c-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "e8b31cce7edbbbd64b0b86567e96a8a1",
+            "span": "f669680b76b14c49",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "a22ad3ddd548539f954d5f1ab5285f92",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "a22ad3ddd548539f954d5f1ab5285f92"
+          },
+          "step_span": "7fd7ba207651a97c",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-6",
+      "status": 200,
+      "caller_traceparent": "00-b6a0d9cac0c385da32e7726fda2be6ae-886936005b8051c8-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "5ed1560d2d6a58269a276a55dd311df4",
+          "span": "74c65280fc0e24c1",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-5ed1560d2d6a58269a276a55dd311df4-74c65280fc0e24c1-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "5ed1560d2d6a58269a276a55dd311df4",
+            "span": "74c65280fc0e24c1",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-7",
+      "status": 200,
+      "caller_traceparent": "00-d6af198d26f111751e997fc7a8a788b0-c31889cbfa044712-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "d6af198d26f111751e997fc7a8a788b0",
+          "span": "b0e01f88c350d189",
+          "parent_span": "c31889cbfa044712",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-d6af198d26f111751e997fc7a8a788b0-b0e01f88c350d189-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "bde27e598ca27e4c25af0ce9ecb970cc",
+            "span": "f071a66203ff906d",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "d6af198d26f111751e997fc7a8a788b0",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "d6af198d26f111751e997fc7a8a788b0"
+          },
+          "step_span": "b0e01f88c350d189",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-7",
+      "status": 200,
+      "caller_traceparent": "00-d2b416d04b795dc78b992c0030de35e0-b5a519f9636ee135-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "12ff11314d222c2ac1162ab25c7df917",
+          "span": "f34d15cb534d4937",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-12ff11314d222c2ac1162ab25c7df917-f34d15cb534d4937-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "12ff11314d222c2ac1162ab25c7df917",
+            "span": "f34d15cb534d4937",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-8",
+      "status": 200,
+      "caller_traceparent": "00-8d2f8b46e75c3ffef0f6c76e2b6c528a-872f6423d3738fc5-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "8d2f8b46e75c3ffef0f6c76e2b6c528a",
+          "span": "72d9f50e6840ff16",
+          "parent_span": "872f6423d3738fc5",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-8d2f8b46e75c3ffef0f6c76e2b6c528a-72d9f50e6840ff16-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "77124a7394aeb33517e6837cff329943",
+            "span": "cbf4eb9b3f23bdb5",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "8d2f8b46e75c3ffef0f6c76e2b6c528a",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "8d2f8b46e75c3ffef0f6c76e2b6c528a"
+          },
+          "step_span": "72d9f50e6840ff16",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-8",
+      "status": 200,
+      "caller_traceparent": "00-ea3ae6789ad805a5efd0ba1f702b7400-4e7bd8456216972b-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "57aa3836093fe7b7af9858d531b82c44",
+          "span": "50472d3111ffbf66",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-57aa3836093fe7b7af9858d531b82c44-50472d3111ffbf66-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "57aa3836093fe7b7af9858d531b82c44",
+            "span": "50472d3111ffbf66",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-9",
+      "status": 200,
+      "caller_traceparent": "00-0192c1a3996f88633556748f1f54778e-85d1ff1aea802843-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "0192c1a3996f88633556748f1f54778e",
+          "span": "b6c3bfa8e85a3a90",
+          "parent_span": "85d1ff1aea802843",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0192c1a3996f88633556748f1f54778e-b6c3bfa8e85a3a90-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "33fa9b850119f94e96eab9ffa184389f",
+            "span": "1a3c245a94370e31",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "0192c1a3996f88633556748f1f54778e",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "0192c1a3996f88633556748f1f54778e"
+          },
+          "step_span": "b6c3bfa8e85a3a90",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-9",
+      "status": 200,
+      "caller_traceparent": "00-bad9759831408a72c0e2c7caf4b246fa-035e0a2b5c77faae-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "58374f41942c0f326b88a9ade7007da1",
+          "span": "7a4080dd0d49bccb",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-58374f41942c0f326b88a9ade7007da1-7a4080dd0d49bccb-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "58374f41942c0f326b88a9ade7007da1",
+            "span": "7a4080dd0d49bccb",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-10",
+      "status": 200,
+      "caller_traceparent": "00-ff59c712644662001a3b6a7001e2d28a-1df3bd606cfd5308-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "ff59c712644662001a3b6a7001e2d28a",
+          "span": "5fd565628d2ecbcf",
+          "parent_span": "1df3bd606cfd5308",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-ff59c712644662001a3b6a7001e2d28a-5fd565628d2ecbcf-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "4f8b90717ed681a69a93762a7af3a9aa",
+            "span": "18d28b6ad69f6906",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "ff59c712644662001a3b6a7001e2d28a",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "ff59c712644662001a3b6a7001e2d28a"
+          },
+          "step_span": "5fd565628d2ecbcf",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-10",
+      "status": 200,
+      "caller_traceparent": "00-f0efad7779a9bb7e45683719567b71dd-2a22f3ce836fd835-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "57a479ead0fdc871571dcc8306f553b3",
+          "span": "8930f78f74f8b47f",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-57a479ead0fdc871571dcc8306f553b3-8930f78f74f8b47f-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "57a479ead0fdc871571dcc8306f553b3",
+            "span": "8930f78f74f8b47f",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-11",
+      "status": 200,
+      "caller_traceparent": "00-3bd038a2bc82c38cfb574220a36d883f-22179deb084a861a-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "3bd038a2bc82c38cfb574220a36d883f",
+          "span": "e91257ff03ef1edf",
+          "parent_span": "22179deb084a861a",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-3bd038a2bc82c38cfb574220a36d883f-e91257ff03ef1edf-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "c70078b450f2311e8d83830caf591225",
+            "span": "fa73c8cd1ef6490d",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "3bd038a2bc82c38cfb574220a36d883f",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "3bd038a2bc82c38cfb574220a36d883f"
+          },
+          "step_span": "e91257ff03ef1edf",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-11",
+      "status": 200,
+      "caller_traceparent": "00-e8b3a4a754e8b87a04037c9c67cb4d67-ed6f93613a1d7923-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "2fd3d34761b823eb145da9c885e20a00",
+          "span": "e8a20ed5effd8a71",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-2fd3d34761b823eb145da9c885e20a00-e8a20ed5effd8a71-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "2fd3d34761b823eb145da9c885e20a00",
+            "span": "e8a20ed5effd8a71",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-12",
+      "status": 200,
+      "caller_traceparent": "00-f7c35e389d646356d1d0a7772907ae3a-0312c899935d681a-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "f7c35e389d646356d1d0a7772907ae3a",
+          "span": "22450ce892897465",
+          "parent_span": "0312c899935d681a",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-f7c35e389d646356d1d0a7772907ae3a-22450ce892897465-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "55ee7b13ace1cee90ee89eafd6d1ce0a",
+            "span": "2d3ca14c74f11bba",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "f7c35e389d646356d1d0a7772907ae3a",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "f7c35e389d646356d1d0a7772907ae3a"
+          },
+          "step_span": "22450ce892897465",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-12",
+      "status": 200,
+      "caller_traceparent": "00-97d22cf2b3b5f0456729d0130e309004-25b348878ad32f5b-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "c4723d9b7f21b16cf098301ba4d12ae0",
+          "span": "ae42097edbc4960e",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-c4723d9b7f21b16cf098301ba4d12ae0-ae42097edbc4960e-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "c4723d9b7f21b16cf098301ba4d12ae0",
+            "span": "ae42097edbc4960e",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-13",
+      "status": 200,
+      "caller_traceparent": "00-720ba8c7e25c9afb650702c6700cf84e-7df45b880e0f95f1-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "720ba8c7e25c9afb650702c6700cf84e",
+          "span": "0c5f9296e402a949",
+          "parent_span": "7df45b880e0f95f1",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-720ba8c7e25c9afb650702c6700cf84e-0c5f9296e402a949-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "8e4e2ad0d0b605721ce8682fffd43a64",
+            "span": "717901ef46505852",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "720ba8c7e25c9afb650702c6700cf84e",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "720ba8c7e25c9afb650702c6700cf84e"
+          },
+          "step_span": "0c5f9296e402a949",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-13",
+      "status": 200,
+      "caller_traceparent": "00-84fda712eb3287fcd43e094364b0860d-7adf050c08261583-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "52ce8c6ea086d6551078ba83a74ed294",
+          "span": "f9318d4a907b9cc1",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-52ce8c6ea086d6551078ba83a74ed294-f9318d4a907b9cc1-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "52ce8c6ea086d6551078ba83a74ed294",
+            "span": "f9318d4a907b9cc1",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-14",
+      "status": 200,
+      "caller_traceparent": "00-fdd77218a6e1d8c685b0970ff09e82be-948e506bd47bfa78-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "fdd77218a6e1d8c685b0970ff09e82be",
+          "span": "917c81376bcd4484",
+          "parent_span": "948e506bd47bfa78",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-fdd77218a6e1d8c685b0970ff09e82be-917c81376bcd4484-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "f3c799f9865dd1165393415c0891f071",
+            "span": "09580fc824b5645e",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "fdd77218a6e1d8c685b0970ff09e82be",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "fdd77218a6e1d8c685b0970ff09e82be"
+          },
+          "step_span": "917c81376bcd4484",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-14",
+      "status": 200,
+      "caller_traceparent": "00-2abb58fb436db374b3d8b68e4a7b672c-5ed24706805f66ef-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "34b202ff15989729452a73ecc192270c",
+          "span": "dc28981b1ae98b7f",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-34b202ff15989729452a73ecc192270c-dc28981b1ae98b7f-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "34b202ff15989729452a73ecc192270c",
+            "span": "dc28981b1ae98b7f",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-allowlisted-15",
+      "status": 200,
+      "caller_traceparent": "00-0ed313ec7f608728f4452564cb836540-f3642f5e8aef8cf3-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BT",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "0ed313ec7f608728f4452564cb836540",
+          "span": "e96a1e9f81c0e228",
+          "parent_span": "f3642f5e8aef8cf3",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0ed313ec7f608728f4452564cb836540-e96a1e9f81c0e228-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "3668c650ca5453f3368c6faa66ef0f19",
+            "span": "7c5e65d2873cc9c5",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "0ed313ec7f608728f4452564cb836540",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "0ed313ec7f608728f4452564cb836540"
+          },
+          "step_span": "e96a1e9f81c0e228",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "h2-not-allowlisted-15",
+      "status": 200,
+      "caller_traceparent": "00-a9bd6c2e916d413ff5a48d83faf7d829-c4a4fb0095ec9333-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BS",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "0fedfd94714885e7df9042b3e25398e8",
+          "span": "5d3b0d9d8872b027",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-0fedfd94714885e7df9042b3e25398e8-5d3b0d9d8872b027-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "0fedfd94714885e7df9042b3e25398e8",
+            "span": "5d3b0d9d8872b027",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "removal-before-h1",
+      "status": 200,
+      "caller_traceparent": "00-278d95c410614835de15aebeff7894b5-66b9cdbdeabd2b12-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BU",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "278d95c410614835de15aebeff7894b5",
+          "span": "d6cf5a0eeb4825d4",
+          "parent_span": "66b9cdbdeabd2b12",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-278d95c410614835de15aebeff7894b5-d6cf5a0eeb4825d4-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "371cf39a03b0abec1ee8188407d89324",
+            "span": "17b770449796dd4d",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "278d95c410614835de15aebeff7894b5",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "278d95c410614835de15aebeff7894b5"
+          },
+          "step_span": "d6cf5a0eeb4825d4",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "removal-after-h1",
+      "status": 200,
+      "caller_traceparent": "00-426692470e0c76b3a0fe0425bab11a8c-796d022445ac214f-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BU",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "f983be40bd08a7ab8ddcb4526d7afa25",
+          "span": "e0cec63d0bfcb4a2",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-f983be40bd08a7ab8ddcb4526d7afa25-e0cec63d0bfcb4a2-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "f983be40bd08a7ab8ddcb4526d7afa25",
+            "span": "e0cec63d0bfcb4a2",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "removal-before-h2",
+      "status": 200,
+      "caller_traceparent": "00-82b42e962d8c546b410e1c5aa99f98e1-2f236eb916833e61-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BV",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "82b42e962d8c546b410e1c5aa99f98e1",
+          "span": "431ce188838fde95",
+          "parent_span": "2f236eb916833e61",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Cehpalon.Spike.TrustedPeer",
+          "operation": "Cehpalon.TrustedPeer.Request",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-82b42e962d8c546b410e1c5aa99f98e1-431ce188838fde95-01",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "c12591c9531c77ce0d96bb3fe2adb9d2",
+            "span": "cdea820a53a23758",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "step_sample": {
+            "parent_trace": "82b42e962d8c546b410e1c5aa99f98e1",
+            "parent_is_remote": true,
+            "parent_flags": "Recorded",
+            "trace_id_seen": "82b42e962d8c546b410e1c5aa99f98e1"
+          },
+          "step_span": "431ce188838fde95",
+          "decision": "step:started"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "removal-after-h2",
+      "status": 200,
+      "caller_traceparent": "00-4f172fd46753db07dba6858d2827e937-672df34d87f0e212-01",
+      "observed": "local",
+      "egress_flags": "03",
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4BV",
+        "protocol": "HTTP/2",
+        "handler_activity": {
+          "trace": "f53285f33858ba353bb2cc9e69d6220a",
+          "span": "fabc464493c375e1",
+          "parent_span": "0000000000000000",
+          "has_remote_parent": false,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded, RandomTraceId",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-f53285f33858ba353bb2cc9e69d6220a-fabc464493c375e1-03",
+        "egress_tracestate": null,
+        "step": {
+          "outer": {
+            "trace": "f53285f33858ba353bb2cc9e69d6220a",
+            "span": "fabc464493c375e1",
+            "parent_span": "0000000000000000",
+            "has_remote_parent": false,
+            "recorded": true,
+            "all_data": true,
+            "flags": "Recorded, RandomTraceId",
+            "source": "Microsoft.AspNetCore",
+            "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+            "in_process_parent": null
+          },
+          "previous_is_outer": true,
+          "decision": "local-root:peer"
+        }
+      }
+    },
+    {
+      "mode": "hosting-all",
+      "case": "lifecycle-fault",
+      "status": 500,
+      "caller_traceparent": "00-bbfd2014c4064f061e5bdb16ff9a3a66-c15c7f104a411e76-01",
+      "observed": "no-body",
+      "egress_flags": null,
+      "caller_id_in_egress": false,
+      "caller_id_in_handler": false,
+      "echoed_trace_headers": [],
+      "server": {}
+    },
+    {
+      "mode": "hosting-all",
+      "case": "control-default-propagator",
+      "status": 200,
+      "caller_traceparent": "00-08d294c31aaf4b4017b2625cd2c638c6-ff2fc3a02f1ec605-01",
+      "observed": "continued",
+      "egress_flags": "01",
+      "caller_id_in_egress": true,
+      "caller_id_in_handler": true,
+      "echoed_trace_headers": [],
+      "server": {
+        "connection": "0HNQKRKKDQ4C3",
+        "protocol": "HTTP/1.1",
+        "handler_activity": {
+          "trace": "08d294c31aaf4b4017b2625cd2c638c6",
+          "span": "923f5a65d35ce980",
+          "parent_span": "ff2fc3a02f1ec605",
+          "has_remote_parent": true,
+          "recorded": true,
+          "all_data": true,
+          "flags": "Recorded",
+          "source": "Microsoft.AspNetCore",
+          "operation": "Microsoft.AspNetCore.Hosting.HttpRequestIn",
+          "in_process_parent": null
+        },
+        "egress_traceparent": "00-08d294c31aaf4b4017b2625cd2c638c6-923f5a65d35ce980-01",
+        "egress_tracestate": null,
+        "step": null
+      }
+    }
+  ]
+}
