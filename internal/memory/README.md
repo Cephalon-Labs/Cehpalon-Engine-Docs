@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-08 #18 ADR-0056 mechanism B Engine step](2026-12-08-trusted-peer-step.md).
+Latest handoff: [2026-12-08 #18 adapter sentinel leak checks](2026-12-08-adapter-sentinels.md).
+Prior delivery: [2026-12-08 #18 ADR-0056 mechanism B Engine step](2026-12-08-trusted-peer-step.md).
 Prior delivery: [2026-12-08 #20 Windows publish retry for the Tooling suite](2026-12-08-tooling-windows-publish-retry.md).
 Prior delivery: [2026-12-08 #18 ADR-0056 mechanism B chosen and spiked](2026-12-08-trusted-peer-mechanism-b.md).
 Prior delivery: [2026-12-08 #18 ADR-0056 mechanism A spike](2026-12-08-trusted-peer-spike-a.md).
