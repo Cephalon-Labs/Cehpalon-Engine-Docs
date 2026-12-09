@@ -155,7 +155,9 @@ On the On arm, completions and histogram points must each equal the handled coun
 - **Attempts (declared now):**
   - An attempt is one invocation that runs `l1,l2,l3` in the declared order. Each attempt gets a fresh output folder and uses the same binaries.
   - If attempt 1 completes valid, it is the observation, and there is no attempt 2.
-  - If attempt 1 stops invalid, it is kept and reported, and attempt 2 runs everything from the start. Invalid means a correctness, completeness, timeout, backlog or provenance failure, never a disliked number.
+  - If attempt 1 stops invalid, it is kept and reported, and attempt 2 runs everything from the start. Invalid means a correctness, completeness, timeout, backlog or provenance failure, never a disliked number. A controller or harness exception (`outcome: "error"`) counts as invalid and uses up the attempt.
+  - The manifest identifies the built binaries in the `--bin` folder. A rebuild into another folder hashes differently because the output path is embedded, so every attempt uses the one folder that `build-windows.ps1` produced.
+  - The runner cannot stop the same attempt number being reused in a second folder; that is forbidden here, and every output folder is kept.
   - If attempt 2 also stops invalid, Lane O on this host is reported invalid. Anything further needs a new declaration.
   - No layer, rate or pair is ever rerun on its own.
 - **No result shopping:**
@@ -167,6 +169,7 @@ On the On arm, completions and histogram points must each equal the handled coun
 
 - **On-arm sink and listener:** the ring sink keeps up to 65,536 live completion records, and the listener counts points with interlocked increments. Both are part of the On arm's cost by design. The retained records can raise gen 1 and gen 2 collections.
 - **Arm-proof counters:** every handler checks `Activity.Current` and increments a counter on both arms. Increments happen only when an activity exists, so On pays slightly more for them than Off.
+- **Hosting listener callback:** on the On arm, the `ActivityStarted` callback makes one interlocked increment and one parent check per request.
 
 ## Budgets (stated for distance only)
 
