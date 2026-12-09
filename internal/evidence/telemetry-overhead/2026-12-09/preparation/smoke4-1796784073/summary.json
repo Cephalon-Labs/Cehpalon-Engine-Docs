@@ -1,0 +1,1306 @@
+{
+  "smoke": true,
+  "started": "2026-12-09T02:41:14Z",
+  "l1": {
+    "rounds": 1,
+    "perArm": {
+      "off": {
+        "nanoseconds": {
+          "median": 93.66999999999999,
+          "min": 93.66999999999999,
+          "max": 93.66999999999999,
+          "values": [
+            93.66999999999999
+          ]
+        },
+        "bytes": {
+          "median": 104.0,
+          "min": 104.0,
+          "max": 104.0,
+          "values": [
+            104.0
+          ]
+        },
+        "cv": 0.0
+      },
+      "callback": {
+        "nanoseconds": {
+          "median": 225.05,
+          "min": 225.05,
+          "max": 225.05,
+          "values": [
+            225.05
+          ]
+        },
+        "bytes": {
+          "median": 248.0,
+          "min": 248.0,
+          "max": 248.0,
+          "values": [
+            248.0
+          ]
+        },
+        "cv": 0.0
+      },
+      "on": {
+        "nanoseconds": {
+          "median": 275.04999999999995,
+          "min": 275.04999999999995,
+          "max": 275.04999999999995,
+          "values": [
+            275.04999999999995
+          ]
+        },
+        "bytes": {
+          "median": 248.0,
+          "min": 248.0,
+          "max": 248.0,
+          "values": [
+            248.0
+          ]
+        },
+        "cv": 0.0
+      }
+    },
+    "deltas": {
+      "on_minus_off": {
+        "nanoseconds": {
+          "median": 181.37999999999997,
+          "min": 181.37999999999997,
+          "max": 181.37999999999997,
+          "values": [
+            181.37999999999997
+          ]
+        },
+        "bytes": {
+          "median": 144.0,
+          "min": 144.0,
+          "max": 144.0,
+          "values": [
+            144.0
+          ]
+        },
+        "gen0PerMillion": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "values": [
+            0.0
+          ]
+        }
+      },
+      "callback_minus_off": {
+        "nanoseconds": {
+          "median": 131.38000000000002,
+          "min": 131.38000000000002,
+          "max": 131.38000000000002,
+          "values": [
+            131.38000000000002
+          ]
+        },
+        "bytes": {
+          "median": 144.0,
+          "min": 144.0,
+          "max": 144.0,
+          "values": [
+            144.0
+          ]
+        },
+        "gen0PerMillion": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "values": [
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "l2": {
+    "1000": {
+      "pairs": 1,
+      "fieldsPerRequest": 1,
+      "perArm": {
+        "p50Microseconds": {
+          "off": {
+            "median": 110,
+            "min": 110,
+            "max": 110,
+            "values": [
+              110
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 112,
+            "min": 112,
+            "max": 112,
+            "values": [
+              112
+            ],
+            "cv": 0.0
+          }
+        },
+        "p95Microseconds": {
+          "off": {
+            "median": 176,
+            "min": 176,
+            "max": 176,
+            "values": [
+              176
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 213,
+            "min": 213,
+            "max": 213,
+            "values": [
+              213
+            ],
+            "cv": 0.0
+          }
+        },
+        "p99Microseconds": {
+          "off": {
+            "median": 377,
+            "min": 377,
+            "max": 377,
+            "values": [
+              377
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 350,
+            "min": 350,
+            "max": 350,
+            "values": [
+              350
+            ],
+            "cv": 0.0
+          }
+        },
+        "completedThroughput": {
+          "off": {
+            "median": 1000.0904281765158,
+            "min": 1000.0904281765158,
+            "max": 1000.0904281765158,
+            "values": [
+              1000.0904281765158
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 1000.0885678435683,
+            "min": 1000.0885678435683,
+            "max": 1000.0885678435683,
+            "values": [
+              1000.0885678435683
+            ],
+            "cv": 0.0
+          }
+        },
+        "cpuMicrosecondsPerRequest": {
+          "off": {
+            "median": 234.375,
+            "min": 234.375,
+            "max": 234.375,
+            "values": [
+              234.375
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 318.75,
+            "min": 318.75,
+            "max": 318.75,
+            "values": [
+              318.75
+            ],
+            "cv": 0.0
+          }
+        },
+        "allocatedBytesPerRequest": {
+          "off": {
+            "median": 19572.8408,
+            "min": 19572.8408,
+            "max": 19572.8408,
+            "values": [
+              19572.8408
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 21016.8624,
+            "min": 21016.8624,
+            "max": 21016.8624,
+            "values": [
+              21016.8624
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen0": {
+          "off": {
+            "median": 43,
+            "min": 43,
+            "max": 43,
+            "values": [
+              43
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 33,
+            "min": 33,
+            "max": 33,
+            "values": [
+              33
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen1": {
+          "off": {
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 6,
+            "min": 6,
+            "max": 6,
+            "values": [
+              6
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen2": {
+          "off": {
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 1,
+            "min": 1,
+            "max": 1,
+            "values": [
+              1
+            ],
+            "cv": 0.0
+          }
+        }
+      },
+      "deltas": {
+        "p50Microseconds": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "values": [
+            2
+          ]
+        },
+        "p95Microseconds": {
+          "median": 37,
+          "min": 37,
+          "max": 37,
+          "values": [
+            37
+          ]
+        },
+        "p99Microseconds": {
+          "median": -27,
+          "min": -27,
+          "max": -27,
+          "values": [
+            -27
+          ]
+        },
+        "p99MicrosecondsPercent": {
+          "median": -7.161803713527852,
+          "min": -7.161803713527852,
+          "max": -7.161803713527852,
+          "values": [
+            -7.161803713527852
+          ]
+        },
+        "completedThroughput": {
+          "median": -0.0018603329475581631,
+          "min": -0.0018603329475581631,
+          "max": -0.0018603329475581631,
+          "values": [
+            -0.0018603329475581631
+          ]
+        },
+        "completedThroughputPercent": {
+          "median": -0.00018601647362530448,
+          "min": -0.00018601647362530448,
+          "max": -0.00018601647362530448,
+          "values": [
+            -0.00018601647362530448
+          ]
+        },
+        "cpuMicrosecondsPerRequest": {
+          "median": 84.375,
+          "min": 84.375,
+          "max": 84.375,
+          "values": [
+            84.375
+          ]
+        },
+        "allocatedBytesPerRequest": {
+          "median": 1444.0216,
+          "min": 1444.0216,
+          "max": 1444.0216,
+          "values": [
+            1444.0216
+          ]
+        },
+        "gen0": {
+          "median": -10,
+          "min": -10,
+          "max": -10,
+          "values": [
+            -10
+          ]
+        },
+        "gen1": {
+          "median": 6,
+          "min": 6,
+          "max": 6,
+          "values": [
+            6
+          ]
+        },
+        "gen2": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "values": [
+            1
+          ]
+        }
+      },
+      "perField": {
+        "cpuMicrosecondsPerField": {
+          "median": 84.375,
+          "min": 84.375,
+          "max": 84.375,
+          "values": [
+            84.375
+          ]
+        },
+        "allocatedBytesPerField": {
+          "median": 1444.0216,
+          "min": 1444.0216,
+          "max": 1444.0216,
+          "values": [
+            1444.0216
+          ]
+        }
+      },
+      "unstable": false
+    },
+    "2000": {
+      "pairs": 1,
+      "fieldsPerRequest": 1,
+      "perArm": {
+        "p50Microseconds": {
+          "off": {
+            "median": 116,
+            "min": 116,
+            "max": 116,
+            "values": [
+              116
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 115,
+            "min": 115,
+            "max": 115,
+            "values": [
+              115
+            ],
+            "cv": 0.0
+          }
+        },
+        "p95Microseconds": {
+          "off": {
+            "median": 200,
+            "min": 200,
+            "max": 200,
+            "values": [
+              200
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 174,
+            "min": 174,
+            "max": 174,
+            "values": [
+              174
+            ],
+            "cv": 0.0
+          }
+        },
+        "p99Microseconds": {
+          "off": {
+            "median": 441,
+            "min": 441,
+            "max": 441,
+            "values": [
+              441
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 391,
+            "min": 391,
+            "max": 391,
+            "values": [
+              391
+            ],
+            "cv": 0.0
+          }
+        },
+        "completedThroughput": {
+          "off": {
+            "median": 2000.0507612883214,
+            "min": 2000.0507612883214,
+            "max": 2000.0507612883214,
+            "values": [
+              2000.0507612883214
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 2000.074622784176,
+            "min": 2000.074622784176,
+            "max": 2000.074622784176,
+            "values": [
+              2000.074622784176
+            ],
+            "cv": 0.0
+          }
+        },
+        "cpuMicrosecondsPerRequest": {
+          "off": {
+            "median": 326.5625,
+            "min": 326.5625,
+            "max": 326.5625,
+            "values": [
+              326.5625
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 240.625,
+            "min": 240.625,
+            "max": 240.625,
+            "values": [
+              240.625
+            ],
+            "cv": 0.0
+          }
+        },
+        "allocatedBytesPerRequest": {
+          "off": {
+            "median": 19569.442,
+            "min": 19569.442,
+            "max": 19569.442,
+            "values": [
+              19569.442
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 21007.9184,
+            "min": 21007.9184,
+            "max": 21007.9184,
+            "values": [
+              21007.9184
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen0": {
+          "off": {
+            "median": 85,
+            "min": 85,
+            "max": 85,
+            "values": [
+              85
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 134,
+            "min": 134,
+            "max": 134,
+            "values": [
+              134
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen1": {
+          "off": {
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 23,
+            "min": 23,
+            "max": 23,
+            "values": [
+              23
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen2": {
+          "off": {
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 2,
+            "min": 2,
+            "max": 2,
+            "values": [
+              2
+            ],
+            "cv": 0.0
+          }
+        }
+      },
+      "deltas": {
+        "p50Microseconds": {
+          "median": -1,
+          "min": -1,
+          "max": -1,
+          "values": [
+            -1
+          ]
+        },
+        "p95Microseconds": {
+          "median": -26,
+          "min": -26,
+          "max": -26,
+          "values": [
+            -26
+          ]
+        },
+        "p99Microseconds": {
+          "median": -50,
+          "min": -50,
+          "max": -50,
+          "values": [
+            -50
+          ]
+        },
+        "p99MicrosecondsPercent": {
+          "median": -11.337868480725623,
+          "min": -11.337868480725623,
+          "max": -11.337868480725623,
+          "values": [
+            -11.337868480725623
+          ]
+        },
+        "completedThroughput": {
+          "median": 0.02386149585458952,
+          "min": 0.02386149585458952,
+          "max": 0.02386149585458952,
+          "values": [
+            0.02386149585458952
+          ]
+        },
+        "completedThroughputPercent": {
+          "median": 0.0011930445124912366,
+          "min": 0.0011930445124912366,
+          "max": 0.0011930445124912366,
+          "values": [
+            0.0011930445124912366
+          ]
+        },
+        "cpuMicrosecondsPerRequest": {
+          "median": -85.9375,
+          "min": -85.9375,
+          "max": -85.9375,
+          "values": [
+            -85.9375
+          ]
+        },
+        "allocatedBytesPerRequest": {
+          "median": 1438.4763999999996,
+          "min": 1438.4763999999996,
+          "max": 1438.4763999999996,
+          "values": [
+            1438.4763999999996
+          ]
+        },
+        "gen0": {
+          "median": 49,
+          "min": 49,
+          "max": 49,
+          "values": [
+            49
+          ]
+        },
+        "gen1": {
+          "median": 23,
+          "min": 23,
+          "max": 23,
+          "values": [
+            23
+          ]
+        },
+        "gen2": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "values": [
+            2
+          ]
+        }
+      },
+      "perField": {
+        "cpuMicrosecondsPerField": {
+          "median": -85.9375,
+          "min": -85.9375,
+          "max": -85.9375,
+          "values": [
+            -85.9375
+          ]
+        },
+        "allocatedBytesPerField": {
+          "median": 1438.4763999999996,
+          "min": 1438.4763999999996,
+          "max": 1438.4763999999996,
+          "values": [
+            1438.4763999999996
+          ]
+        }
+      },
+      "unstable": false
+    }
+  },
+  "l3": {
+    "1000": {
+      "pairs": 1,
+      "fieldsPerRequest": 2,
+      "perArm": {
+        "p50Microseconds": {
+          "off": {
+            "median": 189,
+            "min": 189,
+            "max": 189,
+            "values": [
+              189
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 177,
+            "min": 177,
+            "max": 177,
+            "values": [
+              177
+            ],
+            "cv": 0.0
+          }
+        },
+        "p95Microseconds": {
+          "off": {
+            "median": 326,
+            "min": 326,
+            "max": 326,
+            "values": [
+              326
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 314,
+            "min": 314,
+            "max": 314,
+            "values": [
+              314
+            ],
+            "cv": 0.0
+          }
+        },
+        "p99Microseconds": {
+          "off": {
+            "median": 438,
+            "min": 438,
+            "max": 438,
+            "values": [
+              438
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 396,
+            "min": 396,
+            "max": 396,
+            "values": [
+              396
+            ],
+            "cv": 0.0
+          }
+        },
+        "completedThroughput": {
+          "off": {
+            "median": 1000.0799763957124,
+            "min": 1000.0799763957124,
+            "max": 1000.0799763957124,
+            "values": [
+              1000.0799763957124
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 1000.0724052421396,
+            "min": 1000.0724052421396,
+            "max": 1000.0724052421396,
+            "values": [
+              1000.0724052421396
+            ],
+            "cv": 0.0
+          }
+        },
+        "cpuMicrosecondsPerRequest": {
+          "off": {
+            "median": 434.375,
+            "min": 434.375,
+            "max": 434.375,
+            "values": [
+              434.375
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 501.5625,
+            "min": 501.5625,
+            "max": 501.5625,
+            "values": [
+              501.5625
+            ],
+            "cv": 0.0
+          }
+        },
+        "allocatedBytesPerRequest": {
+          "off": {
+            "median": 15476.168,
+            "min": 15476.168,
+            "max": 15476.168,
+            "values": [
+              15476.168
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 17593.7072,
+            "min": 17593.7072,
+            "max": 17593.7072,
+            "values": [
+              17593.7072
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen0": {
+          "off": {
+            "median": 33,
+            "min": 33,
+            "max": 33,
+            "values": [
+              33
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 12,
+            "min": 12,
+            "max": 12,
+            "values": [
+              12
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen1": {
+          "off": {
+            "median": 2,
+            "min": 2,
+            "max": 2,
+            "values": [
+              2
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 5,
+            "min": 5,
+            "max": 5,
+            "values": [
+              5
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen2": {
+          "off": {
+            "median": 1,
+            "min": 1,
+            "max": 1,
+            "values": [
+              1
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 2,
+            "min": 2,
+            "max": 2,
+            "values": [
+              2
+            ],
+            "cv": 0.0
+          }
+        }
+      },
+      "deltas": {
+        "p50Microseconds": {
+          "median": -12,
+          "min": -12,
+          "max": -12,
+          "values": [
+            -12
+          ]
+        },
+        "p95Microseconds": {
+          "median": -12,
+          "min": -12,
+          "max": -12,
+          "values": [
+            -12
+          ]
+        },
+        "p99Microseconds": {
+          "median": -42,
+          "min": -42,
+          "max": -42,
+          "values": [
+            -42
+          ]
+        },
+        "p99MicrosecondsPercent": {
+          "median": -9.58904109589041,
+          "min": -9.58904109589041,
+          "max": -9.58904109589041,
+          "values": [
+            -9.58904109589041
+          ]
+        },
+        "completedThroughput": {
+          "median": -0.007571153572826006,
+          "min": -0.007571153572826006,
+          "max": -0.007571153572826006,
+          "values": [
+            -0.007571153572826006
+          ]
+        },
+        "completedThroughputPercent": {
+          "median": -0.0007570548107674787,
+          "min": -0.0007570548107674787,
+          "max": -0.0007570548107674787,
+          "values": [
+            -0.0007570548107674787
+          ]
+        },
+        "cpuMicrosecondsPerRequest": {
+          "median": 67.1875,
+          "min": 67.1875,
+          "max": 67.1875,
+          "values": [
+            67.1875
+          ]
+        },
+        "allocatedBytesPerRequest": {
+          "median": 2117.539200000001,
+          "min": 2117.539200000001,
+          "max": 2117.539200000001,
+          "values": [
+            2117.539200000001
+          ]
+        },
+        "gen0": {
+          "median": -21,
+          "min": -21,
+          "max": -21,
+          "values": [
+            -21
+          ]
+        },
+        "gen1": {
+          "median": 3,
+          "min": 3,
+          "max": 3,
+          "values": [
+            3
+          ]
+        },
+        "gen2": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "values": [
+            1
+          ]
+        }
+      },
+      "perField": {
+        "cpuMicrosecondsPerField": {
+          "median": 33.59375,
+          "min": 33.59375,
+          "max": 33.59375,
+          "values": [
+            33.59375
+          ]
+        },
+        "allocatedBytesPerField": {
+          "median": 1058.7696000000005,
+          "min": 1058.7696000000005,
+          "max": 1058.7696000000005,
+          "values": [
+            1058.7696000000005
+          ]
+        }
+      },
+      "unstable": false
+    },
+    "2000": {
+      "pairs": 1,
+      "fieldsPerRequest": 2,
+      "perArm": {
+        "p50Microseconds": {
+          "off": {
+            "median": 154,
+            "min": 154,
+            "max": 154,
+            "values": [
+              154
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 157,
+            "min": 157,
+            "max": 157,
+            "values": [
+              157
+            ],
+            "cv": 0.0
+          }
+        },
+        "p95Microseconds": {
+          "off": {
+            "median": 358,
+            "min": 358,
+            "max": 358,
+            "values": [
+              358
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 341,
+            "min": 341,
+            "max": 341,
+            "values": [
+              341
+            ],
+            "cv": 0.0
+          }
+        },
+        "p99Microseconds": {
+          "off": {
+            "median": 472,
+            "min": 472,
+            "max": 472,
+            "values": [
+              472
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 451,
+            "min": 451,
+            "max": 451,
+            "values": [
+              451
+            ],
+            "cv": 0.0
+          }
+        },
+        "completedThroughput": {
+          "off": {
+            "median": 2000.0585617146871,
+            "min": 2000.0585617146871,
+            "max": 2000.0585617146871,
+            "values": [
+              2000.0585617146871
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 2000.0629819833025,
+            "min": 2000.0629819833025,
+            "max": 2000.0629819833025,
+            "values": [
+              2000.0629819833025
+            ],
+            "cv": 0.0
+          }
+        },
+        "cpuMicrosecondsPerRequest": {
+          "off": {
+            "median": 357.8125,
+            "min": 357.8125,
+            "max": 357.8125,
+            "values": [
+              357.8125
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 409.375,
+            "min": 409.375,
+            "max": 409.375,
+            "values": [
+              409.375
+            ],
+            "cv": 0.0
+          }
+        },
+        "allocatedBytesPerRequest": {
+          "off": {
+            "median": 15470.8984,
+            "min": 15470.8984,
+            "max": 15470.8984,
+            "values": [
+              15470.8984
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 17603.0016,
+            "min": 17603.0016,
+            "max": 17603.0016,
+            "values": [
+              17603.0016
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen0": {
+          "off": {
+            "median": 89,
+            "min": 89,
+            "max": 89,
+            "values": [
+              89
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 36,
+            "min": 36,
+            "max": 36,
+            "values": [
+              36
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen1": {
+          "off": {
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 10,
+            "min": 10,
+            "max": 10,
+            "values": [
+              10
+            ],
+            "cv": 0.0
+          }
+        },
+        "gen2": {
+          "off": {
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ],
+            "cv": 0.0
+          },
+          "on": {
+            "median": 2,
+            "min": 2,
+            "max": 2,
+            "values": [
+              2
+            ],
+            "cv": 0.0
+          }
+        }
+      },
+      "deltas": {
+        "p50Microseconds": {
+          "median": 3,
+          "min": 3,
+          "max": 3,
+          "values": [
+            3
+          ]
+        },
+        "p95Microseconds": {
+          "median": -17,
+          "min": -17,
+          "max": -17,
+          "values": [
+            -17
+          ]
+        },
+        "p99Microseconds": {
+          "median": -21,
+          "min": -21,
+          "max": -21,
+          "values": [
+            -21
+          ]
+        },
+        "p99MicrosecondsPercent": {
+          "median": -4.4491525423728815,
+          "min": -4.4491525423728815,
+          "max": -4.4491525423728815,
+          "values": [
+            -4.4491525423728815
+          ]
+        },
+        "completedThroughput": {
+          "median": 0.004420268615376699,
+          "min": 0.004420268615376699,
+          "max": 0.004420268615376699,
+          "values": [
+            0.004420268615376699
+          ]
+        },
+        "completedThroughputPercent": {
+          "median": 0.00022100695949558202,
+          "min": 0.00022100695949558202,
+          "max": 0.00022100695949558202,
+          "values": [
+            0.00022100695949558202
+          ]
+        },
+        "cpuMicrosecondsPerRequest": {
+          "median": 51.5625,
+          "min": 51.5625,
+          "max": 51.5625,
+          "values": [
+            51.5625
+          ]
+        },
+        "allocatedBytesPerRequest": {
+          "median": 2132.1031999999996,
+          "min": 2132.1031999999996,
+          "max": 2132.1031999999996,
+          "values": [
+            2132.1031999999996
+          ]
+        },
+        "gen0": {
+          "median": -53,
+          "min": -53,
+          "max": -53,
+          "values": [
+            -53
+          ]
+        },
+        "gen1": {
+          "median": 10,
+          "min": 10,
+          "max": 10,
+          "values": [
+            10
+          ]
+        },
+        "gen2": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "values": [
+            2
+          ]
+        }
+      },
+      "perField": {
+        "cpuMicrosecondsPerField": {
+          "median": 25.78125,
+          "min": 25.78125,
+          "max": 25.78125,
+          "values": [
+            25.78125
+          ]
+        },
+        "allocatedBytesPerField": {
+          "median": 1066.0515999999998,
+          "min": 1066.0515999999998,
+          "max": 1066.0515999999998,
+          "values": [
+            1066.0515999999998
+          ]
+        }
+      },
+      "unstable": false
+    }
+  },
+  "binariesChanged": [],
+  "finished": "2026-12-09T02:43:26Z"
+}
