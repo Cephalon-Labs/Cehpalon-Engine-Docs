@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-08 #18 telemetry overhead and shutdown-visibility gates ADR (Proposed)](2026-12-08-telemetry-gate-adr.md).
+Latest handoff: [2026-12-09 #18 ADR-0057 Lane S shutdown and recovery visibility checks](2026-12-09-lane-s-checks.md).
+Prior delivery: [2026-12-08 #18 telemetry overhead and shutdown-visibility gates ADR (Proposed)](2026-12-08-telemetry-gate-adr.md).
 Prior delivery: [2026-12-08 #18 adapter sentinel leak checks](2026-12-08-adapter-sentinels.md).
 Prior delivery: [2026-12-08 #18 ADR-0056 mechanism B Engine step](2026-12-08-trusted-peer-step.md).
 Prior delivery: [2026-12-08 #20 Windows publish retry for the Tooling suite](2026-12-08-tooling-windows-publish-retry.md).
