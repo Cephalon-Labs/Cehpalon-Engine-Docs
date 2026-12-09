@@ -60,13 +60,12 @@ sealed class RingSink(int slots)
     }
 }
 
-/// <summary>One aggregating listener on the Core dispatch histogram: a count and a sum per process.</summary>
+/// <summary>One aggregating listener on the Core dispatch histogram: it counts points and invalid points with interlocked
+/// increments. Its own cost is part of the On arm by design.</summary>
 sealed class DispatchAggregate : IDisposable
 {
     private readonly MeterListener listener = new();
     private long count, invalid;
-    private double sum;
-    private readonly object gate = new();
 
     public DispatchAggregate()
     {
@@ -80,14 +79,12 @@ sealed class DispatchAggregate : IDisposable
             if (tags.Length != 1 || tags[0].Key != "outcome" || !Equals(tags[0].Value, "success") || !double.IsFinite(seconds) || seconds < 0)
                 Interlocked.Increment(ref invalid);
             Interlocked.Increment(ref count);
-            lock (gate) sum += seconds;
         });
         listener.Start();
     }
 
     public long Count => Interlocked.Read(ref count);
     public long Invalid => Interlocked.Read(ref invalid);
-    public double SumSeconds { get { lock (gate) return sum; } }
     public void Dispose() => listener.Dispose();
 }
 
@@ -191,14 +188,28 @@ static class Harness
 
         var sink = new RingSink(SinkSlots);
         using var aggregate = arm == "on" ? new DispatchAggregate() : null;
+        long hostingStarted = 0, hostingRemoteParent = 0, handled = 0, handledInActivity = 0, handledRemoteParent = 0;
         using var hosting = arm == "on" ? new ActivityListener
         {
             ShouldListenTo = source => source.Name == "Microsoft.AspNetCore",
-            Sample = (ref ActivityCreationOptions<ActivityContext> _) => ActivitySamplingResult.AllDataAndRecorded
+            Sample = (ref ActivityCreationOptions<ActivityContext> _) => ActivitySamplingResult.AllDataAndRecorded,
+            ActivityStarted = activity =>
+            {
+                Interlocked.Increment(ref hostingStarted);
+                if (activity.HasRemoteParent || activity.ParentId is not null) Interlocked.Increment(ref hostingRemoteParent);
+            }
         } : null;
         if (hosting is not null) ActivitySource.AddActivityListener(hosting);
-        var handled = 0L;
-        var dispatcher = Dispatcher(arm, sink, () => (int)Interlocked.Increment(ref handled));
+        var dispatcher = Dispatcher(arm, sink, () =>
+        {
+            // Runtime proof of the arm: On must run every request handler inside a local-root hosting activity, Off inside none.
+            if (Activity.Current is { } current)
+            {
+                Interlocked.Increment(ref handledInActivity);
+                if (current.HasRemoteParent || current.ParentId is not null) Interlocked.Increment(ref handledRemoteParent);
+            }
+            return (int)Interlocked.Increment(ref handled);
+        });
         var budget = new OperationConcurrencyBudget(8_192);
         // Core publishes its dispatch histogram lazily; concurrent first dispatches race that and record no point.
         // One direct dispatch before serving publishes it, and the runner adds it to every expected count.
@@ -224,10 +235,11 @@ static class Harness
         if (layer == "graphql") app.MapCehpalonGraphQL();
         else app.MapOperation("/work", Binding);
         await app.StartAsync();
+        var propagator = app.Services.GetService<DistributedContextPropagator>()?.GetType().Name ?? "none";
         var url = app.Services.GetRequiredService<IServer>().Features.Get<IServerAddressesFeature>()!.Addresses.Single();
         Console.WriteLine(JsonSerializer.Serialize(new
         {
-            ready = true, primed = 1, layer, arm, url, thumbprint = certificate.GetCertHashString(HashAlgorithmName.SHA256), environment = Describe()
+            ready = true, primed = 1, layer, arm, propagator, url, thumbprint = certificate.GetCertHashString(HashAlgorithmName.SHA256), environment = Describe()
         }));
         Console.Out.Flush();
 
@@ -239,6 +251,8 @@ static class Harness
                 point, cpuMilliseconds = process.TotalProcessorTime.TotalMilliseconds, allocatedBytes = GC.GetTotalAllocatedBytes(true),
                 gen0 = GC.CollectionCount(0), gen1 = GC.CollectionCount(1), gen2 = GC.CollectionCount(2),
                 handled = Interlocked.Read(ref handled), rejected = Interlocked.Read(ref rejected),
+                handledInActivity = Interlocked.Read(ref handledInActivity), handledRemoteParent = Interlocked.Read(ref handledRemoteParent),
+                hostingStarted = Interlocked.Read(ref hostingStarted), hostingRemoteParent = Interlocked.Read(ref hostingRemoteParent),
                 completions = sink.Accepted, drops = sink.Drops, points = aggregate?.Count ?? 0, invalidPoints = aggregate?.Invalid ?? 0,
                 utc = DateTimeOffset.UtcNow
             };

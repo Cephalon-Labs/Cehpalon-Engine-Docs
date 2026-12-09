@@ -1,6 +1,15 @@
 # ADR-0057 Lane O telemetry overhead observation (non-qualifying)
 
-Declared 2026-12-09 under #18 and [ADR-0057](../../../adr/ADR-0057-telemetry-overhead-and-shutdown-visibility-gates.md), before any Lane O measurement. The user's answers were relayed through another Claude session the same day:
+Declared 2026-12-09 under #18 and [ADR-0057](../../../adr/ADR-0057-telemetry-overhead-and-shutdown-visibility-gates.md), before any Lane O observation.
+
+Before this declaration, preparation smokes timed short On and Off arms. They led to these changes:
+- the rates;
+- the outstanding-request limit and the budget capacity;
+- the process priority;
+- pinning each process at creation;
+- the priming dispatch.
+
+Those smokes are kept in `preparation/` with their causes. They are not observations. The user's answers were relayed through another Claude session the same day:
 
 - **Budgets (Q1):** accepted as proposed.
 - **Peer arm (Q3):** deferred.
@@ -103,6 +112,8 @@ Any of the following invalidates the run:
   - Callback minus Off on L1;
   - for L2 and L3, p99 and throughput also as percentages.
 - **Stability:** a coefficient of variation above 15% in either arm marks the series **unstable**. The metrics checked are p99 and throughput on L2 and L3, and nanoseconds on L1. An unstable series is reported as unstable.
+- **Throughput is not informative here.** The load is open-loop at a fixed rate below saturation, and every request must finish within 5 s, so in a valid run completed throughput lies between about 0.973 and 1.0 times the offered rate. Throughput is reported for completeness, but it cannot test the -3% throughput budget, and its coefficient of variation is near zero. In practice, stability on L2 and L3 rests on p99. Testing throughput would need a separately declared saturation step.
+- **p99 and host stalls:** on this desktop, a stall of the load generator or the host can dominate p99. That is why the summary keeps each pair's maximum scheduler lag and load-generator CPU next to p99. A p99 delta is read with them and is not attributed to telemetry alone.
 
 ## Completeness (100% required)
 
@@ -113,6 +124,13 @@ Every response is validated.
 - zero rejections, zero drops and zero invalid points.
 
 On the On arm, completions and histogram points must each equal the handled count. On the Off arm, both must be zero.
+
+**The arm is also proved at runtime, on L2 and L3:**
+- The server reports the propagator it resolved. On must be `LocalRootIngressPropagator`, and Off must not be.
+- Every request handler records whether it ran inside an `Activity`.
+- **On:** one `Microsoft.AspNetCore` hosting activity starts for each request, and every handled field runs inside one.
+- **Off:** no handler runs inside an activity.
+- On both arms, no activity has a parent: the incoming `traceparent` must never be adopted.
 
 **On L1:**
 - every dispatch completes synchronously with the expected value;
@@ -126,16 +144,34 @@ On the On arm, completions and histogram points must each equal the handled coun
   - the Engine head and the hashes of this folder's source and lock file;
   - every attempt.
 - **Preparation:** `preparation/` keeps the harness checks made before this declaration, with `console-notes.md` transcribing the values that were only printed. They are not observations.
-- **On an invalid run:** the runner stops, the attempt is kept and reported, and that series is declared invalid.
+- **Manifest:** every attempt writes `manifest.json` before it times anything. It holds:
+  - the argv;
+  - the Engine head and whether the checkout is clean;
+  - the SDK version;
+  - the hashes of this folder's sources and lock file;
+  - the hash of every built file.
+
+  The runner refuses to run if the Engine head is not `66aa6bf`, the checkout is dirty, the SDK is not 11.0.100, or any `DOTNET_`, `COMPlus_` or `CORECLR_` variable is inherited. `summary.json` carries `"qualifying": false`, the non-qualifying label, the outcome, and any failure reason.
+- **Attempts (declared now):**
+  - An attempt is one invocation that runs `l1,l2,l3` in the declared order. Each attempt gets a fresh output folder and uses the same binaries.
+  - If attempt 1 completes valid, it is the observation, and there is no attempt 2.
+  - If attempt 1 stops invalid, it is kept and reported, and attempt 2 runs everything from the start. Invalid means a correctness, completeness, timeout, backlog or provenance failure, never a disliked number.
+  - If attempt 2 also stops invalid, Lane O on this host is reported invalid. Anything further needs a new declaration.
+  - No layer, rate or pair is ever rerun on its own.
 - **No result shopping:**
   - no rerun of unchanged source to prefer a result;
   - no outlier exclusion, and no change to a threshold or budget.
 - **Any change:** a changed protocol is declared anew before it runs, and earlier evidence is kept.
 
+## Harness cost inside the arms
+
+- **On-arm sink and listener:** the ring sink keeps up to 65,536 live completion records, and the listener counts points with interlocked increments. Both are part of the On arm's cost by design. The retained records can raise gen 1 and gen 2 collections.
+- **Arm-proof counters:** every handler checks `Activity.Current` and increments a counter on both arms. Increments happen only when an activity exists, so On pays slightly more for them than Off.
+
 ## Budgets (stated for distance only)
 
 - **L1, On minus Off:** at most 250 ns median and 256 B per dispatch.
-- **L2 and L3:** at most +5% p99 and at most -3% completed throughput at each rate.
+- **L2 and L3:** at most +5% p99 and at most -3% completed throughput at each rate. As explained above, this design cannot test the throughput budget.
 
 On this host the comparison is informational, and a result inside a budget clears nothing.
 
@@ -143,6 +179,7 @@ On this host the comparison is informational, and a result inside a budget clear
 
 - exporters, the OpenTelemetry SDK, collectors and sampling;
 - network and backend cost;
+- tenant authority: the host bridge calls the plain Core dispatcher, not `TenantOperationDispatcher`, so the baseline is smaller than a protected host's and percent deltas are larger;
 - the Peer arm;
 - Worker and broker carriers;
 - other hosts and deployment profiles;
