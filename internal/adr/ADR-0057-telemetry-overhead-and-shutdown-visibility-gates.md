@@ -1,6 +1,6 @@
 # ADR-0057: Telemetry overhead and shutdown-visibility gates
 
-**Status:** Proposed. It is not accepted. No measurement under it has run, and no Engine code implements it. **Date:** 2026-12-08.
+**Status:** Proposed. On 2026-12-08 the user chose to build Lane S first (open question 2). Lane S is implemented as M0 contract checks in Engine #75 (`66aa6bf`). No Lane O measurement has run, and questions 1, 3 and 4 remain open. **Date:** 2026-12-08; Lane S note 2026-12-09.
 **Tracking:** #18, acceptance item 3 ("Measure telemetry overhead and prove shutdown/recovery visibility"). The user chose this ADR as the next slice on 2026-12-08. Maturity stays M0.
 
 ## Context
@@ -66,6 +66,12 @@ Declare two separate lanes. Lane S is a correctness gate and is implemented firs
    - a lifecycle listener started only after the faulting activation.
 
 Lane S proves visibility only on the fixture hosts and loopback. It does not prove export, durability or delivery to any backend.
+
+**Lane S implementation notes (Engine #75, `66aa6bf`).**
+- *Ordering.* "Before the `DrainAsync` task completes" is proven per event. Each completion and histogram point arrives while the budget still holds an admission.
+- *Finding.* Core publishes its dispatch histogram on the first registered dispatch, and dispatches that race that publication record no point, as Core documents. The checks run one warm-up dispatch first. The race stays an open Core question for a restarted process, and the report lists it as not covered.
+- *Deviations.* Recovery dispatches in process without a transport, and it reads the budget by snapshot, not gauges. Callback-nested dispatches are left to the Core checks.
+- *Observed outcomes.* The forced cooperative units observe their own request token, so Core reports `canceled` for them, and the fixed summary pins that.
 
 ### Lane O: telemetry overhead (performance)
 
