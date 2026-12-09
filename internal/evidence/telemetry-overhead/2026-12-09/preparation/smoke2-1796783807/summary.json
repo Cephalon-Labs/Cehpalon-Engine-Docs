@@ -1,0 +1,122 @@
+{
+  "smoke": true,
+  "started": "2026-12-09T02:36:47Z",
+  "l1": {
+    "rounds": 1,
+    "perArm": {
+      "off": {
+        "nanoseconds": {
+          "median": 98.35,
+          "min": 98.35,
+          "max": 98.35,
+          "values": [
+            98.35
+          ]
+        },
+        "bytes": {
+          "median": 104.0,
+          "min": 104.0,
+          "max": 104.0,
+          "values": [
+            104.0
+          ]
+        },
+        "cv": 0.0
+      },
+      "callback": {
+        "nanoseconds": {
+          "median": 223.82999999999998,
+          "min": 223.82999999999998,
+          "max": 223.82999999999998,
+          "values": [
+            223.82999999999998
+          ]
+        },
+        "bytes": {
+          "median": 248.0,
+          "min": 248.0,
+          "max": 248.0,
+          "values": [
+            248.0
+          ]
+        },
+        "cv": 0.0
+      },
+      "on": {
+        "nanoseconds": {
+          "median": 274.27,
+          "min": 274.27,
+          "max": 274.27,
+          "values": [
+            274.27
+          ]
+        },
+        "bytes": {
+          "median": 248.0,
+          "min": 248.0,
+          "max": 248.0,
+          "values": [
+            248.0
+          ]
+        },
+        "cv": 0.0
+      }
+    },
+    "deltas": {
+      "on_minus_off": {
+        "nanoseconds": {
+          "median": 175.92,
+          "min": 175.92,
+          "max": 175.92,
+          "values": [
+            175.92
+          ]
+        },
+        "bytes": {
+          "median": 144.0,
+          "min": 144.0,
+          "max": 144.0,
+          "values": [
+            144.0
+          ]
+        },
+        "gen0PerMillion": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "values": [
+            0.0
+          ]
+        }
+      },
+      "callback_minus_off": {
+        "nanoseconds": {
+          "median": 125.47999999999999,
+          "min": 125.47999999999999,
+          "max": 125.47999999999999,
+          "values": [
+            125.47999999999999
+          ]
+        },
+        "bytes": {
+          "median": 144.0,
+          "min": 144.0,
+          "max": 144.0,
+          "values": [
+            144.0
+          ]
+        },
+        "gen0PerMillion": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "values": [
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "binariesChanged": [],
+  "finished": "2026-12-09T02:37:37Z"
+}

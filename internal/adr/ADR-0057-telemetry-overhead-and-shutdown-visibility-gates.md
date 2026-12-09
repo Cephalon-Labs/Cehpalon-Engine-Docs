@@ -1,6 +1,6 @@
 # ADR-0057: Telemetry overhead and shutdown-visibility gates
 
-**Status:** Proposed. On 2026-12-08 the user chose to build Lane S first (open question 2). Lane S is implemented as M0 contract checks in Engine #75 (`66aa6bf`). No Lane O measurement has run, and questions 1, 3 and 4 remain open. **Date:** 2026-12-08; Lane S note 2026-12-09.
+**Status:** Proposed. On 2026-12-08 the user chose to build Lane S first (open question 2). Lane S is implemented as M0 contract checks in Engine #75 (`66aa6bf`). On 2026-12-09 the user answered questions 1, 3 and 4, relayed through another Claude session. The proposed budgets are accepted, the Peer arm is deferred, and Lane O runs on the local host as non-qualifying observations. The Lane O [`PROTOCOL.md`](../evidence/telemetry-overhead/2026-12-09/PROTOCOL.md) is declared before any timing. **Date:** 2026-12-08; Lane S note and question answers 2026-12-09.
 **Tracking:** #18, acceptance item 3 ("Measure telemetry overhead and prove shutdown/recovery visibility"). The user chose this ADR as the next slice on 2026-12-08. Maturity stays M0.
 
 ## Context
@@ -118,6 +118,8 @@ Lane S proves visibility only on the fixture hosts and loopback. It does not pro
 This ADR and any future evidence under it support no overhead, speedup, production or comparative claim beyond the declared layer and host.
 
 ### Open questions for acceptance
+
+Answered 2026-12-09: (1) the proposed budgets are accepted; (2) Lane S was built first; (3) the Peer arm is deferred until a deployment profile needs trusted-peer trace ingress; (4) Lane O runs on the local host as labelled, non-qualifying observations, and its results never clear a budget.
 
 1. **Budgets.** These are proposed starting values for the user to accept, change or replace before any Lane O timing. They apply only on a reference host.
    - L1, On minus Off only: added time of at most 250 ns median per dispatch, and added allocation of at most 256 B per dispatch.
