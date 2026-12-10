@@ -26,3 +26,7 @@ The package and lockfile diff must be reviewed for unintended dependency changes
 2. Restore the full solution in locked mode with audit enabled and verify that NU1903 for this advisory is absent. Build Release and run `tools/verify_w1.py`, including the identity suites and HTTP fixture.
 3. Run ShutdownVisibility directly and retain its JSON summary and the expected named `cold-overlap` failure from the no-overlap control. Retain restore, build and W1 logs tied to the exact Engine revision. Record that revision and the results in the #18 mirror and handoff.
 4. Require both hosted workflows on the delivery revision at the later publish gate.
+
+## Local implementation evidence | 2026-12-11
+
+Engine `73412dfc253447219ae99382557ec056dc0c28fe` pins `Microsoft.Bcl.Cryptography` at 10.0.16 using existing central transitive pinning. NuGet regenerated the AuthProfile, Jwe, KeyRing, JwtBearer and PlatformQualification lockfiles. Locked restores passed for the solution and standalone PlatformQualification with audit enabled. Release build passed with zero warnings and errors. W1 passed 1,800 local checks on this clean revision, including Identity (34), AuthProfile (55), Jwe (55), KeyRing (53) and ShutdownVisibility (16). The direct ShutdownVisibility run passed 16/16, with the no-overlap child returning the expected exit 2 at `cold-overlap`. Hosted CI remains pending. The evidence covers the local dependency graph and contracts. Deployment runtime, packaged artifacts and real-provider qualification remain outside this step. M0.
