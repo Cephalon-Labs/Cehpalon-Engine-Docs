@@ -148,3 +148,5 @@ Latest investigation: [2026-11-16 Roslyn GC event identity](2026-11-16-roslyn-gc
 บันทึกแต่ละครั้งให้มี: คำขอ/คำตัดสิน, ข้อเท็จจริงที่ตรวจแล้ว, หลักฐาน, สิ่งที่เปลี่ยน, สิ่งที่ยังไม่พิสูจน์, blockers และงานถัดไป แยก proposed/accepted/observed ชัดเจน ไม่เก็บ secrets หรือ private access tokens
 
 Memory ช่วยเริ่มต่อ ไม่ใช่หลักฐานว่าระบบปัจจุบันผ่านการทดสอบ ต้องตรวจ revision/provider/version/host ที่เกี่ยวข้องเสมอ
+
+- [2026-12-11 #18 cold HTTP histogram build handoff](2026-12-11-cold-http-histogram.md)
