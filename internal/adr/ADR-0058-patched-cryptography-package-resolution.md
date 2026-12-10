@@ -30,3 +30,7 @@ The package and lockfile diff must be reviewed for unintended dependency changes
 ## Local implementation evidence | 2026-12-11
 
 Engine `73412dfc253447219ae99382557ec056dc0c28fe` pins `Microsoft.Bcl.Cryptography` at 10.0.16 using existing central transitive pinning. NuGet regenerated the AuthProfile, Jwe, KeyRing, JwtBearer and PlatformQualification lockfiles. Locked restores passed for the solution and standalone PlatformQualification with audit enabled. Release build passed with zero warnings and errors. W1 passed 1,800 local checks on this clean revision, including Identity (34), AuthProfile (55), Jwe (55), KeyRing (53) and ShutdownVisibility (16). The direct ShutdownVisibility run passed 16/16, with the no-overlap child returning the expected exit 2 at `cold-overlap`. Hosted CI remains pending. The evidence covers the local dependency graph and contracts. Deployment runtime, packaged artifacts and real-provider qualification remain outside this step. M0.
+
+## Independent QA | 2026-12-11
+
+The local verification gate passed in QA round 1. Locked restores ran with audit enabled for the solution and standalone PlatformQualification. Release build, W1 (1,800 checks) and ShutdownVisibility (16/16) passed. The no-overlap child produced the expected exit 2 at `cold-overlap` after cleanup. Both hosted workflows remain pending on the delivery revision, and this ADR remains Proposed. See the [QA handoff](../memory/2026-12-11-18-cold-histogram-coverage.md).
