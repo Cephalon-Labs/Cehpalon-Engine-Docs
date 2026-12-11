@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-11 #7 outbox tenant isolation QA](2026-12-11-7-outbox-tenant-isolation.md).
+Latest handoff: [2026-12-11 #7 outbox tenant cancellation QA](2026-12-11-7-outbox-tenant-cancellation.md).
+Prior delivery: [2026-12-11 #7 outbox tenant isolation QA](2026-12-11-7-outbox-tenant-isolation.md).
 Prior delivery: [2026-12-11 #18 cold HTTP histogram QA](2026-12-11-18-cold-histogram-coverage.md).
 Prior delivery: [2026-12-11 #18 cold HTTP histogram build and dependency remediation](2026-12-11-cold-http-histogram.md).
 Prior delivery: [2026-12-09 #18 ADR-0057 Lane S shutdown and recovery visibility checks](2026-12-09-lane-s-checks.md).
