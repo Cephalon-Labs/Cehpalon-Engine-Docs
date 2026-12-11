@@ -5,3 +5,5 @@
 - Independent local QA passed locked restore with NuGet audit, Release build with zero warnings and errors, 214/214 AuditOutbox checks and 1,802 W1 checks. Both overlap cases passed.
 - Evidence uses an in-memory source and sink and covers the portable relay contract. Maturity remains M0. Replay after this cancellation, real store and broker behavior, broader job/event/cache/retrieval isolation and production qualification remain open. The plan calls for no benchmark in this fixture-only wave. Actual person-hours are unknown.
 - Step 6 opens Engine and Docs PRs and checks hosted CI for this wave. Step 7 records the merged Engine revision in the issue journal and task mirror.
+
+- [Engine PR #78](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/78) was squash-merged to Engine main as `c2547bb3fc7eb01fde999e8fefe5f1565404b2ac`. Four hosted CI jobs passed at the reviewed PR head; the conditional Windows native-provider job was skipped. Replay after cancellation and real provider behavior remain open.
