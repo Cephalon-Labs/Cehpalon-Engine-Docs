@@ -4,6 +4,7 @@
 
 Latest handoff: [2026-12-11 #18 host-stop budget drain recipe](2026-12-11-18-host-stop-drain.md).
 Prior delivery: [2026-12-11 #18 ADR-0057 Lane O attempt 1 (non-qualifying)](2026-12-11-18-lane-o-attempt-1.md).
+Prior delivery: [2026-12-11 #7 outbox tenant sink fault recovery QA](2026-12-11-7-outbox-sink-fault-recovery.md).
 Prior delivery: [2026-12-11 #7 outbox tenant sink fault QA](2026-12-11-7-outbox-sink-fault-isolation.md).
 Prior delivery: [2026-12-11 #7 outbox tenant replay QA](2026-12-11-7-outbox-tenant-replay.md).
 Prior delivery: [2026-12-11 #7 outbox tenant cancellation QA](2026-12-11-7-outbox-tenant-cancellation.md).
