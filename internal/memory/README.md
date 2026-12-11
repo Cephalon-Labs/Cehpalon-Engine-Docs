@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-11 #7 outbox tenant replay QA](2026-12-11-7-outbox-tenant-replay.md).
+Latest handoff: [2026-12-11 #7 outbox tenant sink fault QA](2026-12-11-7-outbox-sink-fault-isolation.md).
+Prior delivery: [2026-12-11 #7 outbox tenant replay QA](2026-12-11-7-outbox-tenant-replay.md).
 Prior delivery: [2026-12-11 #7 outbox tenant cancellation QA](2026-12-11-7-outbox-tenant-cancellation.md).
 Prior delivery: [2026-12-11 #7 outbox tenant isolation QA](2026-12-11-7-outbox-tenant-isolation.md).
 Prior delivery: [2026-12-11 #18 cold HTTP histogram QA](2026-12-11-18-cold-histogram-coverage.md).
