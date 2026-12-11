@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-11 #18 module recovery visibility over GraphQL](2026-12-11-18-graphql-recovery.md).
+Latest handoff: [2026-12-12 #18 Lane O readiness checklist](2026-12-12-18-lane-o-readiness.md).
+Prior delivery: [2026-12-11 #18 module recovery visibility over GraphQL](2026-12-11-18-graphql-recovery.md).
 Prior delivery: [2026-12-11 #18 module recovery visibility over HTTP](2026-12-11-18-transport-recovery.md).
 Prior delivery: [2026-12-11 #18 cold GraphQL dispatch histogram coverage](2026-12-11-18-cold-graphql-histogram.md).
 Prior delivery: [2026-12-11 #18 host-stop budget drain recipe](2026-12-11-18-host-stop-drain.md).
