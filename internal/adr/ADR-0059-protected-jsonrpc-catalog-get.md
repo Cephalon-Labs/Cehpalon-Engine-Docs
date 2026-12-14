@@ -1,6 +1,6 @@
 # ADR-0059: Protected JSON-RPC 2.0 catalog.get over HTTP
 
-**Status:** Proposed. **Date:** 2026-12-14.
+**Status:** Proposed. The scoped M0 fixture implementation passed local review and QA. See the [delivery handoff](../memory/2026-12-14-10-protected-jsonrpc-catalog-get.md) for evidence and remaining gates. **Date:** 2026-12-14.
 **Tracking:** [Engine #10](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/10), [REQ-06](../requirements/coverage.md).
 
 ## Context
