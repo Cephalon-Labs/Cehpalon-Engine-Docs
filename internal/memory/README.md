@@ -2,7 +2,8 @@
 
 อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
 
-Latest handoff: [2026-12-13 #18 GraphQL during graceful host stop](2026-12-13-18-lane-s-graphql-host-stop.md).
+Latest handoff: [2026-12-14 #20 CLI configuration section guidance](2026-12-14-20-cfg-section-guidance.md).
+Prior delivery: [2026-12-13 #18 GraphQL during graceful host stop](2026-12-13-18-lane-s-graphql-host-stop.md).
 Prior delivery: [2026-12-12 #18 Lane O readiness checklist](2026-12-12-18-lane-o-readiness.md).
 Prior delivery: [2026-12-11 #18 module recovery visibility over GraphQL](2026-12-11-18-graphql-recovery.md).
 Prior delivery: [2026-12-11 #18 module recovery visibility over HTTP](2026-12-11-18-transport-recovery.md).

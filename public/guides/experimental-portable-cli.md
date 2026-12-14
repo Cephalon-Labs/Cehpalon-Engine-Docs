@@ -10,6 +10,14 @@ dotnet cehpalon.dll new --name MyApp --output <new-directory> --engine-root <Eng
 dotnet cehpalon.dll validate --config <generated-directory>/appsettings.json
 ```
 
+## Fix a missing configuration section
+
+If `validate` reports `CFG_SECTION`, add the top-level `Cehpalon` property or correct its spelling and capitalization, then run the same command again. Keep the profile settings inside that property. The CLI reports “Add the required top-level section 'Cehpalon' using this exact casing.”
+
+Validation exits with code 2, writes one JSON line to stderr with `config.invalid` and diagnostic path `$.Cehpalon`, and leaves stdout empty and the file unchanged. This applies with the default profile, explicit `portable-request-reply`, and `small-api`.
+
+## Scaffold and run the consumer
+
 The output parent must already exist; the destination must be new. Names use an uppercase ASCII letter followed by ASCII letters/digits, at most64characters, excluding reserved device names. Existing files/directories are never merged or overwritten. Observed symlink/reparse ancestors and known Engine/Docs/Samples checkout content destinations are rejected; ignored `.local` output is available for retained trials. These checks do not establish a hostile-filesystem security boundary.
 
 The CLI writes nine fixed source/configuration files; it does not build, install, download or start services. To run the generated consumer, deliberately restore/build `Consumer.csproj` with the pinned SDK, then run its assembly with `appsettings.json` or `appsettings.off.json` as the configuration argument. The generated README contains the concrete commands. Source references use the checkout path and its observed hashes; later edits to that checkout can change subsequent builds.
