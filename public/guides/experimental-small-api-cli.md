@@ -38,4 +38,6 @@ The public RPC codes for operation outcomes are `-32001` for a cooperative deadl
 
 Run the generated loopback fixture with `dotnet PortableConsumer.MyApi.dll --self-test-jsonrpc --output <new-report.json>`. This check covers the experimental catalog read using synthetic authority and data. See [ADR-0059](../../internal/adr/ADR-0059-protected-jsonrpc-catalog-get.md) for the full error mapping and scope.
 
-See the [generated consumer proof](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/tree/main/tooling-small-api) for exact source lock, commands, tenant/disabled-module cases and evidence. This profile does not establish full transport-schema generation, tooling performance, packaging/global-tool installation, AOT/trimming or production readiness. #3 (.NET 11 GA SDK/provider compatibility) closed on 2026-11-23; it does not qualify this profile, and umbrella maturity remains M0.
+The [generated consumer proof](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/tree/7c891e3e51a651eb3eaa2d86bfdd81a678e4f9cf/tooling-small-api) covers tenant and disabled-module cases on the Engine #90 revision. For JSON-RPC, use the generated fixture above and the [integration results](../../internal/memory/2026-12-15-small-api-integration.md).
+
+This profile remains M0. Full transport-schema generation, tooling performance, packaging, global-tool installation, AOT, trimming and production readiness require separate evidence. The .NET 11 compatibility task #3 closed on 2026-11-23.

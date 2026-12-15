@@ -9,4 +9,4 @@
 ## Decisions and open work
 
 - [Engine #10](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/10) has scoped local M0 evidence for the generated catalog-read fixture with synthetic authority and data. ADR-0059 remains Proposed. The existing Samples consumer proof covers an earlier Small API fixture. Evidence for this slice comes from the generated Engine fixture.
-- Independent checks on the final Docs commit and applicable CI remain due. Wider protocol conformance, #9 integration, gRPC, SSE, streaming, live providers, benchmarks and production qualification remain open.
+- See the [integration handoff](2026-12-15-small-api-integration.md) for subsequent checks. Wider protocol conformance, #9 integration, gRPC, SSE, streaming, live providers, benchmarks and production qualification remain open.

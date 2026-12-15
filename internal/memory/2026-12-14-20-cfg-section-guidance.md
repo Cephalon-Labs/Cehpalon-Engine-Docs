@@ -12,6 +12,6 @@ Independent Engine review and QA round 2 covered the fixed `CFG_SECTION` message
 
 This guidance applies to the candidate's experimental source-checkout CLI. QA establishes local functional evidence for this error only. M0, the #11 dependency, and the original benchmark and variance gates still apply.
 
-## Next work
+## Integration
 
-Before merge, obtain independent Docs diff and validation passes plus applicable CI for the exact candidates. A changed head requires fresh checks. Record merged Engine revisions in Step 7.
+The [integration handoff](2026-12-15-small-api-integration.md) records the combined Engine revision and verification. See the [task journal](../../tasks/20.md) for the individual commits.
