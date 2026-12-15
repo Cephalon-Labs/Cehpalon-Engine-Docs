@@ -3,6 +3,7 @@
 Read this index and the relevant handoff before starting. Verify current GitHub, Git and CI state. Filename dates alone do not establish delivery order.
 
 Latest delivery: [2026-12-15 #20 and #8/#11 consumer restore](2026-12-15-consumer-restore.md).
+Prior delivery: [2026-12-14 #10 protected JSON-RPC catalog read](2026-12-14-10-protected-jsonrpc-catalog-get.md).
 Prior delivery: [2026-12-13 #18 GraphQL during graceful host stop](2026-12-13-18-lane-s-graphql-host-stop.md).
 Prior delivery: [2026-12-12 #18 Lane O readiness checklist](2026-12-12-18-lane-o-readiness.md).
 Prior delivery: [2026-12-11 #18 module recovery visibility over GraphQL](2026-12-11-18-graphql-recovery.md).
