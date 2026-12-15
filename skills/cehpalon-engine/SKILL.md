@@ -39,6 +39,7 @@ This is the canonical project skill for all participating AI tools. A tool must 
 
 ## Evidence and handoff
 
+- Write project documentation in English, including plans, ADRs, developer guides and handoffs. Preserve verbatim requests and raw evidence in their original form.
 - Follow `internal/standards/delivery-and-maturity.md`. Maturity is scoped to feature/provider/version/host/profile; no blanket pass from a happy path or unrelated provider.
 - Predeclare benchmark workload, baseline, thresholds and analysis; preserve raw output and invalid/failed attempts. Do not filter outliers, select only favorable reruns or relax thresholds to claim a pass.
 - CI blocked before execution is blocked, not a test pass or a code failure. Record the Engine revision and the actual proof boundary.
@@ -46,6 +47,8 @@ This is the canonical project skill for all participating AI tools. A tool must 
 
 ## Multiple AI tools
 
+- Use multiple sub-agents on every task. Give them distinct responsibilities and have the integrator verify their findings against the current code and evidence.
+- For a verified delivery, commit and push the scoped changes, check hosted CI on the reviewed heads and merge to main. Update documentation and reconcile the issues, Project cards, milestones and status fields. Verify main and remove only the completed delivery branches after checking for new commits.
 - Separate AI-assisted development coordination from runtime AI/Agent features. A vendor role or model name is not evidence of review quality or security assurance.
 - Delegated work needs a bounded assignment. Isolate branches/worktrees when agents edit code; designate one integrator/remote writer for each wave. Read-only research can run independently.
 - Each handoff states changed files, validation results, assumptions, limitations and next work. Do not overwrite another agent's changes or store credentials in handoffs.

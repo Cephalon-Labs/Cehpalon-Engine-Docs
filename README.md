@@ -4,7 +4,8 @@ MIT-licensed planning and documentation repository. Started on 2026-10-27 (Asia/
 
 This is a new baseline. Historical project notes are context only; they do not establish current implementation, CI results, maturity, or remote task IDs.
 
-- [Program plan](internal/planning/2026-10-27-program-plan.md)
+- [Current development plan and acceptance checks](internal/planning/2026-12-15-engine-development-plan.md)
+- [Original program plan](internal/planning/2026-10-27-program-plan.md)
 - [Current .NET 11 GA baseline and historical RC boundary](internal/adr/ADR-0044-dotnet11-ga-baseline.md)
 - [Optional cooperative outbox relay budget](internal/adr/ADR-0045-cooperative-outbox-relay-budget.md)
 - [Bounded manual multi-batch outbox delivery](internal/adr/ADR-0046-bounded-outbox-drain.md)

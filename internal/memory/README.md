@@ -1,8 +1,9 @@
 # Program memory
 
-อ่านไฟล์นี้ก่อนเริ่มงาน แล้วอ่าน handoff ที่เกี่ยวข้องและตรวจ GitHub/Git/CI ปัจจุบัน วันที่ในชื่อไฟล์อย่างเดียวไม่รับประกันลำดับเวลา
+Read this index and the relevant handoff before starting. Verify current GitHub, Git and CI state. Filename dates alone do not establish delivery order.
 
-Latest handoff: [2026-12-13 #18 GraphQL during graceful host stop](2026-12-13-18-lane-s-graphql-host-stop.md).
+Latest delivery: [2026-12-15 #20 and #8/#11 consumer restore](2026-12-15-consumer-restore.md).
+Prior delivery: [2026-12-13 #18 GraphQL during graceful host stop](2026-12-13-18-lane-s-graphql-host-stop.md).
 Prior delivery: [2026-12-12 #18 Lane O readiness checklist](2026-12-12-18-lane-o-readiness.md).
 Prior delivery: [2026-12-11 #18 module recovery visibility over GraphQL](2026-12-11-18-graphql-recovery.md).
 Prior delivery: [2026-12-11 #18 module recovery visibility over HTTP](2026-12-11-18-transport-recovery.md).
@@ -159,8 +160,8 @@ Latest investigation: [2026-11-16 Roslyn GC event identity](2026-11-16-roslyn-gc
 - [Program plan](../planning/2026-10-27-program-plan.md)
 - [Shared skill](../../skills/cehpalon-engine/SKILL.md)
 
-บันทึกแต่ละครั้งให้มี: คำขอ/คำตัดสิน, ข้อเท็จจริงที่ตรวจแล้ว, หลักฐาน, สิ่งที่เปลี่ยน, สิ่งที่ยังไม่พิสูจน์, blockers และงานถัดไป แยก proposed/accepted/observed ชัดเจน ไม่เก็บ secrets หรือ private access tokens
+Write each handoff in English. Record the request or decision, verified facts, evidence, changes, unresolved claims, blockers and next steps. Distinguish proposals, accepted decisions and observations. Exclude secrets and private access tokens.
 
-Memory ช่วยเริ่มต่อ ไม่ใช่หลักฐานว่าระบบปัจจุบันผ่านการทดสอบ ต้องตรวจ revision/provider/version/host ที่เกี่ยวข้องเสมอ
+Use memory to resume work. Check the revision, provider, version and host before relying on any previous test result.
 
 - [2026-12-11 #18 cold HTTP histogram build handoff](2026-12-11-cold-http-histogram.md)
