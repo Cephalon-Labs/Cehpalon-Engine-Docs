@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "stage": "complete",
+  "engine": "c71e2500e8db0d11076798affc4a0739741986ac",
+  "image": "registry-1.docker.io/qdrant/qdrant@sha256:2d1b0bfd0a961275481ea09400fc98008216ae54e1b52ed7d24520d63050c644",
+  "config_digest": "sha256:8a80c5500151ab2b08eb5874698b81b6b8addbc53ef4fb0c47f516680cf413d2",
+  "cleanup_verified": true,
+  "samples": "399988494ea437a565ea3b4ec1d404a5dd07d66d",
+  "samples_dirty": false,
+  "sdk": "11.0.100",
+  "version": "1.20.0",
+  "read_only_verified": true,
+  "tenant_index": true,
+  "unfiltered_top_five": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+  ],
+  "provider": "qdrant",
+  "passed": [
+    "disabled",
+    "pre-cancelled",
+    "scoped-top-five-A",
+    "scoped-top-five-B",
+    "foreign-route-a-to-b",
+    "foreign-route-b-to-a",
+    "missing-identity",
+    "policy-revoked",
+    "missing-filter",
+    "mismatched-filter",
+    "membership-revoked"
+  ],
+  "providerCalls": 2
+}

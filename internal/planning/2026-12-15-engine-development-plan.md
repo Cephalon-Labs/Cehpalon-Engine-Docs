@@ -31,11 +31,13 @@ Keep [Lane O timing](../validation/telemetry-overhead-lane-o-readiness.md) pendi
 
 ## 4. Combine the independently verified boundaries
 
+The [live worker and Qdrant handoff](../memory/2026-12-15-live-worker-and-qdrant.md) records the joined session experiment and the shared collection test with fixed vectors. Both are M0. The live provider checks run separately. Neither measures the full reference workload.
+
 1. **Identity and orders, #7 and #8.** Use the live API introspection client for the existing worker replay. Revoke after the pending order read and before the reservation dispatch. Require a fresh lookup, no new store transaction and no stock change. Repeat with a new login and check that redelivery commits one reservation. Keep credentials and raw tokens out of messages, traces and artifacts.
 2. **Cache and retrieval, #7 and [#17](../../tasks/17.md).** The Valkey and scripted retrieval checks cover membership loss independently. Reuse their duplicate IDs and deny-before-I/O assertions when testing the next provider. Separate deterministic controls from the [bilingual evaluation protocol](../validation/ai-retrieval-workload.md). Record the corpus and gold set before measuring quality.
 3. **Transport integration, [#10](../../tasks/10.md).** Keep explicit gRPC and SSE activation unavailable until the host integration in [#9](../../tasks/9.md) is specified. Start with a typed, authenticated unary operation over TLS and HTTP/2. Require cancellation, bounded messages and error mapping before adding a streaming path. Define disconnect and backpressure behavior before enabling SSE.
 
-### Next worker experiment
+### Worker experiment protocol
 
 Use a separate scenario alongside the [synthetic replay](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/tree/f6b030be73846f19f28518336479593a77eeac1a/multitenant-business/order-replay-proof). The existing replay and Keycloak runners pin different Engine commits. Select one verified revision, repeat both baselines against it and keep their original reports before combining them.
 
@@ -47,3 +49,9 @@ Use a separate scenario alongside the [synthetic replay](https://github.com/Ceph
 | Fresh login | Commit the original redelivery with a new A login before publisher retry. Require A stock 8, revision one, one inbox row and unchanged B. After restart and duplicate delivery require the same ledger and an empty queue. |
 
 The controller owns the admin credential and the worker receives only its scoped inputs. Treat timeout, invalid introspection responses, token expiry and failed cleanup as experiment failures. Keep session interruption after admission outside this experiment.
+
+## 5. Remaining integration checks
+
+1. **Orders and identity.** Check the API that accepts the order with a trusted subject-to-membership mapping. Exercise invalid audience, revoked session and unavailable introspection independently. Require no order or outbox writes on rejection. Keep worker authentication independent of the incoming request.
+2. **Retrieval.** Preserve the fixed-vector control. Add a versioned corpus and a separate [#16](../../tasks/16.md) embedding adapter before evaluating recall against human-labelled results. Distinguish incorrect ranking from a missing tenant filter. Retain per-query provider counts and verify cancellation before returning passages.
+3. **Transport parity.** Bind a unary catalog read to the existing checked operation first. Compare authorized responses, cross-tenant denial, invalid input, cancellation and disabled registration against the protected HTTP fixture. Keep streaming and SSE outside this first check.

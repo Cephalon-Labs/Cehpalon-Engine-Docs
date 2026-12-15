@@ -1,5 +1,7 @@
 # Business order replay and Small API GA build
 
+The [15 December worker proof](../memory/2026-12-15-live-worker-and-qdrant.md) adds live session checks to the original replay matrix. The evidence below retains its original pins.
+
 Follow-up on 2026-11-24: [GA conformance and current reference preflight](small-api-ga-conformance.md).
 
 The [test plan](../planning/business-replay-and-ga-build.md) fixed the
