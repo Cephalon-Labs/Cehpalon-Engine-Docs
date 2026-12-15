@@ -1,0 +1,20 @@
+{
+  "profile": "loopback TLS and disposable realm, W0 audience mapper",
+  "image": "quay.io/keycloak/keycloak@sha256:3e1ac632e743660017b1e6bb4c3ffc800fd02c82cdd0db858cd03456a98a8dfc",
+  "image_config": "sha256:b55801be6ce15109868bd056dc18d62d47106bfaad7ffbd1a5d804192ec98257",
+  "tls_host_verified": true,
+  "discovery_issuer_matches": true,
+  "expected_audience": true,
+  "rs256_signature_verified": true,
+  "header_type": "JWT",
+  "claims_present": {
+    "iss": true,
+    "sub": true,
+    "exp": true,
+    "iat": true,
+    "nbf": false,
+    "sid": true
+  },
+  "numeric_nbf": false,
+  "cleanup_verified": true
+}

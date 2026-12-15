@@ -1,6 +1,6 @@
 # Engine development plan for 15 December 2026
 
-The [consumer restore handoff](../memory/2026-12-15-consumer-restore.md) records the results for steps 1 and 2. Step 3 lists proposed follow-up work. Runtime features remain [M0](../standards/delivery-and-maturity.md).
+The [consumer restore handoff](../memory/2026-12-15-consumer-restore.md) records the results for steps 1 and 2. The [worker isolation and shutdown handoff](../memory/2026-12-15-worker-isolation-and-shutdown.md) records the first results and remaining identity work for step 3. Runtime features remain [M0](../standards/delivery-and-maturity.md).
 
 ## 1. Restore checked-in and generated consumers
 
@@ -20,6 +20,8 @@ Include active consumer project files and locks in both push and pull request fi
 Align the Samples build workflow, the three current tooling locks and the HTTPS drain proof to the verified Engine merge revision. Verify both generated profiles, the contract export and the Visual Studio restore path against that revision. Keep local integration results and hosted results separate. Use the [tracking workflow](../standards/tracking-sync-usage.md) to journal Engine commits on their existing issues.
 
 ## 3. Extend the highest-priority runtime proofs
+
+The tenant replay and shutdown scenarios below passed for their bounded fixtures. The worker now also checks session status on each reservation. The tested Keycloak client issued a signed token without the required `nbf` claim. Verify a compatible issuer profile before testing protected dispatch and signing-key rotation. See the [compatibility check](../memory/2026-12-15-worker-isolation-and-shutdown.md#keycloak-compatibility-check).
 
 1. **[#7](../../tasks/7.md) · P0 · Tenant isolation.** Extend the [business replay fixture](../memory/2026-11-24-business-replay-ga.md) with two tenants sharing an order ID. Deliver a message whose target differs from the worker's authorized tenant. Require zero unauthorized changes to orders and inventory. Replay the valid message and verify exactly one business effect. Check both tenants independently.
 2. **[#8](../../tasks/8.md) · P0 · Identity lifecycle.** Reuse that tenant boundary with an isolated [Keycloak profile](../adr/ADR-0003-multitenant-business-profile.md). Exercise valid access, denied tenant selection, key rollover and [session revocation](../adr/ADR-0037-session-status-boundary.md). Document when each change takes effect and verify that denied operations never enter business handlers.
