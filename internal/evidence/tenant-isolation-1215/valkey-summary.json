@@ -1,0 +1,57 @@
+{
+  "image": "registry-1.docker.io/valkey/valkey@sha256:b94f4063db6015ab2fd39a764c241a107aa176c5e7801742af81f4f8f3cb532a",
+  "passed": [
+    "pinned Valkey 9.1.3 starts with no external network or published ports",
+    "same local ID retains different values for A and B",
+    "A targeting B denied before read",
+    "A targeting B denied before write",
+    "A targeting B denied before invalidate",
+    "B targeting A denied before read",
+    "B targeting A denied before write",
+    "B targeting A denied before invalidate",
+    "revoked A membership targeting A denied before read",
+    "revoked A membership targeting A denied before write",
+    "revoked A membership targeting A denied before invalidate",
+    "both values survive all denied operations",
+    "A invalidation removes one key while B retains its value",
+    "the owned container is absent after cleanup"
+  ],
+  "cacheCalls": [
+    {
+      "Command": "SET",
+      "Key": "catalog:A:shared-item"
+    },
+    {
+      "Command": "SET",
+      "Key": "catalog:B:shared-item"
+    },
+    {
+      "Command": "GET",
+      "Key": "catalog:A:shared-item"
+    },
+    {
+      "Command": "GET",
+      "Key": "catalog:B:shared-item"
+    },
+    {
+      "Command": "GET",
+      "Key": "catalog:A:shared-item"
+    },
+    {
+      "Command": "GET",
+      "Key": "catalog:B:shared-item"
+    },
+    {
+      "Command": "DEL",
+      "Key": "catalog:A:shared-item"
+    },
+    {
+      "Command": "GET",
+      "Key": "catalog:A:shared-item"
+    },
+    {
+      "Command": "GET",
+      "Key": "catalog:B:shared-item"
+    }
+  ]
+}

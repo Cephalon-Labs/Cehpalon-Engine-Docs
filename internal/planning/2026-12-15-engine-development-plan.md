@@ -21,10 +21,29 @@ Align the Samples build workflow, the three current tooling locks and the HTTPS 
 
 ## 3. Extend the highest-priority runtime proofs
 
-The tenant replay and shutdown scenarios below passed for their bounded fixtures. The worker now also checks session status on each reservation. The tested Keycloak client issued a signed token without the required `nbf` claim. Verify a compatible issuer profile before testing protected dispatch and signing-key rotation. See the [compatibility check](../memory/2026-12-15-worker-isolation-and-shutdown.md#keycloak-compatibility-check).
+The tenant replay and shutdown scenarios passed for their bounded fixtures. The worker checks session status on each reservation. The [original client](../memory/2026-12-15-worker-isolation-and-shutdown.md#keycloak-compatibility-check) still fails the required `nbf` check. The [issuer mapper and live session proof](../memory/2026-12-15-keycloak-and-isolation.md) now cover protected dispatch, key rotation and revocation separately from the durable worker.
 
 1. **[#7](../../tasks/7.md) · P0 · Tenant isolation.** Extend the [business replay fixture](../memory/2026-11-24-business-replay-ga.md) with two tenants sharing an order ID. Deliver a message whose target differs from the worker's authorized tenant. Require zero unauthorized changes to orders and inventory. Replay the valid message and verify exactly one business effect. Check both tenants independently.
 2. **[#8](../../tasks/8.md) · P0 · Identity lifecycle.** Reuse that tenant boundary with an isolated [Keycloak profile](../adr/ADR-0003-multitenant-business-profile.md). Exercise valid access, denied tenant selection, key rollover and [session revocation](../adr/ADR-0037-session-status-boundary.md). Document when each change takes effect and verify that denied operations never enter business handlers.
 3. **[#18](../../tasks/18.md) · P1 · Shutdown ordering.** Extend [GraphQL host-stop coverage](../memory/2026-12-13-18-lane-s-graphql-host-stop.md) with a barrier that keeps a dispatch active after web shutdown. Require the host recipe to await drain and the `NotAwaited` control to fail specifically at the drain-before-stop assertion.
 
 Keep [Lane O timing](../validation/telemetry-overhead-lane-o-readiness.md) pending a qualified host and a new reviewed protocol. The [Small API reference workload](small-api-w0-machine-allocation.md) separately requires two dedicated Linux application CPUs, a 2 GiB limit and an independent load driver. Consumer correctness alone cannot establish performance or production readiness.
+
+## 4. Combine the independently verified boundaries
+
+1. **Identity and orders, #7 and #8.** Use the live API introspection client for the existing worker replay. Revoke after the pending order read and before the reservation dispatch. Require a fresh lookup, no new store transaction and no stock change. Repeat with a new login and check that redelivery commits one reservation. Keep credentials and raw tokens out of messages, traces and artifacts.
+2. **Cache and retrieval, #7 and [#17](../../tasks/17.md).** The Valkey and scripted retrieval checks cover membership loss independently. Reuse their duplicate IDs and deny-before-I/O assertions when testing the next provider. Separate deterministic controls from the [bilingual evaluation protocol](../validation/ai-retrieval-workload.md). Record the corpus and gold set before measuring quality.
+3. **Transport integration, [#10](../../tasks/10.md).** Keep explicit gRPC and SSE activation unavailable until the host integration in [#9](../../tasks/9.md) is specified. Start with a typed, authenticated unary operation over TLS and HTTP/2. Require cancellation, bounded messages and error mapping before adding a streaming path. Define disconnect and backpressure behavior before enabling SSE.
+
+### Next worker experiment
+
+Use a separate scenario alongside the [synthetic replay](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/tree/f6b030be73846f19f28518336479593a77eeac1a/multitenant-business/order-replay-proof). The existing replay and Keycloak runners pin different Engine commits. Select one verified revision, repeat both baselines against it and keep their original reports before combining them.
+
+| Boundary | Independent observations required |
+| --- | --- |
+| Wrong tenant | Provision B separately. Confirm B can inspect its own order. Deliver A's event to the B worker and require active introspection followed by denial. |
+| Session loss | Read A's pending order with a live A session. Pause before reserve, delete that session through the controller and resume with the same unexpired access token. Require successful JWT authentication followed by inactive introspection. |
+| After each denial | Require zero reserve handler entries and no additional store opens. Verify pending orders at revision zero, stock 10 and 20, empty inbox, one unpublished A event, one ready delivery and zero unacknowledged deliveries. |
+| Fresh login | Commit the original redelivery with a new A login before publisher retry. Require A stock 8, revision one, one inbox row and unchanged B. After restart and duplicate delivery require the same ledger and an empty queue. |
+
+The controller owns the admin credential and the worker receives only its scoped inputs. Treat timeout, invalid introspection responses, token expiry and failed cleanup as experiment failures. Keep session interruption after admission outside this experiment.

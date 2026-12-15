@@ -2,7 +2,8 @@
 
 Read this index and the relevant handoff before starting. Verify current GitHub, Git and CI state. Filename dates alone do not establish delivery order.
 
-Latest delivery: [2026-12-15 #7, #8 and #18 worker isolation and GraphQL shutdown](2026-12-15-worker-isolation-and-shutdown.md).
+Latest delivery covers [2026-12-15 #7, #8, #10 and #17 Keycloak, tenant isolation and transport diagnostics](2026-12-15-keycloak-and-isolation.md).
+Prior delivery covers [2026-12-15 #7, #8 and #18 worker isolation and GraphQL shutdown](2026-12-15-worker-isolation-and-shutdown.md).
 Prior delivery: [2026-12-15 #10 and #20 integrated Small API and CLI checks](2026-12-15-small-api-integration.md).
 Prior delivery: [2026-12-15 #20 and #8/#11 consumer restore](2026-12-15-consumer-restore.md).
 Prior delivery: [2026-12-14 #10 protected JSON-RPC catalog read](2026-12-14-10-protected-jsonrpc-catalog-get.md).

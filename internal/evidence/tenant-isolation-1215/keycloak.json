@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "stage": "complete",
+  "image": "quay.io/keycloak/keycloak@sha256:3e1ac632e743660017b1e6bb4c3ffc800fd02c82cdd0db858cd03456a98a8dfc",
+  "engine": "8dd92c618de6e92db392a8f0c964b824972cf1e6",
+  "checks": [
+    {
+      "name": "unmapped token",
+      "ok": true,
+      "authenticated": true,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 0,
+      "active": null
+    },
+    {
+      "name": "ID token",
+      "ok": true,
+      "authenticated": false,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 0,
+      "active": null
+    },
+    {
+      "name": "tenant A",
+      "ok": true,
+      "authenticated": true,
+      "result": "success",
+      "handlers": 1,
+      "lookups": 1,
+      "active": true
+    },
+    {
+      "name": "tenant B",
+      "ok": true,
+      "authenticated": true,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 1,
+      "active": true
+    },
+    {
+      "name": "unpublished signer",
+      "ok": true,
+      "authenticated": false,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 0,
+      "active": null
+    },
+    {
+      "name": "overlap old",
+      "ok": true,
+      "authenticated": true,
+      "result": "success",
+      "handlers": 1,
+      "lookups": 1,
+      "active": true
+    },
+    {
+      "name": "overlap new",
+      "ok": true,
+      "authenticated": true,
+      "result": "success",
+      "handlers": 1,
+      "lookups": 1,
+      "active": true
+    },
+    {
+      "name": "withdrawn signer",
+      "ok": true,
+      "authenticated": false,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 0,
+      "active": null
+    },
+    {
+      "name": "new signer only",
+      "ok": true,
+      "authenticated": true,
+      "result": "success",
+      "handlers": 1,
+      "lookups": 1,
+      "active": true
+    },
+    {
+      "name": "revoked login",
+      "ok": true,
+      "authenticated": true,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 1,
+      "active": false
+    },
+    {
+      "name": "fresh login",
+      "ok": true,
+      "authenticated": true,
+      "result": "success",
+      "handlers": 1,
+      "lookups": 1,
+      "active": true
+    },
+    {
+      "name": "revoked login stays denied",
+      "ok": true,
+      "authenticated": true,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 1,
+      "active": false
+    },
+    {
+      "name": "fresh login wrong tenant",
+      "ok": true,
+      "authenticated": true,
+      "result": "denied",
+      "handlers": 0,
+      "lookups": 1,
+      "active": true
+    }
+  ],
+  "samples": "f6b030be73846f19f28518336479593a77eeac1a",
+  "samples_dirty": false,
+  "sdk": "11.0.100",
+  "cleanup_verified": true
+}
