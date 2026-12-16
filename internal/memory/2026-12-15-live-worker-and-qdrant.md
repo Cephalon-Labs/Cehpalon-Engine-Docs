@@ -23,6 +23,28 @@ Both denials left the reserve handler count at zero and opened no additional sto
 
 The [worker report](../evidence/live-worker-1215/worker.json) retains the eight phases, eleven checkpoints, three graceful broker restarts, four session sequences and cleanup receipts from [main](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/actions/runs/49538649300). Host details and binary hashes are omitted. Phase results, ledger and queue observations, source hashes, session checks and cleanup matched the [PR run](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/actions/runs/49538168416) and the clean Linux run. The six offline pipe checks cover incomplete messages, ordering, timeout, admin failure and unexpected diagnostics. The [standalone Keycloak and retrieval checks](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/actions/runs/49538649213) also passed.
 
+### Reading the worker report after 16 December
+
+The retained report now uses the same `source_files` array as the [live API report](2026-12-16-orders-and-embeddings.md#reading-the-retained-evidence). Each record separates a source path from its SHA-256 checksum. All 23 digests matched the Git blobs at the Samples revision above. No worker observations changed.
+
+To reproduce the [original retained JSON](https://github.com/Cephalon-Labs/Cehpalon-Engine-Docs/blob/7db5ed3473fb853bd35272a5d5da561e93956413/internal/evidence/live-worker-1215/worker.json), replace the array in place with the ordered `source` map. This check runs from the Docs root.
+
+```python
+import hashlib
+import json
+from pathlib import Path
+
+report = json.loads(Path("internal/evidence/live-worker-1215/worker.json").read_bytes())
+original = {}
+for key, value in report.items():
+    if key == "source_files":
+        original["source"] = {item["path"]: item["sha256"] for item in value}
+    else:
+        original[key] = value
+data = (json.dumps(original, indent=2) + "\n").encode("utf-8")
+assert hashlib.sha256(data).hexdigest() == "522d8f24567a24b208a237be4eeda28545454df9662a155bcd6239f546a4916d"
+```
+
 ## Tenant-scoped vector search
 
 [Samples #14](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/pull/14) merged at `399988494ea437a565ea3b4ec1d404a5dd07d66d`. Follow the [Qdrant reproduction guide](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/tree/399988494ea437a565ea3b4ec1d404a5dd07d66d/ai-retrieval). The controller seeded a single shard in Qdrant 1.20.0 with a tenant keyword index and twelve fixed 1,024-dimensional cosine vectors. The two tenants share local IDs 1 through 6. The controller verified that unfiltered search placed B in all five leading positions. It also checked that unauthenticated collection access and writes using the reader credential failed.
