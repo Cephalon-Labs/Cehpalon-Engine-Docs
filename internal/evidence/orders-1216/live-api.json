@@ -959,34 +959,6 @@
   },
   "sdk": "11.0.100",
   "runtime": "11.0.0",
-  "source": {
-    "multitenant-business/order-replay-proof/README.md": "86b5c4e502a1edb8686fd602f648c046bfb71c61feeef4d7bc3ddf05ff91b474",
-    "multitenant-business/order-replay-proof/live_api.py": "dfc9c41204834bdc158e06c23926a98a23a61496793815f642cd656a89a82ceb",
-    "multitenant-business/order-replay-proof/live_worker.py": "2252692fd1e763f6dcd8bb9d082a8647b96d57ac1fc158cfa06edce800d501f6",
-    "multitenant-business/order-replay-proof/run-proof.py": "cb51051c8202d04a76555a87340582b8d20b5858ffdd7ec5df3494aa72572e05",
-    "multitenant-business/order-replay-proof/test_live_api.py": "fdedee446738b743d1b731f8cd4a417299b48a29b6ec34e7b1147a56a41f1a11",
-    "multitenant-business/order-replay-proof/test_live_worker.py": "0a5db7c6d61d5dd07b6a8b5acc99491a03dabab37469db8ce3cb010a826de5eb",
-    "multitenant-business/order-replay/.gitattributes": "b676529378a2f637b304088647afea494152ba996f18976dc39f475851dcd77f",
-    "multitenant-business/order-replay/LiveWorker.cs": "c290c6f0953b9b9d77779d4578add12de6bd66066ab39f2e0780211aefa7cae0",
-    "multitenant-business/order-replay/OrderApi.cs": "1737aae0bcd01272229cd56379e9ad90a41498c33a9a1f987226ace9c9c7ca45",
-    "multitenant-business/order-replay/OrderReplay.Consumer.csproj": "e6cab7235207db2510e01548966c5975e3fd5883b29100620b3b49efa609f6df",
-    "multitenant-business/order-replay/Program.cs": "35d0a0d9a9b0d683319e9f8822905d6f3339d1cd618e145d0d980b029f10b92c",
-    "multitenant-business/order-replay/README.md": "bc23e7030653e51aef86f4250e2b59f02c6d658603729a2564ae49f38645e3b7",
-    "multitenant-business/order-replay/ReplayBroker.cs": "5dd5888082a7beed175115d651ca61a984044b4f9e784cfb6bc0da39c5272393",
-    "multitenant-business/order-replay/ReplayFixture.cs": "07bf651ff8d33a86b1aa63bcc450ad6c544be3afbe6303c55d47efb6bb092875",
-    "multitenant-business/order-replay/ReplayStore.cs": "fec5f1af3393cf35faad238b270be6d1d9940a1c1958680d41b524ee331d8a42",
-    "multitenant-business/order-replay/WorkerSession.cs": "b391cf5b3d26395e455f8dbb8e75c55853bb47b9d692cfda9da10564dc4efdd0",
-    "multitenant-business/order-replay/packages.lock.json": "b3eba8ba1a5e7a06c4ced03a5cd2e91ad84ad801d2a079178285bae4cda6092f",
-    "multitenant-business/order-replay/schema.sql": "13447070ed80ee93455b3b7c2f8d6822f45c9722e5d649d5126d39c86ecb1623",
-    "multitenant-business/recovery-broker/run-proof.py": "37edefee24869dfbd7566817a4a8c53c0fb7a581eb4fa15ba549711212402f99",
-    "global.json": "bfaf40d1a86baeea39cde6300a5aaa9c55917256d4fade475ac7ffa3bd58bb58",
-    "NuGet.Config": "19479379b3e4d7bb931859d5f3b14412625092d065f7b867925992cd94afc8ac",
-    "Directory.Build.targets": "0b4fdaf8071be3d37623d03ff018eadbe906c02bd97c59482d2824e6df869084",
-    "multitenant-business/keycloak/run-proof.py": "a3fc3efb89c422c5e24cb46422a69ea3950722ca29a3f6f68b7e355548df16a7",
-    "multitenant-business/keycloak/issuer/AccessNotBefore.java": "b4dfa778ba6c0ad2c21277247e5a783dae33dfe611cb9dee6d99b6654e6976d9",
-    "multitenant-business/keycloak/consumer/Realm.cs": "fc7b71747d4233861c4ea3feeb15a94c0a959546a1dd9628c64a8ca2e1508162",
-    "multitenant-business/keycloak/consumer/KeycloakAuthentication.cs": "897c5f78271b9df026e2a87534735b3a15b7ff1c452dd4c00c61606508df39f5"
-  },
   "scenario": "live-api",
   "fixture": {
     "image": "registry-1.docker.io/library/rabbitmq@sha256:184d4ae2a5d7fd4cbe1ad7165d1fb6c1377735ed2744c6be478deed5e8f0ba88",
@@ -1157,5 +1129,111 @@
     "volume_gone": true,
     "network_gone": true,
     "loopback_closed": true
-  }
+  },
+  "source_files": [
+    {
+      "path": "multitenant-business/order-replay-proof/README.md",
+      "sha256": "86b5c4e502a1edb8686fd602f648c046bfb71c61feeef4d7bc3ddf05ff91b474"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/live_api.py",
+      "sha256": "dfc9c41204834bdc158e06c23926a98a23a61496793815f642cd656a89a82ceb"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/live_worker.py",
+      "sha256": "2252692fd1e763f6dcd8bb9d082a8647b96d57ac1fc158cfa06edce800d501f6"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/run-proof.py",
+      "sha256": "cb51051c8202d04a76555a87340582b8d20b5858ffdd7ec5df3494aa72572e05"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/test_live_api.py",
+      "sha256": "fdedee446738b743d1b731f8cd4a417299b48a29b6ec34e7b1147a56a41f1a11"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/test_live_worker.py",
+      "sha256": "0a5db7c6d61d5dd07b6a8b5acc99491a03dabab37469db8ce3cb010a826de5eb"
+    },
+    {
+      "path": "multitenant-business/order-replay/.gitattributes",
+      "sha256": "b676529378a2f637b304088647afea494152ba996f18976dc39f475851dcd77f"
+    },
+    {
+      "path": "multitenant-business/order-replay/LiveWorker.cs",
+      "sha256": "c290c6f0953b9b9d77779d4578add12de6bd66066ab39f2e0780211aefa7cae0"
+    },
+    {
+      "path": "multitenant-business/order-replay/OrderApi.cs",
+      "sha256": "1737aae0bcd01272229cd56379e9ad90a41498c33a9a1f987226ace9c9c7ca45"
+    },
+    {
+      "path": "multitenant-business/order-replay/OrderReplay.Consumer.csproj",
+      "sha256": "e6cab7235207db2510e01548966c5975e3fd5883b29100620b3b49efa609f6df"
+    },
+    {
+      "path": "multitenant-business/order-replay/Program.cs",
+      "sha256": "35d0a0d9a9b0d683319e9f8822905d6f3339d1cd618e145d0d980b029f10b92c"
+    },
+    {
+      "path": "multitenant-business/order-replay/README.md",
+      "sha256": "bc23e7030653e51aef86f4250e2b59f02c6d658603729a2564ae49f38645e3b7"
+    },
+    {
+      "path": "multitenant-business/order-replay/ReplayBroker.cs",
+      "sha256": "5dd5888082a7beed175115d651ca61a984044b4f9e784cfb6bc0da39c5272393"
+    },
+    {
+      "path": "multitenant-business/order-replay/ReplayFixture.cs",
+      "sha256": "07bf651ff8d33a86b1aa63bcc450ad6c544be3afbe6303c55d47efb6bb092875"
+    },
+    {
+      "path": "multitenant-business/order-replay/ReplayStore.cs",
+      "sha256": "fec5f1af3393cf35faad238b270be6d1d9940a1c1958680d41b524ee331d8a42"
+    },
+    {
+      "path": "multitenant-business/order-replay/WorkerSession.cs",
+      "sha256": "b391cf5b3d26395e455f8dbb8e75c55853bb47b9d692cfda9da10564dc4efdd0"
+    },
+    {
+      "path": "multitenant-business/order-replay/packages.lock.json",
+      "sha256": "b3eba8ba1a5e7a06c4ced03a5cd2e91ad84ad801d2a079178285bae4cda6092f"
+    },
+    {
+      "path": "multitenant-business/order-replay/schema.sql",
+      "sha256": "13447070ed80ee93455b3b7c2f8d6822f45c9722e5d649d5126d39c86ecb1623"
+    },
+    {
+      "path": "multitenant-business/recovery-broker/run-proof.py",
+      "sha256": "37edefee24869dfbd7566817a4a8c53c0fb7a581eb4fa15ba549711212402f99"
+    },
+    {
+      "path": "global.json",
+      "sha256": "bfaf40d1a86baeea39cde6300a5aaa9c55917256d4fade475ac7ffa3bd58bb58"
+    },
+    {
+      "path": "NuGet.Config",
+      "sha256": "19479379b3e4d7bb931859d5f3b14412625092d065f7b867925992cd94afc8ac"
+    },
+    {
+      "path": "Directory.Build.targets",
+      "sha256": "0b4fdaf8071be3d37623d03ff018eadbe906c02bd97c59482d2824e6df869084"
+    },
+    {
+      "path": "multitenant-business/keycloak/run-proof.py",
+      "sha256": "a3fc3efb89c422c5e24cb46422a69ea3950722ca29a3f6f68b7e355548df16a7"
+    },
+    {
+      "path": "multitenant-business/keycloak/issuer/AccessNotBefore.java",
+      "sha256": "b4dfa778ba6c0ad2c21277247e5a783dae33dfe611cb9dee6d99b6654e6976d9"
+    },
+    {
+      "path": "multitenant-business/keycloak/consumer/Realm.cs",
+      "sha256": "fc7b71747d4233861c4ea3feeb15a94c0a959546a1dd9628c64a8ca2e1508162"
+    },
+    {
+      "path": "multitenant-business/keycloak/consumer/KeycloakAuthentication.cs",
+      "sha256": "897c5f78271b9df026e2a87534735b3a15b7ff1c452dd4c00c61606508df39f5"
+    }
+  ]
 }

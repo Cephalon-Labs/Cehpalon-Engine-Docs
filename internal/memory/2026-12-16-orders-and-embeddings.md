@@ -33,6 +33,26 @@ The later corpus change did not trigger the replay workflow. A separate clean Li
 - The [server parity check](../evidence/orders-1216/parity.json) compared individual token IDs against the batch reference for 2,000 passages and 300 rendered prompts including negatives. This step used tokenization only.
 - The [local embedding smoke](../evidence/orders-1216/embedding.json) used pinned llama.cpp and Qwen3-Embedding-0.6B Q8_0. Two documents and two queries in Thai and English produced distinct finite normalized 1,024-dimensional vectors. The adapter accepted a 256-token document, rejected 257 tokens and rejected a query exceeding the limit after rendering. The clean checkout reproduced the first report byte for byte. Hosted jobs used no model weights.
 
+## Reading the retained evidence
+
+The retained JSON separates input names from their SHA-256 values. The replay report lists 26 `source_files` records with `path` and `sha256`. Rebuilding the original `source` map matched the hosted report after the exclusions above. Each digest was also verified against the corresponding Samples Git blob.
+
+The manifest, tokenizer and parity files are formatted copies. Restore each top-level digest field from the `field` and `sha256` pairs in `digests`, then remove the array. The following Python reconstructs the original bytes for all three reports. The manifest digest above refers to the original CI artifact.
+
+```python
+import hashlib
+import json
+from pathlib import Path
+
+for name in ("manifest", "tokenizer", "parity"):
+    path = Path("internal/evidence/orders-1216") / f"{name}.json"
+    record = json.loads(path.read_bytes())
+    record.update({item["field"]: item["sha256"] for item in record.pop("digests")})
+    separators = (",", ":") if name == "manifest" else None
+    text = json.dumps(record, ensure_ascii=False, sort_keys=True, separators=separators)
+    print(name, hashlib.sha256((text + "\n").encode("utf-8")).hexdigest())
+```
+
 ## Scope and next steps
 
 The API still relies on fixture membership, a fixed order and synthetic publisher and verification authority. Response loss, retries, multi-node failures and throughput remain open. The [previous Qdrant test](2026-12-15-live-worker-and-qdrant.md) used fixed vectors. A joined provider test, bilingual human review, template freeze and the [evaluation protocol](../validation/ai-retrieval-workload.md) remain open. No recall, model quality, provider parity, production readiness or person-hours are inferred. Project 4 moves [#16](../../tasks/16.md) to In Progress. Existing milestones and test and benchmark gates remain unchanged.

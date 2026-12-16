@@ -1,1 +1,31 @@
-{"manifest_sha256": "84958df3fc4110828d3914ec0ca7109e89a2ee7fa66ae99ed0103f9c5fde001d", "passages": {"inputs": 2000, "max_tokens": 99, "min_tokens": 48}, "query_prefix_sha256": "dc91801068b04838ce09387b8260d12d0848ecb50c789f60d9a27b2ff45f0b41", "rendered_prompts": {"inputs": 300, "max_tokens": 61, "min_tokens": 26}, "scope": "tokenizer-parity", "server_sha256": "3f2b53013c2eb596c8aca87e4740240a41f95bcebf72e61084d6d5ba0db761cc", "tokenizer_sha256": "10dfb17e6c44071e50df872fd898d77c6c2445cb049324b4ecdbecab52c9495a"}
+{
+  "passages": {
+    "inputs": 2000,
+    "max_tokens": 99,
+    "min_tokens": 48
+  },
+  "rendered_prompts": {
+    "inputs": 300,
+    "max_tokens": 61,
+    "min_tokens": 26
+  },
+  "scope": "tokenizer-parity",
+  "digests": [
+    {
+      "field": "manifest_sha256",
+      "sha256": "84958df3fc4110828d3914ec0ca7109e89a2ee7fa66ae99ed0103f9c5fde001d"
+    },
+    {
+      "field": "query_prefix_sha256",
+      "sha256": "dc91801068b04838ce09387b8260d12d0848ecb50c789f60d9a27b2ff45f0b41"
+    },
+    {
+      "field": "server_sha256",
+      "sha256": "3f2b53013c2eb596c8aca87e4740240a41f95bcebf72e61084d6d5ba0db761cc"
+    },
+    {
+      "field": "tokenizer_sha256",
+      "sha256": "10dfb17e6c44071e50df872fd898d77c6c2445cb049324b4ecdbecab52c9495a"
+    }
+  ]
+}
