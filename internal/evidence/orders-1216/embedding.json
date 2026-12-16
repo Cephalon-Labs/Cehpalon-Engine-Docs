@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "scope": "local-embedding-smoke",
+  "model": "qwen3-embedding-0.6b-q8_0",
+  "sha256": {
+    "model": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "archive": "cf07c1c112d709bd67e522017471de57ed0ec8bea031d732c5422351c07f65ac",
+    "libgomp": "d46f9225c1883039e8a6853e6d96ca1af11d034ce186a090952e4a7c8a7c2fdc",
+    "server": "3f2b53013c2eb596c8aca87e4740240a41f95bcebf72e61084d6d5ba0db761cc",
+    "queryPrefix": "dc91801068b04838ce09387b8260d12d0848ecb50c789f60d9a27b2ff45f0b41"
+  },
+  "dimensions": 1024,
+  "pooling": "last",
+  "normalization": "L2",
+  "tokenLimit": 256,
+  "cases": [
+    {
+      "language": "en",
+      "kind": "document",
+      "tokens": 8
+    },
+    {
+      "language": "en",
+      "kind": "query",
+      "tokens": 22
+    },
+    {
+      "language": "th",
+      "kind": "document",
+      "tokens": 12
+    },
+    {
+      "language": "th",
+      "kind": "query",
+      "tokens": 27
+    }
+  ],
+  "boundaryAccepted": true,
+  "oversizedDocumentRejected": true,
+  "oversizedRenderedQueryRejected": true
+}

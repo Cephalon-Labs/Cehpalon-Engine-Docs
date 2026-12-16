@@ -1,0 +1,1 @@
+{"checker_sha256": "d1d13bdc53f6b915de3f5b5a6068fae8315ab6347041794e4a18d0d35fd8d4ca", "documents": 1000, "manifest_sha256": "84958df3fc4110828d3914ec0ca7109e89a2ee7fa66ae99ed0103f9c5fde001d", "overlap_tokens": 32, "passages": 2000, "ranges": {"en": [48, 60], "th": [59, 99]}, "tokenizer_sha256": "10dfb17e6c44071e50df872fd898d77c6c2445cb049324b4ecdbecab52c9495a"}

@@ -50,8 +50,35 @@ Use a separate scenario alongside the [synthetic replay](https://github.com/Ceph
 
 The controller owns the admin credential and the worker receives only its scoped inputs. Treat timeout, invalid introspection responses, token expiry and failed cleanup as experiment failures. Keep session interruption after admission outside this experiment.
 
-## 5. Remaining integration checks
+## 5. Integration checks
 
 1. **Orders and identity.** Check the API that accepts the order with a trusted subject-to-membership mapping. Exercise invalid audience, revoked session and unavailable introspection independently. Require no order or outbox writes on rejection. Keep worker authentication independent of the incoming request.
 2. **Retrieval.** Preserve the fixed-vector control. Add a versioned corpus and a separate [#16](../../tasks/16.md) embedding adapter before evaluating recall against human-labelled results. Distinguish incorrect ranking from a missing tenant filter. Retain per-query provider counts and verify cancellation before returning passages.
 3. **Transport parity.** Bind a unary catalog read to the existing checked operation first. Compare authorized responses, cross-tenant denial, invalid input, cancellation and disabled registration against the protected HTTP fixture. Keep streaming and SSE outside this first check.
+
+## 6. Follow-up after 16 December
+
+The [order and embedding handoff](../memory/2026-12-16-orders-and-embeddings.md) records the results of steps 5.1 and 5.2 for the fixed order, the candidate corpus and one local adapter. Step 5.3 remains open.
+
+1. **Retrieval integration, [#16](../../tasks/16.md) and [#17](../../tasks/17.md).** Use a small synthetic fixture separate from the candidate evaluation set. Keep the fixed-vector control. Exercise real document and rendered query embeddings against the scoped Qdrant reader. Require zero embedding and search calls on denied dispatch, count authorized calls separately, verify scoped citations and test cancellation between the two calls. Keep ranking metrics out of the isolation check.
+2. **Business recovery, [#15](../../tasks/15.md).** Specify the order retry contract for a lost creation response. Test duplicate submission and a conflicting payload independently, including a second tenant reusing a local ID. Require one durable order and outbox transition per authorized business key.
+3. **Evaluation.** Obtain bilingual review of the candidate labels and negative controls. Freeze the approved hashes and provider templates before running the [workload](../validation/ai-retrieval-workload.md). Record the environment, order and all attempts separately from adapter checks.
+
+### Proposed retrieval integration controls
+
+Use the [existing retrieval handler](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/blob/15e60d68ad7e99209019c495818cfa6289a64bae/ai-retrieval/Retrieval.cs) and [Qdrant reader](https://github.com/Cephalon-Labs/Cehpalon-Engine-Samples/blob/15e60d68ad7e99209019c495818cfa6289a64bae/ai-retrieval/QdrantIndex.cs) as the baseline. Keep six fixture records per tenant and reuse local IDs across tenants. Seed document vectors before serving requests. Derive the query filter from the authorized context and keep the mandatory tenant condition in the outgoing request. Validate the full batch against the seeded records before returning any passage.
+
+Count query embedding attempts and Qdrant search attempts per dispatch. Record tokenization, setup writes and independent control reads separately. Use deterministic synchronization points for cancellation and keep the first experiment free of retries.
+
+| Case | Embeddings | Searches | Required outcome |
+| --- | ---: | ---: | --- |
+| Missing identity, revoked membership, foreign route or invalid filter | 0 | 0 | Deny without returning text |
+| Already cancelled | 0 | 0 | Propagate cancellation |
+| Authorized A and B, each | 1 | 1 | Five distinct hits with matching scoped text and citations |
+| Overlength rendered query | 0 | 0 | Reject after tokenization and before inference |
+| Embedding timeout, wrong dimension or nonfinite response | 1 | 0 | Fail without submitting a search |
+| Cancellation after embedding and before search | 1 | 0 | Propagate cancellation |
+| Cancellation after search and before returning results | 1 | 1 | Propagate cancellation without returning text |
+| Foreign final hit, mismatched citation or duplicate local ID | 1 | 1 | Reject the whole batch |
+
+Compare the observed search payload and result IDs against an independent scoped cosine calculation over the same vectors. Declare a tie policy before running. Keep the fixed-vector ranking checks in their original scenario. Report any mismatch separately from the authorization checks. This proposed integration uses fixture identity and cannot satisfy the Tier R environment or evaluation gates.
