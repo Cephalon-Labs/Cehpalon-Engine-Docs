@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "observed_at_utc": "2026-12-18T09:39:27.354246+00:00",
+  "observed_at_utc": "2026-12-18T09:49:16.866046+00:00",
   "project_id": "PVT_kwDOEDryKs4Bo6sb",
-  "scope": "Live tracking metadata only; no runtime proof",
+  "scope": "Live two-way tracking readback only; no runtime proof",
   "milestones": [
     {
       "number": 1,
@@ -90,9 +90,9 @@
       "item_id": "PVTI_lADOEDryKs4Bo6sbzhSs5ZA",
       "title": "Pin the exact GA runtime in the platform qualification harness",
       "url": "https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/96",
-      "body": "## Scope\nSeparate CI repair for [PR #95](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/95); related context: [#20](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/20). Do not close or change #20, its planned gates, or its maturity. No production runtime or generated consumer behavior changes.\n\n## Acceptance and validation\n- [x] Change only the test harness project so the exact 11.0.0 runtime is used even if 11.0.1 is installed; keep the strict assertion.\n- [x] Exact-head independent review: PASS, only the harness RollForward setting and explanatory comment changed.\n- [x] [Hosted smoke](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50264484616), [portable contracts](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50264484606): Windows and Ubuntu pass on the reviewed Engine head.\n- [x] Provider E2E and benchmark: not required for this harness-only change; owned native providers were skipped, not passed.\n- [ ] Persist the Docs task mirror, merge the exact reviewed PR, and record the verified Engine main commit in this Issue and mirror.\n\n## Engine commit journal\n- `da4c18d00d3ac72fd78976e3362e2e7f339adf12` - reviewed PR #95 head. Not a merge commit.",
+      "body": "## Scope\nSeparate CI repair for [PR #95](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/95); related context: [#20](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/20). Do not close or change #20, its planned gates, or its maturity. No production runtime or generated consumer behavior changes.\n\n## Acceptance and validation\n- [x] Change only the test harness project so the exact 11.0.0 runtime is used even if 11.0.1 is installed; keep the strict assertion.\n- [x] Exact-head independent review: PASS, only the harness RollForward setting and explanatory comment changed.\n- [x] [Hosted smoke](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50264484616), [portable contracts](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50264484606): Windows and Ubuntu pass on the reviewed Engine head.\n- [x] Provider E2E and benchmark: not required for this harness-only change; owned native providers were skipped, not passed.\n- [x] Docs task mirror delivered and exact reviewed PR merged into Engine main; merge commit recorded below.\n\n## Engine commit journal\n- `75b153f8257cf5fc2adfa706b741ef4ae5eec04e` - verified Engine main squash of PR #95; reviewed head and hosted proof below.\n- `da4c18d00d3ac72fd78976e3362e2e7f339adf12` - reviewed PR #95 head. Not a merge commit.",
       "state": "open",
-      "updated_at": "2026-12-18T09:39:19Z",
+      "updated_at": "2026-12-18T09:48:29Z",
       "type": "Bug",
       "labels": [
         "area:tooling",
@@ -106,10 +106,14 @@
       "fields": {
         "Title": "Pin the exact GA runtime in the platform qualification harness",
         "Status": "Review",
-        "Priority": "P2"
+        "Priority": "P2",
+        "Maturity": "M0",
+        "Test gate": "Passed",
+        "Benchmark gate": "Not required",
+        "Feature": "tooling"
       },
-      "mirror_sha256": "783f2b95c5c35d1141f929ce45eda068a5c6fee6d8ace70d202b7c742f8cfa3e",
-      "remote_sha256": "850bc3b74f956f1126c60fc7cb6e2ee277bb36c3df4298e40d2372a666122758"
+      "mirror_sha256": "e11ad96d7532ac3e0c1a1809d935206ff65bc0eb4069428ca7f09f15ec182c86",
+      "remote_sha256": "7bfd1b7a7b783fbc7d923057c0437bfccd39e1f9b9ca94150a91f49d58cdb53e"
     },
     "23": {
       "number": 23,
