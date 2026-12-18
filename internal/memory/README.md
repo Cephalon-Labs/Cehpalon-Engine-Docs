@@ -3,6 +3,7 @@
 Read this index and the relevant handoff before starting. Verify current GitHub, Git and CI state. Filename dates alone do not establish delivery order.
 
 Decision: [2026-12-19 #18 ADR-0057 accepted](2026-12-19-18-adr-0057-accepted.md).
+
 Scoped test delivery: [2026-12-18 #18 Generic Host sequential stop fixture](2026-12-18-18-generic-host-stop.md).
 
 Latest delivery covers [2026-12-18 #7, #9, #10, #15, #16 and #17 Qwen search, durable retries and a proposed unary contract](2026-12-18-scoped-retrieval-and-retries.md).
