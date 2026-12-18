@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "stage": "complete",
+  "engine": "c71e2500e8db0d11076798affc4a0739741986ac",
+  "image": "registry-1.docker.io/qdrant/qdrant@sha256:2d1b0bfd0a961275481ea09400fc98008216ae54e1b52ed7d24520d63050c644",
+  "config_digest": "sha256:8a80c5500151ab2b08eb5874698b81b6b8addbc53ef4fb0c47f516680cf413d2",
+  "cleanup_verified": true,
+  "samples": "9d0974ed278bf6fa702ac873a0ccaf441cd3a300",
+  "samples_dirty": false,
+  "sdk": "11.0.100",
+  "version": "1.20.0",
+  "mode": "scripted",
+  "policies_sha256": "d8cf1251575ad5b1df3288db6df772b9229c42586bf3bf6bb0f290c4746a9296",
+  "document_embeddings": 12,
+  "read_only_verified": true,
+  "tenant_index": true,
+  "wire": [
+    "embed-A",
+    "search-A",
+    "embed-B",
+    "search-B",
+    "embed-long",
+    "embed-A",
+    "embed-A",
+    "search-A",
+    "embed-A",
+    "search-A",
+    "embed-A",
+    "search-A",
+    "embed-A",
+    "search-A"
+  ],
+  "rankings": [
+    {
+      "tenant": "A",
+      "ids": [
+        6,
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "tenant": "B",
+      "ids": [
+        3,
+        4,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "tenant": "A",
+      "ids": [
+        6,
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "tenant": "A",
+      "ids": [
+        6,
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "tenant": "A",
+      "ids": [
+        6,
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "tenant": "A",
+      "ids": [
+        6,
+        1,
+        3,
+        4,
+        2
+      ]
+    }
+  ],
+  "query_tokenizations": 8,
+  "query_embeddings": 7,
+  "provider": "embedded-qdrant",
+  "passed": [
+    "disabled",
+    "pre-cancelled",
+    "scoped-top-five-A",
+    "scoped-top-five-B",
+    "foreign-route-a-to-b",
+    "foreign-route-b-to-a",
+    "missing-identity",
+    "policy-revoked",
+    "missing-filter",
+    "mismatched-filter",
+    "membership-revoked",
+    "overlength",
+    "embedding-timeout",
+    "wrong-dimension",
+    "nonfinite",
+    "cancel-after-embedding",
+    "cancel-after-search",
+    "foreign-final-chunk",
+    "foreign-final-citation",
+    "duplicate-final-id"
+  ],
+  "embeddingRequests": 8,
+  "searches": 6,
+  "simulatedRequests": 3,
+  "ids": {
+    "A": [
+      6,
+      1,
+      3,
+      4,
+      2
+    ],
+    "B": [
+      3,
+      4,
+      1,
+      2,
+      5
+    ]
+  },
+  "gateway_closed": true
+}

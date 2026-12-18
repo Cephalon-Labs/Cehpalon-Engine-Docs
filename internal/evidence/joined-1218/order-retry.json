@@ -1,0 +1,1074 @@
+{
+  "status": "passed",
+  "samples_revision": "7d2c594b8f4ccf21705d93e896a5b3d28f9bb9c6",
+  "restarts": [],
+  "engine": "c71e2500e8db0d11076798affc4a0739741986ac",
+  "phases": [
+    {
+      "phase": "retry-api-loss",
+      "exit": 78,
+      "receipt": "COMMITTED"
+    },
+    {
+      "phase": "retry-api",
+      "exit": 0
+    }
+  ],
+  "checkpoints": {
+    "bootstrap": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": []
+      }
+    },
+    "empty": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [],
+        "outbox": []
+      }
+    },
+    "lost_after_commit": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "b_targets_a": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "missing_key": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "wrong_key": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "duplicate_quantity": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "tenant_override": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "a_recovers": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "a_conflict": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "a_targets_b": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "b_creates": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "b_duplicate": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "b_conflict": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "a_duplicate": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    },
+    "revoked_retry": {
+      "ledger": {
+        "inbox": [],
+        "stock": [
+          [
+            "A",
+            "fixture-sku",
+            10
+          ],
+          [
+            "B",
+            "fixture-sku",
+            20
+          ]
+        ],
+        "orders": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "pending",
+            0
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "pending",
+            0
+          ]
+        ],
+        "outbox": [
+          [
+            "A",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            2,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ],
+          [
+            "B",
+            "00000000-0000-0000-0000-000000000201",
+            "00000000-0000-0000-0000-000000000101",
+            "fixture-sku",
+            3,
+            "order.placed",
+            1,
+            0,
+            "00000000000000000000000000000101",
+            false
+          ]
+        ]
+      }
+    }
+  },
+  "sdk": "11.0.100",
+  "runtime": "11.0.0",
+  "scenario": "order-retry",
+  "postgresql": {
+    "image": "registry-1.docker.io/library/postgres@sha256:9770878138a2e83abcb10856d30cc3f24dae0d317bb956db6ab9159de6c3c80d",
+    "config_digest": "sha256:79061104669bb30919d015b549c764e2d8021a18ee39cb175581a2588fe90dbe",
+    "platform": "linux/amd64",
+    "server": "18.6",
+    "restricted_roles_and_force_rls": true
+  },
+  "order_retry": {
+    "requests": [
+      {
+        "case": "lost_after_commit",
+        "actor": "A",
+        "target": "A",
+        "response_lost": true
+      },
+      {
+        "case": "b_targets_a",
+        "actor": "B",
+        "target": "A",
+        "observation": {
+          "status": 403,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      },
+      {
+        "case": "missing_key",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 400,
+          "authenticated": true,
+          "lookups": 0,
+          "active": null,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      },
+      {
+        "case": "wrong_key",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 400,
+          "authenticated": true,
+          "lookups": 0,
+          "active": null,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      },
+      {
+        "case": "duplicate_quantity",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 400,
+          "authenticated": true,
+          "lookups": 0,
+          "active": null,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      },
+      {
+        "case": "tenant_override",
+        "actor": "B",
+        "target": "B",
+        "observation": {
+          "status": 400,
+          "authenticated": true,
+          "lookups": 0,
+          "active": null,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      },
+      {
+        "case": "a_recovers",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 201,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 1,
+          "opens": 1
+        },
+        "outcome": "Replayed"
+      },
+      {
+        "case": "a_conflict",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 409,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 1,
+          "opens": 1
+        },
+        "outcome": "Conflict"
+      },
+      {
+        "case": "a_targets_b",
+        "actor": "A",
+        "target": "B",
+        "observation": {
+          "status": 403,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      },
+      {
+        "case": "b_creates",
+        "actor": "B",
+        "target": "B",
+        "observation": {
+          "status": 201,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 1,
+          "opens": 1
+        },
+        "outcome": "Created"
+      },
+      {
+        "case": "b_duplicate",
+        "actor": "B",
+        "target": "B",
+        "observation": {
+          "status": 201,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 1,
+          "opens": 1
+        },
+        "outcome": "Replayed"
+      },
+      {
+        "case": "b_conflict",
+        "actor": "B",
+        "target": "B",
+        "observation": {
+          "status": 409,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 1,
+          "opens": 1
+        },
+        "outcome": "Conflict"
+      },
+      {
+        "case": "a_duplicate",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 201,
+          "authenticated": true,
+          "lookups": 1,
+          "active": true,
+          "handlers": 1,
+          "opens": 1
+        },
+        "outcome": "Replayed"
+      },
+      {
+        "case": "revoked_retry",
+        "actor": "A",
+        "target": "A",
+        "observation": {
+          "status": 403,
+          "authenticated": true,
+          "lookups": 1,
+          "active": false,
+          "handlers": 0,
+          "opens": 0
+        },
+        "outcome": null
+      }
+    ],
+    "initial": {
+      "listener_closed": true
+    },
+    "stage": "complete",
+    "restarted": {
+      "listener_closed": true
+    }
+  },
+  "keycloak": {
+    "image": "quay.io/keycloak/keycloak@sha256:3e1ac632e743660017b1e6bb4c3ffc800fd02c82cdd0db858cd03456a98a8dfc",
+    "observations": [],
+    "cleanup_verified": true
+  },
+  "postgresql_cleanup": {
+    "container_gone": true,
+    "volume_gone": true,
+    "loopback_closed": true
+  },
+  "network_gone": true,
+  "source_files": [
+    {
+      "path": "multitenant-business/order-replay-proof/README.md",
+      "sha256": "e841273a14f6a36ff41a6a3c19742882751967f93690743ef4eef944a792c966"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/live_api.py",
+      "sha256": "68621727636317c26b185c25f4d36a2f15be42feceb7f8ae2890fa6175e64085"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/live_worker.py",
+      "sha256": "5e4f878bdca4bc3c801994c614f5872fc23465ccab311fdc6f6c259ae934b61b"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/order_retry.py",
+      "sha256": "feba0ab0d07f0d0c9c2b5ca40ad1d3376400e02073a199311848c4b3d12f7b64"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/run-proof.py",
+      "sha256": "b798e32d2e2d78a143323b0c5799ac84dff7531c6384dc002fb2623d51a1d7e8"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/test_live_api.py",
+      "sha256": "fdedee446738b743d1b731f8cd4a417299b48a29b6ec34e7b1147a56a41f1a11"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/test_live_worker.py",
+      "sha256": "0a5db7c6d61d5dd07b6a8b5acc99491a03dabab37469db8ce3cb010a826de5eb"
+    },
+    {
+      "path": "multitenant-business/order-replay-proof/test_order_retry.py",
+      "sha256": "3549c5caec137881387891eade6cfaea600b3d9553f827c88706ca2e4c9045e8"
+    },
+    {
+      "path": "multitenant-business/order-replay/.gitattributes",
+      "sha256": "b676529378a2f637b304088647afea494152ba996f18976dc39f475851dcd77f"
+    },
+    {
+      "path": "multitenant-business/order-replay/LiveWorker.cs",
+      "sha256": "c290c6f0953b9b9d77779d4578add12de6bd66066ab39f2e0780211aefa7cae0"
+    },
+    {
+      "path": "multitenant-business/order-replay/OrderApi.cs",
+      "sha256": "f632cca37591594cc747d0a3c22cb646e290bd19be3efa1e447fd224c2ec66bb"
+    },
+    {
+      "path": "multitenant-business/order-replay/OrderReplay.Consumer.csproj",
+      "sha256": "e6cab7235207db2510e01548966c5975e3fd5883b29100620b3b49efa609f6df"
+    },
+    {
+      "path": "multitenant-business/order-replay/Program.cs",
+      "sha256": "ea3fa0ed20fe50ebe3c61285d9a31f435392b579dcc3a76cb88d9bbf5341d6e0"
+    },
+    {
+      "path": "multitenant-business/order-replay/README.md",
+      "sha256": "ea399b2a0ec46fed04a3ab03a36c4a83f0cf61c876ded2e5d215ebd7004d1b2c"
+    },
+    {
+      "path": "multitenant-business/order-replay/ReplayBroker.cs",
+      "sha256": "5dd5888082a7beed175115d651ca61a984044b4f9e784cfb6bc0da39c5272393"
+    },
+    {
+      "path": "multitenant-business/order-replay/ReplayFixture.cs",
+      "sha256": "07bf651ff8d33a86b1aa63bcc450ad6c544be3afbe6303c55d47efb6bb092875"
+    },
+    {
+      "path": "multitenant-business/order-replay/ReplayStore.cs",
+      "sha256": "01c76ea011e497b6d38ebb9d056fada5d23c44b54ccec37269f1416525328018"
+    },
+    {
+      "path": "multitenant-business/order-replay/WorkerSession.cs",
+      "sha256": "b391cf5b3d26395e455f8dbb8e75c55853bb47b9d692cfda9da10564dc4efdd0"
+    },
+    {
+      "path": "multitenant-business/order-replay/packages.lock.json",
+      "sha256": "b3eba8ba1a5e7a06c4ced03a5cd2e91ad84ad801d2a079178285bae4cda6092f"
+    },
+    {
+      "path": "multitenant-business/order-replay/schema.sql",
+      "sha256": "13447070ed80ee93455b3b7c2f8d6822f45c9722e5d649d5126d39c86ecb1623"
+    },
+    {
+      "path": "multitenant-business/recovery-broker/run-proof.py",
+      "sha256": "37edefee24869dfbd7566817a4a8c53c0fb7a581eb4fa15ba549711212402f99"
+    },
+    {
+      "path": "global.json",
+      "sha256": "bfaf40d1a86baeea39cde6300a5aaa9c55917256d4fade475ac7ffa3bd58bb58"
+    },
+    {
+      "path": "NuGet.Config",
+      "sha256": "19479379b3e4d7bb931859d5f3b14412625092d065f7b867925992cd94afc8ac"
+    },
+    {
+      "path": "Directory.Build.targets",
+      "sha256": "0b4fdaf8071be3d37623d03ff018eadbe906c02bd97c59482d2824e6df869084"
+    },
+    {
+      "path": "multitenant-business/keycloak/run-proof.py",
+      "sha256": "a3fc3efb89c422c5e24cb46422a69ea3950722ca29a3f6f68b7e355548df16a7"
+    },
+    {
+      "path": "multitenant-business/keycloak/issuer/AccessNotBefore.java",
+      "sha256": "b4dfa778ba6c0ad2c21277247e5a783dae33dfe611cb9dee6d99b6654e6976d9"
+    },
+    {
+      "path": "multitenant-business/keycloak/consumer/Realm.cs",
+      "sha256": "fc7b71747d4233861c4ea3feeb15a94c0a959546a1dd9628c64a8ca2e1508162"
+    },
+    {
+      "path": "multitenant-business/keycloak/consumer/KeycloakAuthentication.cs",
+      "sha256": "897c5f78271b9df026e2a87534735b3a15b7ff1c452dd4c00c61606508df39f5"
+    }
+  ]
+}

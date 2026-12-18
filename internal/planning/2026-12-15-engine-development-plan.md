@@ -82,3 +82,11 @@ Count query embedding attempts and Qdrant search attempts per dispatch. Record t
 | Foreign final hit, mismatched citation or duplicate local ID | 1 | 1 | Reject the whole batch |
 
 Compare the observed search payload and result IDs against an independent scoped cosine calculation over the same vectors. Declare a tie policy before running. Keep the fixed-vector ranking checks in their original scenario. Report any mismatch separately from the authorization checks. This proposed integration uses fixture identity and cannot satisfy the Tier R environment or evaluation gates.
+
+## 7. Results and follow-up on 18 December
+
+The [delivery record](../memory/2026-12-18-scoped-retrieval-and-retries.md) covers the joined retrieval fixture and sequential retry experiment in steps 6.1 and 6.2. The [unary catalog proposal](2026-12-18-unary-catalog-proposal.md) specifies the host decisions needed for step 5.3. Keep the current gRPC and SSE rejection behavior pending review.
+
+1. **Retrieval identity.** Reuse the isolated Keycloak realm and the two authorized subjects from order retry. Run the same bilingual question under both tenants. Confirm a new lookup on every dispatch and zero query tokenization, embedding and search calls after revoking the session or failing introspection. Keep the current deterministic filter and cancellation controls. Use the isolated fixture until the candidate dataset has completed step 6.3.
+2. **Order concurrency.** Synchronize two authenticated callers before competing inserts for the same tenant and key. Use distinct connections. Check equal inputs and conflicting quantities independently. Accept either winner in the conflict case, then verify that the committed order and event match the winner and that the loser cannot change either record. Cover rollback before commit separately from response loss after commit.
+3. **Transport.** Resolve the HTTP/2 listener, host admission, deadlines and protobuf field policy with [#9](../../tasks/9.md) before adding a binding in [#10](../../tasks/10.md). Preserve the original HTTP workload and its qualification gates.

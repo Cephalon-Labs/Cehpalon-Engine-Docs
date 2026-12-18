@@ -2,7 +2,8 @@
 
 Read this index and the relevant handoff before starting. Verify current GitHub, Git and CI state. Filename dates alone do not establish delivery order.
 
-Latest delivery covers [2026-12-16 #7, #8, #15, #16 and #17 live order admission and bilingual retrieval preparation](2026-12-16-orders-and-embeddings.md).
+Latest delivery covers [2026-12-18 #7, #9, #10, #15, #16 and #17 Qwen search, durable retries and a proposed unary contract](2026-12-18-scoped-retrieval-and-retries.md).
+Prior delivery covers [2026-12-16 #7, #8, #15, #16 and #17 live order admission and bilingual retrieval preparation](2026-12-16-orders-and-embeddings.md).
 Prior delivery covers [2026-12-15 #7, #8, #15 and #17 live worker sessions and Qdrant isolation](2026-12-15-live-worker-and-qdrant.md).
 Prior delivery covers [2026-12-15 #7, #8, #10 and #17 Keycloak, tenant isolation and transport diagnostics](2026-12-15-keycloak-and-isolation.md).
 Prior delivery covers [2026-12-15 #7, #8 and #18 worker isolation and GraphQL shutdown](2026-12-15-worker-isolation-and-shutdown.md).
