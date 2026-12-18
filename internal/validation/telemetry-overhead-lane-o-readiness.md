@@ -1,6 +1,6 @@
 # Lane O readiness checklist
 
-**Engine #18, acceptance item 3.** ADR-0057 remains Proposed. The Owner accepted the numeric budgets for a qualified reference host and deferred the Peer arm until a deployment profile needs trusted-peer trace ingress. Maturity remains M0.
+**Engine #18, acceptance item 3.** ADR-0057 was accepted on 2026-12-19; no reference host is chosen yet. The Owner accepted the numeric budgets for a qualified reference host and deferred the Peer arm until a deployment profile needs trusted-peer trace ingress. Maturity remains M0.
 
 [ADR-0057](../adr/ADR-0057-telemetry-overhead-and-shutdown-visibility-gates.md) · [Declared local protocol](../evidence/telemetry-overhead/2026-12-09/PROTOCOL.md) · [Local attempt 1 report](telemetry-overhead-lane-o.md)
 
