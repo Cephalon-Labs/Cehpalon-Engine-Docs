@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "observed_at_utc": "2026-12-18T09:58:42.737925+00:00",
+  "observed_at_utc": "2026-12-18T10:08:35.304586+00:00",
   "project_id": "PVT_kwDOEDryKs4Bo6sb",
-  "scope": "Live tracking metadata only; no runtime proof",
+  "scope": "Live two-way tracking readback only; no runtime proof",
   "milestones": [
     {
       "number": 1,
@@ -75,12 +75,12 @@
       "state": "open",
       "description": "W5 workstream. Not a calendar week or delivery-date promise. See Docs program plan for scope and evidence gates.",
       "due_on": null,
-      "open_issues": 4,
-      "closed_issues": 0,
+      "open_issues": 3,
+      "closed_issues": 1,
       "rest_reported_open_issues": 4,
       "rest_reported_closed_issues": 0,
       "count_source": "GraphQL milestone issue connections verified against fetched native issue states",
-      "rest_counter_consistent": true
+      "rest_counter_consistent": false
     }
   ],
   "issues": {
@@ -90,9 +90,9 @@
       "item_id": "PVTI_lADOEDryKs4Bo6sbzhStN3A",
       "title": "Document the separate offline tooling export verifier",
       "url": "https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/97",
-      "body": "## Scope\nDeliver the navigation-only documentation in [PR #94](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/94). Related context: [Engine #20](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/20). No runtime, generated consumer, CI configuration or release change; leave #20 open and its scope and gates unchanged.\n\n## Acceptance and evidence\n- [x] Only Tests/README.md gains a link to the separate Samples tooling-contracts verifier and its limits.\n- [x] Update the PR branch from main with the merged CI repair in [PR #95](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/95), and start fresh hosted checks on the new PR head.\n- [x] Independent review passed for exact refreshed head: only the originally reviewed navigation paragraph and blank line; runtime and CI files unchanged.\n- [ ] [Hosted smoke](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50271161948) and [portable contracts](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50271162421) on Windows and Ubuntu for the refreshed head; do not reuse earlier green checks.\n- [x] Samples E2E, provider-specific qualification and performance benchmark are not required for this navigation-only diff. Any skipped native job is not a pass. Full issue #20 gates unchanged.\n- [ ] Verify Issue/Docs mirror, merge only when gates clear and record landed Engine SHA.\n\n## Engine commit journal\n- `d75aed2bcf373c29bbf68cd7fbe6d8b2a4d86be7` - PR #94 refreshed head; not the landed SHA.\n- `9e29fd7bba29b4f4aa41a7d182939e8b762be720` - prior PR head; stale CI cannot qualify the refreshed revision.",
-      "state": "open",
-      "updated_at": "2026-12-18T09:58:13Z",
+      "body": "## Scope\nDeliver the navigation-only documentation in [PR #94](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/94). Related context: [Engine #20](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/20). No runtime, generated consumer, CI configuration or release change; leave #20 open and its scope and gates unchanged.\n\n## Acceptance and evidence\n- [x] Only Tests/README.md gains a link to the separate Samples tooling-contracts verifier and its limits.\n- [x] Update the PR branch from main with the merged CI repair in [PR #95](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/95), and start fresh hosted checks on the new PR head.\n- [x] Independent review passed for exact refreshed head: only the originally reviewed navigation paragraph and blank line; runtime and CI files unchanged.\n- [x] [Hosted smoke](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50271161948) and [portable contracts](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50271162421) on Windows and Ubuntu passed for the refreshed head; the prior head was not used as evidence.\n- [x] Samples E2E, provider-specific qualification and performance benchmark are not required for this navigation-only diff. Any skipped native job is not a pass. Full issue #20 gates unchanged.\n- [x] Verified Issue and Docs mirror, then merged the exact reviewed PR after its gates passed.\n\n## Engine commit journal\n- `15845d8a3eefe5a99ac3632354c2ed03a9247b61` - verified Engine main squash of PR #94; documentation navigation only.\n- `d75aed2bcf373c29bbf68cd7fbe6d8b2a4d86be7` - PR #94 refreshed head; not the landed SHA.\n- `9e29fd7bba29b4f4aa41a7d182939e8b762be720` - prior PR head; stale CI cannot qualify the refreshed revision.",
+      "state": "closed",
+      "updated_at": "2026-12-18T10:08:07Z",
       "type": "Task",
       "labels": [
         "area:tooling"
@@ -104,15 +104,15 @@
       "milestone_number": 6,
       "fields": {
         "Title": "Document the separate offline tooling export verifier",
-        "Status": "Review",
+        "Status": "Done",
         "Priority": "P2",
         "Maturity": "M0",
-        "Test gate": "Planned",
+        "Test gate": "Passed",
         "Benchmark gate": "Not required",
         "Feature": "tooling"
       },
-      "mirror_sha256": "cadbab565723f1179ff69620efd5d15b9c0beafc5abcff8d571f255126c355c3",
-      "remote_sha256": "b61ed7213c3f200b33a692a61c20c581a9f3412424f88b12441c30494ec80d45"
+      "mirror_sha256": "ef114a40b8159e54c116f1e4719793c722565d9ea111198311a52c6b565855a0",
+      "remote_sha256": "03801781ab92dc0417e1bf4b07ce5353a87d2613489fa57d10b71747f843c0bf"
     },
     "96": {
       "number": 96,
