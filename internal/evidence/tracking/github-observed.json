@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "observed_at_utc": "2026-12-18T03:38:30.911623+00:00",
+  "observed_at_utc": "2026-12-18T09:39:27.354246+00:00",
   "project_id": "PVT_kwDOEDryKs4Bo6sb",
-  "scope": "Live two-way tracking readback only; no runtime proof",
+  "scope": "Live tracking metadata only; no runtime proof",
   "milestones": [
     {
       "number": 1,
@@ -75,15 +75,42 @@
       "state": "open",
       "description": "W5 workstream. Not a calendar week or delivery-date promise. See Docs program plan for scope and evidence gates.",
       "due_on": null,
-      "open_issues": 2,
+      "open_issues": 3,
       "closed_issues": 0,
-      "rest_reported_open_issues": 2,
+      "rest_reported_open_issues": 3,
       "rest_reported_closed_issues": 0,
       "count_source": "GraphQL milestone issue connections verified against fetched native issue states",
       "rest_counter_consistent": true
     }
   ],
   "issues": {
+    "96": {
+      "number": 96,
+      "node_id": "I_kwDOVY38nc8AAAABpyF5kA",
+      "item_id": "PVTI_lADOEDryKs4Bo6sbzhSs5ZA",
+      "title": "Pin the exact GA runtime in the platform qualification harness",
+      "url": "https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/96",
+      "body": "## Scope\nSeparate CI repair for [PR #95](https://github.com/Cephalon-Labs/Cehpalon-Engine/pull/95); related context: [#20](https://github.com/Cephalon-Labs/Cehpalon-Engine/issues/20). Do not close or change #20, its planned gates, or its maturity. No production runtime or generated consumer behavior changes.\n\n## Acceptance and validation\n- [x] Change only the test harness project so the exact 11.0.0 runtime is used even if 11.0.1 is installed; keep the strict assertion.\n- [x] Exact-head independent review: PASS, only the harness RollForward setting and explanatory comment changed.\n- [x] [Hosted smoke](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50264484616), [portable contracts](https://github.com/Cephalon-Labs/Cehpalon-Engine/actions/runs/50264484606): Windows and Ubuntu pass on the reviewed Engine head.\n- [x] Provider E2E and benchmark: not required for this harness-only change; owned native providers were skipped, not passed.\n- [ ] Persist the Docs task mirror, merge the exact reviewed PR, and record the verified Engine main commit in this Issue and mirror.\n\n## Engine commit journal\n- `da4c18d00d3ac72fd78976e3362e2e7f339adf12` - reviewed PR #95 head. Not a merge commit.",
+      "state": "open",
+      "updated_at": "2026-12-18T09:39:19Z",
+      "type": "Bug",
+      "labels": [
+        "area:tooling",
+        "bug"
+      ],
+      "assignees": [
+        "Cephalon-Neza"
+      ],
+      "milestone": "W5 - Tooling and Distribution",
+      "milestone_number": 6,
+      "fields": {
+        "Title": "Pin the exact GA runtime in the platform qualification harness",
+        "Status": "Review",
+        "Priority": "P2"
+      },
+      "mirror_sha256": "783f2b95c5c35d1141f929ce45eda068a5c6fee6d8ace70d202b7c742f8cfa3e",
+      "remote_sha256": "850bc3b74f956f1126c60fc7cb6e2ee277bb36c3df4298e40d2372a666122758"
+    },
     "23": {
       "number": 23,
       "node_id": "I_kwDOVY38nc8AAAABaOGk5A",
